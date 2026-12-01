@@ -129,66 +129,70 @@ for lang, u in UI.items():
     transcript_label = 'Интервью и транскрипты' if lang == 'ru' else 'Interviews & transcripts'
     extras_html += f'<section class="volume"><p class="eyebrow">{esc(extra_heading)}</p><h2>{esc(transcript_label)}</h2><ol class="chapter-list"><li><a href="{url("nate-soares-interview", lang)}"><span>{esc(transcript_title)}</span><span aria-hidden="true">→</span></a></li></ol></section>'
     t = dict(
-        intro='Оригинал на английском. Откройте источник, скопируйте или скачайте транскрипт и загрузите его сюда. Текст остаётся в вашем браузере и не публикуется.' if lang == 'ru' else 'Open a transcript source, copy or download the text, then import it here to read with your usual settings. Your imported text stays in this browser; it is not published.',
-        import_label='Загрузить транскрипт' if lang == 'ru' else 'Import transcript',
-        paste='Вставьте текст транскрипта…' if lang == 'ru' else 'Paste the transcript text here…',
-        read='Читать' if lang == 'ru' else 'Read transcript',
-        clear='Удалить локальную копию' if lang == 'ru' else 'Clear local copy',
         search='Поиск по тексту' if lang == 'ru' else 'Find in transcript',
         next='Следующее' if lang == 'ru' else 'Next match',
-        no_matches='Нет совпадений' if lang == 'ru' else 'No matches',
-        unsaved='Не удалось сохранить текст в браузере.' if lang == 'ru' else 'Browser storage unavailable; this text will not survive a reload.',
-        restored='Локальная копия загружена.' if lang == 'ru' else 'Local copy loaded.',
-        source='Источники' if lang == 'ru' else 'Transcript sources',
+        source='Источники' if lang == 'ru' else 'Sources',
+        chapters='Главы интервью' if lang == 'ru' else 'Interview chapters',
         english='Английский · 30 ноября 2026 · 2 ч 03 мин' if lang == 'ru' else 'English · 30 November 2026 · 2 hr 03 min',
     )
+    transcript = json.loads((ROOT / 'assets' / 'nate-soares-transcript.json').read_text(encoding='utf-8'))
+    toc = []
+    dialogue = []
+    for j, section in enumerate(transcript['chapters']):
+        anchor = f'interview-part-{j+1}'
+        toc.append(f'<li><a href="#{anchor}"><span class="toc-number">{esc(section["start"])}</span><span>{esc(section["title"])}</span><span aria-hidden="true">↓</span></a></li>')
+        dialogue.append(f'<section class="interview-part" id="{anchor}"><p class="eyebrow">{esc(section["start"])} – {esc(section["end"])}</p><h2>{esc(section["title"])}</h2>')
+        end = transcript['chapters'][j+1]['turn'] if j+1 < len(transcript['chapters']) else len(transcript['turns'])
+        for k in range(section['turn'], end):
+            turn = transcript['turns'][k]
+            seconds = 0
+            for part in turn['time'].split(':'):
+                seconds = seconds * 60 + int(part)
+            dialogue.append(f'<div class="interview-turn" id="turn-{k}"><div class="turn-meta"><strong>{esc(turn["speaker"])}</strong><a href="https://www.youtube.com/watch?v=RYn8d5hmKgw&amp;t={seconds}s" target="_blank" rel="noopener noreferrer">{esc(turn["time"])}</a></div><p class="turn-text">{esc(turn["text"])}</p></div>')
+        dialogue.append('</section>')
     body = f'''<main id="main" class="reading" tabindex="-1">
 <header class="chapter-heading">
 <p class="eyebrow">{esc(transcript_label)}</p>
 <p class="volume-title">The Diary Of A CEO · Steven Bartlett</p>
 <h1>{esc(transcript_title)}</h1>
-<p class="reading-time">{esc(t['english'])}</p>
+<p class="reading-time">{esc(t['english'])} · 115 min read</p>
 </header>
-<section class="volume" aria-label="{esc(t['source'])}">
-<h2>{esc(t['source'])}</h2>
-<ol class="chapter-list">
-<li><a href="https://ulisten.ai/channels/diary-of-a-ceo/he-turned-down-200-million-to-warn-you-they-hid-the-60-page_RYn8d5hmKgw/transcript" target="_blank" rel="noopener noreferrer"><span>uListen — transcript</span><span aria-hidden="true">↗</span></a></li>
-<li><a href="https://podcasts.happyscribe.com/the-diary-of-a-ceo-with-steven-bartlett/he-turned-down-200-million-to-warn-you-they-hid-the-60-page-ai-report-nate-soares" target="_blank" rel="noopener noreferrer"><span>HappyScribe — transcript</span><span aria-hidden="true">↗</span></a></li>
-<li><a href="https://www.youtube.com/watch?v=RYn8d5hmKgw" target="_blank" rel="noopener noreferrer"><span>YouTube — original interview</span><span aria-hidden="true">↗</span></a></li>
-</ol>
-</section>
 <style>
-.transcript-controls {{font:14px/1.6 system-ui,sans-serif;margin:0 0 32px}}
+.transcript-controls {{font:14px/1.6 system-ui,sans-serif;margin:0 0 42px}}
 .transcript-controls details {{border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:16px}}
 .transcript-controls summary {{cursor:pointer;font-weight:600}}
-.transcript-controls textarea,.transcript-controls input[type="search"] {{display:block;width:100%;margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--panel);color:var(--ink);font:inherit}}
-.transcript-controls button {{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 13px;border-radius:5px;cursor:pointer;margin:8px 8px 0 0}}
-.transcript-controls button:focus-visible,.transcript-controls textarea:focus-visible {{outline:2px solid var(--accent);outline-offset:3px}}
-.transcript-controls input[type="file"] {{max-width:100%;font:inherit}}
-#transcript-status {{color:var(--muted);min-height:1.6em}}
-#transcript-text p {{white-space:pre-line}}
+.transcript-controls input[type="search"] {{display:block;width:100%;margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--panel);color:var(--ink);font:inherit}}
+.transcript-controls button {{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 13px;border-radius:5px;cursor:pointer;margin:0 8px 0 0}}
+.transcript-controls .chapter-list {{margin-top:12px}}
+.transcript-controls .chapter-list a {{padding:12px 0;gap:14px}}
+.interview-part {{margin:0 0 50px;scroll-margin-top:24px}}
+.interview-part h2 {{font-size:clamp(23px,3vw,30px);line-height:1.35;font-weight:400;margin:8px 0 32px;padding-bottom:18px;border-bottom:1px solid var(--line)}}
+.interview-turn {{margin:0 0 28px;scroll-margin-top:24px}}
+.turn-meta {{display:flex;align-items:baseline;gap:12px;font:13px/1.5 system-ui,sans-serif;color:var(--accent);margin-bottom:7px}}
+.turn-meta a {{font-size:12px;color:var(--muted);text-decoration:none}}
+.turn-meta a:hover {{text-decoration:underline}}
 #transcript-text mark {{background:var(--accent);color:var(--paper)}}
-@media print {{.transcript-controls,main>.volume {{display:none}}}}
+@media print {{.transcript-controls{{display:none}}}}
 </style>
 <section class="transcript-controls">
-<details id="transcript-import" open>
-<summary>{esc(t['import_label'])}</summary>
-<p>{esc(t['intro'])}</p>
-<label for="transcript-file">{esc(t['import_label'])} (.txt, .srt, .vtt, .md)</label>
-<input id="transcript-file" type="file" accept=".txt,.srt,.vtt,.md,text/plain,text/vtt">
-<textarea id="transcript-input" rows="7" aria-label="{esc(t['paste'])}" placeholder="{esc(t['paste'])}"></textarea>
-<button id="transcript-read" type="button">{esc(t['read'])}</button>
-<button id="transcript-clear" type="button">{esc(t['clear'])}</button>
+<details>
+<summary>{esc(t['source'])}</summary>
+<p><a href="https://www.youtube.com/watch?v=RYn8d5hmKgw">Original interview</a> · <a href="https://ulisten.ai/channels/diary-of-a-ceo/he-turned-down-200-million-to-warn-you-they-hid-the-60-page_RYn8d5hmKgw/transcript">uListen transcript</a></p>
+<p>Text from the supplied PDF. English transcript; not independently fact-checked.</p>
+</details>
+<details id="transcript-chapters">
+<summary>{esc(t['chapters'])} · {len(transcript['chapters'])}</summary>
+<ol class="chapter-list">{"".join(toc)}</ol>
 </details>
 <div id="transcript-find" hidden>
 <label for="transcript-query">{esc(t['search'])}</label>
 <input type="search" id="transcript-query">
-<button id="transcript-next" type="button">{esc(t['next'])}</button>
+<button id="transcript-next" type="button" disabled>{esc(t['next'])}</button>
 <span id="transcript-count" aria-live="polite"></span>
 </div>
-<p id="transcript-status" role="status" data-unsaved="{esc(t['unsaved'])}" data-restored="{esc(t['restored'])}"></p>
 </section>
-<article class="prose" id="transcript-text" aria-label="{esc(transcript_title)}" lang="en" tabindex="-1"></article>
+<article class="prose" id="transcript-text" aria-label="{esc(transcript_title)}" lang="en" tabindex="-1">{"".join(dialogue)}</article>
+<div class="end-mark" aria-hidden="true">◇</div>
 <a class="back-contents" href="{url('contents', lang)}">{u['back']}</a>
 <script src="assets/transcript.js" defer></script>
 </main>'''
