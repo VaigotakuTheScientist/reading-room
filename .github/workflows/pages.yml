@@ -1,29 +1,70 @@
 name: Publish reader
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: pages
   cancel-in-progress: false
+
 jobs:
-  publish:
-    runs-on: ubuntu-latest
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check out the upstream Atlas
+        uses: actions/checkout@v6
+        with:
+          repository: markov-root/atlas
+          ref: cb63f6a4c86f1309a53545f534a8b176bcdc95b0
+          path: .sources/atlas
+          persist-credentials: false
+      - name: Apply the Atlas reading edition
+        working-directory: .sources/atlas
+        run: git apply ../../reading-room/atlas.patch
+      - uses: actions/configure-pages@v6
+        id: pages
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: .sources/atlas/pnpm-lock.yaml
+      - name: Build The Retention Line and companion readings
+        run: python3 build.py
+      - name: Install Atlas dependencies
+        working-directory: .sources/atlas
+        run: pnpm install --frozen-lockfile
+      - name: Build the Atlas
+        working-directory: .sources/atlas
+        run: |
+          ATLAS_READING_ROOM_URL="${ROOM_URL%/}/" ATLAS_PAGES_URL="${ROOM_URL%/}/atlas" pnpm build
+        env:
+          ROOM_URL: ${{ steps.pages.outputs.base_url }}
+          SKIP_AUDIO_DOWNLOAD: '1'
+      - name: Assemble Reading Room
+        run: python3 reading-room/assemble.py --retention docs --atlas .sources/atlas/dist --output dist
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    needs: build
     steps:
-      - uses: actions/checkout@v4
-      - name: Build reader
-        run: python3 build.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-      - name: Deploy to GitHub Pages
+      - uses: actions/deploy-pages@v5
         id: deployment
-        uses: actions/deploy-pages@v4

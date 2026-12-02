@@ -1,4 +1,8 @@
-# The Retention Line
+# Reading Room
+
+[Reading Room](https://vaigotakuthescientist.github.io/retention-line/) is the home for The Retention Line, the AI Safety Atlas reading edition, the standalone story, and the interview transcript.
+
+## The Retention Line
 
 A quiet, mobile-friendly webnovel reader. Includes Volume I, *The Present That Never Was*, and Chapters 1–4 in the original Russian and English translation.
 
@@ -26,7 +30,7 @@ Before adding or translating chapters, read [TRANSLATION.md](TRANSLATION.md) and
 }
 ```
 
-Commit the changes to `main`. The included GitHub Actions workflow builds and publishes automatically once Pages is enabled. Contents and chapter navigation update automatically. The home page opens on the first chapter.
+Commit the changes to `main`. The included GitHub Actions workflow builds and publishes automatically once Pages is enabled. Contents and chapter navigation update automatically. The novel opens on the first chapter at `retention-line/` within Reading Room.
 
 For another volume, add an object to `volumes` with `number`, `title`, `title_ru`, and a `chapters` array. Both language versions are required; the build stops if one is missing rather than silently showing the wrong language.
 
@@ -37,7 +41,7 @@ python3 build.py
 python3 -m http.server 8000 --directory docs
 ```
 
-Open http://localhost:8000. Python 3 is the only build dependency.
+Open http://localhost:8000 to preview the novel and companion readings.
 
 ## Publish on GitHub Pages
 
@@ -45,9 +49,9 @@ Open http://localhost:8000. Python 3 is the only build dependency.
 2. In **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions**.
 3. Push to `main` or run **Actions → Publish reader → Run workflow**.
 
-Alternatively, select **Deploy from a branch**, branch `main`, folder `/docs`. With that option, run `python3 build.py` and commit the generated `docs/` after every content edit; disable the Actions workflow to avoid competing deployments.
+### AI Safety Atlas
 
-The site uses relative URLs and works under a repository subpath.
+The same workflow checks out the pinned [upstream Atlas](https://github.com/markov-root/atlas), applies [the reading edition patch](reading-room/atlas.patch), and builds it for the `atlas/` address. The patch and the homepage live in this repository. To edit the Atlas, apply the patch to a checkout of the upstream commit named in the workflow, edit that checkout, and regenerate the diff against the upstream commit. Node.js and pnpm are only needed for the Atlas build.
 
 ## Files
 

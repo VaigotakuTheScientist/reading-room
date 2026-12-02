@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Read The Retention Line and the AI Safety Atlas in one place.">
+  <title>Reading Room</title>
+  <link rel="icon" type="image/svg+xml" href="retention-line/assets/favicon.svg">
+  <script src="retention-line/assets/preferences.js"></script>
+  <link rel="stylesheet" href="retention-line/assets/style.css">
+  <style>
+    .room {
+      width: min(calc(100% - 2.5rem), 42rem);
+      margin-inline: auto;
+      padding-block: clamp(2.75rem, 9vw, 6rem) 3rem;
+    }
+    .room h1 {
+      font-size: clamp(2.5rem, 6vw, 3.75rem);
+      margin-bottom: 2rem;
+    }
+    .room ul { list-style: none; margin: 0; padding: 0; }
+    .room li { border-top: 1px solid var(--line); }
+    .room li:last-child { border-bottom: 1px solid var(--line); }
+    .room a { display: block; padding-block: 1.5rem; text-decoration: none; }
+    .room a:hover h2 { color: var(--accent); text-decoration: underline; }
+    .room h2 { font-size: 1.625rem; font-weight: normal; margin: 0 0 .45rem; }
+    .room p { color: var(--muted); font: 1rem/1.5 system-ui, sans-serif; margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="room">
+    <h1>Reading Room</h1>
+    <ul>
+      <li><a href="retention-line/">
+        <h2>The Retention Line</h2>
+        <p>Volume I, <i>The Present That Never Was</i>. English and Russian.</p>
+      </a></li>
+      <li><a href="atlas/">
+        <h2>AI Safety Atlas</h2>
+        <p>An open textbook on AI capabilities, risks, alignment, and governance.</p>
+      </a></li>
+      <li><a href="questionable-sequence.html">
+        <h2>A Sequence of Questionable Significance</h2>
+        <p>A standalone short story in English and Russian.</p>
+      </a></li>
+      <li><a href="nate-soares-interview.html">
+        <h2>Nate Soares interview transcript</h2>
+        <p>An AI safety interview with timestamps and chapter links.</p>
+      </a></li>
+    </ul>
+  </main>
+</body>
+</html>
