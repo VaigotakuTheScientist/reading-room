@@ -14,8 +14,8 @@ shutil.copytree(ROOT / 'assets', OUT / 'assets', dirs_exist_ok=True)
 (OUT / '.nojekyll').touch()
 
 UI = {
-    'en': dict(contents='Contents', skip='Skip to reading', controls='Reader controls', settings='Reading settings', colour='Page colour', system='System', paper='Paper', night='Night', size='Text size', width='Text width', full='Full width', language='Language', volume='Volume', chapter='Chapter', minutes='minute read', previous='← Previous chapter', next='Next chapter →', first='First chapter', caught='You’re all caught up.', navigation='Chapter navigation', back='Back to contents'),
-    'ru': dict(contents='Оглавление', skip='Перейти к чтению', controls='Настройки чтения', settings='Настройки чтения', colour='Цвет страницы', system='Как в системе', paper='Бумага', night='Ночь', size='Размер текста', width='Ширина текста', full='Во всю ширину', language='Язык', volume='Том', chapter='Глава', minutes='мин. чтения', previous='← Предыдущая глава', next='Следующая глава →', first='Первая глава', caught='Вы прочитали всё, что опубликовано.', navigation='Навигация по главам', back='К оглавлению'),
+    'en': dict(contents='Contents', skip='Skip to reading', controls='Reader controls', settings='Reading settings', colour='Page colour', system='System', paper='Paper', night='Night', size='Text size', width='Text width', full='Full width', language='Language', volume='Volume', chapter='Chapter', minutes='minute read', previous='Previous chapter', next='Next chapter', first='First chapter', caught='You’re all caught up.', navigation='Chapter navigation', back='Back to contents'),
+    'ru': dict(contents='Оглавление', skip='Перейти к чтению', controls='Настройки чтения', settings='Настройки чтения', colour='Цвет страницы', system='Как в системе', paper='Бумага', night='Ночь', size='Размер текста', width='Ширина текста', full='Во всю ширину', language='Язык', volume='Том', chapter='Глава', minutes='мин. чтения', previous='Предыдущая глава', next='Следующая глава', first='Первая глава', caught='Вы прочитали всё, что опубликовано.', navigation='Навигация по главам', back='К оглавлению'),
 }
 
 def esc(value):
@@ -102,12 +102,25 @@ for lang, u in UI.items():
         title = localized(chapter, 'title', lang)
         volume_title = localized(volume, 'title', lang)
         minutes = max(1, round(len(text.split()) / 220))
-        prev = (f'<a href="{url(chapters[i-1][1]["slug"], lang)}" rel="prev">{u["previous"]}</a>' if i else f'<span>{u["first"]}</span>')
-        nxt = (f'<a href="{url(chapters[i+1][1]["slug"], lang)}" rel="next">{u["next"]}</a>' if i + 1 < len(chapters) else f'<span>{u["caught"]}</span>')
+        previous_url = url(chapters[i - 1][1]['slug'], lang) if i else None
+        next_url = url(chapters[i + 1][1]['slug'], lang) if i + 1 < len(chapters) else None
+        previous = f'<a href="{previous_url}" rel="prev">← {u["previous"]}</a>' if previous_url else f'<span>{u["first"]}</span>'
+        following = f'<a href="{next_url}" rel="next">{u["next"]} →</a>' if next_url else f'<span>{u["caught"]}</span>'
+        arrows = []
+        if previous_url:
+            arrows.append(f'<a href="{previous_url}" rel="prev" aria-label="{u["previous"]}" title="{u["previous"]}">←</a>')
+        if next_url:
+            arrows.append(f'<a href="{next_url}" rel="next" aria-label="{u["next"]}" title="{u["next"]}">→</a>')
+        arrow_nav = f'<nav class="chapter-arrows" aria-label="{u["navigation"]}">{"".join(arrows)}</nav>' if arrows else ''
         body = f'''<main id="main" class="reading" tabindex="-1">
 <header class="chapter-heading">
+<div class="chapter-heading-row">
+<div>
 <p class="eyebrow">{u['volume']} {esc(volume['number'])}</p>
 <p class="volume-title">{esc(volume_title)}</p>
+</div>
+{arrow_nav}
+</div>
 <p class="chapter-number">{u['chapter']} {esc(chapter['number'])}</p>
 <h1>{esc(title)}</h1>
 <p class="reading-time">{minutes} {u['minutes']}</p>
@@ -116,7 +129,7 @@ for lang, u in UI.items():
 {prose(text, lang)}
 </article>
 <div class="end-mark" aria-hidden="true">◇</div>
-<nav class="chapter-nav" aria-label="{u['navigation']}">{prev}{nxt}</nav>
+<nav class="chapter-nav" aria-label="{u['navigation']}">{previous}{following}</nav>
 <a class="back-contents" href="{url('contents', lang)}">{u['back']}</a>
 </main>'''
         description = f"{book_title} — {u['volume']} {volume['number']}: {volume_title}. {u['chapter']} {chapter['number']}: {title}."

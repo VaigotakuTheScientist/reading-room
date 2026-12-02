@@ -3387,7 +3387,7 @@ index 2f56d61..6fd775c 100644
 +return Astro.redirect(sitePath(`/chapters/${version}/${chapter.slug}/${chapter.sections[0].slug}`), 301);
  ---
 diff --git a/src/pages/chapters/[version]/[chapter]/[section].astro b/src/pages/chapters/[version]/[chapter]/[section].astro
-index d7dad43..5a40905 100644
+index d7dad43..041fa5f 100644
 --- a/src/pages/chapters/[version]/[chapter]/[section].astro
 +++ b/src/pages/chapters/[version]/[chapter]/[section].astro
 @@ -1,4 +1,5 @@
@@ -3405,7 +3405,16 @@ index d7dad43..5a40905 100644
  
  function getSectionInfo(ref: SectionRef | null) {
      if (!ref) return null;
-@@ -82,11 +83,14 @@ const nextSectionAudio = nextInfo ? resolveSectionAudio(nextInfo.chapter.number,
+@@ -77,16 +78,21 @@ function getSectionInfo(ref: SectionRef | null) {
+-
++
+ const prevInfo = getSectionInfo(section.prevSection);
+ const nextInfo = getSectionInfo(section.nextSection);
++const previousUrl = prevInfo && sitePath(`/chapters/${version}/${prevInfo.chapter.slug}/${prevInfo.section.slug}/`);
++const nextUrl = nextInfo && sitePath(`/chapters/${version}/${nextInfo.chapter.slug}/${nextInfo.section.slug}/`);
+ const nextSectionAudio = nextInfo ? resolveSectionAudio(nextInfo.chapter.number, nextInfo.section.number, nextInfo.section.audioLink) : null;
+-
++
  // Check if this is the last section in the textbook
  const isLastSection = section.nextSection === null;
  
@@ -3422,7 +3431,7 @@ index d7dad43..5a40905 100644
  ---
  <Fragment set:html={`<!--
      AI Safety Atlas - the open textbook for AI Safety
-@@ -111,60 +115,20 @@ const paper = resolveResource(chapter.meta.paper);
+@@ -111,60 +117,28 @@ const paper = resolveResource(chapter.meta.paper);
      description: pageDescription ?? '',
      audio: !!sectionAudio,
      edition: `Edition ${version.replace('v', '')}`,
@@ -3482,7 +3491,15 @@ index d7dad43..5a40905 100644
 -                        <div role="tabpanel" id="panel-audio" aria-labelledby="tab-audio" class="media-panel" data-panel="audio">
 +}}>
 +    <header class="reader-heading" slot="header">
-+        <p data-narration-heading class="reader-kicker">Chapter {chapter.number} · {chapter.title}</p>
++        <div class="reader-heading-row">
++            <p data-narration-heading class="reader-kicker">Chapter {chapter.number} · {chapter.title}</p>
++            {(previousUrl || nextUrl) && (
++                <nav class="reader-arrows" aria-label="Section navigation">
++                    {previousUrl && <a rel="prev" href={previousUrl} aria-label="Previous section" title="Previous section">←</a>}
++                    {nextUrl && <a rel="next" href={nextUrl} aria-label="Next section" title="Next section">→</a>}
++                </nav>
++            )}
++        </div>
 +        <h1 data-narration-heading class="reader-title">{section.title}</h1>
 +        <div class="reader-meta">
 +            <span>{formatReadingTime(section.readingTimeInSeconds)} read</span>
@@ -3497,7 +3514,7 @@ index d7dad43..5a40905 100644
                              {audioSourceOptions.length > 0 && (
                              <div class="mb-3 flex items-center gap-1 text-[11px] text-gray-400" role="group" aria-label="Audio source (development only)" data-audio-source-switch>
                                  <span class="mr-1">source: <span data-audio-source-label>{sectionAudio ? sectionAudio.source : 'none'}</span></span>
-@@ -182,135 +146,57 @@ const paper = resolveResource(chapter.meta.paper);
+@@ -182,135 +156,57 @@ const paper = resolveResource(chapter.meta.paper);
                                  ))}
                              </div>
                              )}
@@ -3555,7 +3572,7 @@ index d7dad43..5a40905 100644
 -                            ) : (
 -                            <p class="text-sm text-gray-500">Audio is not available for this section right now.</p>
 -                            )}
-                         </div>
+-                        </div>
 -
 -                        {/* Resources panel */}
 -                        <div role="tabpanel" id="panel-resources" aria-labelledby="tab-resources" class="media-panel hidden" data-panel="resources">
@@ -3588,7 +3605,7 @@ index d7dad43..5a40905 100644
 -                                </li>
 -                                )}
 -                            </ul>
--                        </div>
+                         </div>
 -
 -                        {/* Video panel */}
 -                        {hasVideo && (
@@ -3674,7 +3691,7 @@ index d7dad43..5a40905 100644
          {section.nodes.map(node => <NodeRenderer node={node} />)}
  
          {section.footnotes && section.footnotes.length > 0 && (
-@@ -336,7 +222,7 @@ const paper = resolveResource(chapter.meta.paper);
+@@ -336,7 +232,7 @@ const paper = resolveResource(chapter.meta.paper);
              where a reader who has just followed a citation expects to land. */}
          <Bibliography
            references={sectionReferences(section)}
@@ -3683,7 +3700,7 @@ index d7dad43..5a40905 100644
          />
  
          {section.number === 1 && chapter.meta.acknowledgements && chapter.meta.acknowledgements.length > 0 && (
-@@ -348,120 +234,98 @@ const paper = resolveResource(chapter.meta.paper);
+@@ -348,120 +244,98 @@ const paper = resolveResource(chapter.meta.paper);
          </>
          )}
  
@@ -3702,18 +3719,18 @@ index d7dad43..5a40905 100644
 -                <Icon name="tabler:chevron-left" class="size-3.5" />
 -                <span>Previous</span>
 +    <nav class="reader-neighbors" aria-label="Section navigation">
-+        {prevInfo && (
-+            <a rel="prev" href={sitePath(`/chapters/${version}/${prevInfo.chapter.slug}/${prevInfo.section.slug}`)}>
++        {prevInfo && previousUrl && (
++            <a rel="prev" href={previousUrl}>
 +                <span>Previous section</span>
 +                {prevInfo.section.title}
-+            </a>
-+        )}
-+        {nextInfo && (
-+            <a rel="next" href={sitePath(`/chapters/${version}/${nextInfo.chapter.slug}/${nextInfo.section.slug}`)}>
-+                <span>Next section</span>
-+                {nextInfo.section.title}
              </a>
 -            )}
++        )}
++        {nextInfo && nextUrl && (
++            <a rel="next" href={nextUrl}>
++                <span>Next section</span>
++                {nextInfo.section.title}
++            </a>
 +        )}
 +    </nav>
  
@@ -4503,10 +4520,10 @@ index 68736a3..b017a2a 100644
    @apply text-xs font-medium tabular-nums text-gray-900 bg-gray-50 rounded-md;
 diff --git a/src/styles/reading-edition.css b/src/styles/reading-edition.css
 new file mode 100644
-index 0000000..4476845
+index 0000000..61c876b
 --- /dev/null
 +++ b/src/styles/reading-edition.css
-@@ -0,0 +1,576 @@
+@@ -0,0 +1,605 @@
 +:root {
 +  color-scheme: light;
 +  --reader-paper: #f8f5ee;
@@ -4702,6 +4719,35 @@ index 0000000..4476845
 +  border-bottom: 1px solid var(--reader-line);
 +  padding-bottom: 1.75rem;
 +  margin-bottom: 2.25rem;
++}
++
++.reader-heading-row {
++  display: flex;
++  align-items: flex-start;
++  justify-content: space-between;
++  gap: .75rem;
++}
++.reader-arrows {
++  display: grid;
++  grid-template-columns: repeat(2, 44px);
++  gap: 8px;
++}
++.reader-arrows a {
++  display: grid;
++  place-items: center;
++  min-height: 44px;
++  border: 1px solid var(--reader-line);
++  border-radius: 6px;
++  font: 20px/1 system-ui, sans-serif;
++  text-decoration: none;
++}
++.reader-arrows a[rel="next"] {
++  grid-column: 2;
++}
++.reader-arrows a:hover,
++.reader-arrows a:focus-visible {
++  color: var(--reader-accent);
++  background: var(--reader-panel);
 +}
 +
 +.reader-kicker {
@@ -5067,7 +5113,7 @@ index 0000000..4476845
 +}
 +
 +@media print {
-+  :is(.reader-topbar, .reader-skip, .reader-section-actions, .reader-neighbors, .reader-resources, .reader-player) {
++  :is(.reader-topbar, .reader-skip, .reader-arrows, .reader-section-actions, .reader-neighbors, .reader-resources, .reader-player) {
 +    display: none;
 +  }
 +  [data-atlas-reader] {

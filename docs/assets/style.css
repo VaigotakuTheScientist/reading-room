@@ -8,3 +8,29 @@
 .language-switch{display:flex;align-items:center;gap:4px;white-space:nowrap}.language-switch a{padding:8px;border-radius:4px;text-decoration:none;color:var(--muted)}.language-switch a[aria-current="true"]{background:var(--line);color:var(--ink)}.language-switch a:hover{color:var(--ink);text-decoration:underline}.settings-panel{width:280px}.settings label{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}.settings output{float:none;white-space:nowrap}.wordmark{flex-shrink:0}
 @media(max-width:600px){.site-header{flex-wrap:wrap}.tools{margin-left:auto;gap:10px}.language-switch a{padding:8px 6px}.settings-panel{max-width:calc(100vw - 40px)}}
 @media print{.reading{max-width:none}}
+.chapter-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.chapter-arrows {
+  display: grid;
+  grid-template-columns: repeat(2, 44px);
+  gap: 8px;
+}
+.chapter-arrows a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: 20px/1 system-ui, sans-serif;
+  text-decoration: none;
+}
+.chapter-arrows a[rel="next"] { grid-column: 2; }
+.chapter-arrows a:hover, .chapter-arrows a:focus-visible {
+  color: var(--accent);
+  background: var(--panel);
+}
+@media print { .chapter-arrows { display: none; } }
