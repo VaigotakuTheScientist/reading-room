@@ -4489,7 +4489,7 @@ index 0000000..3e8a311
 +    <h1 class="text-4xl font-display">Reading edition</h1>
 +    <div class="mt-8 space-y-5 text-lg leading-relaxed text-gray-700">
 +      <p>This independent edition adapts the <a class="underline" href="https://ai-safety-atlas.com/">AI Safety Atlas</a> by Markov Grey, Charbel-Raphaël Segerie, and colleagues at the French Center for AI Safety (CeSIA).</p>
-+      <p>The adaptation adds appearance settings, typography, and a dark palette inspired by <a class="underline" href="https://vaigotakuthescientist.github.io/retention-line/volume-1-chapter-1.html">Retention Line</a>.</p>
++      <p>The adaptation adds appearance settings, typography, and a dark palette inspired by <a class="underline" href="../../retention-line/">The Retention Line</a>.</p>
 +      <p>Textbook content is available under <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> unless otherwise credited. Figures retain their original source credits. The <a class="underline" href="https://github.com/markov-root/atlas/tree/cb63f6a4c86f1309a53545f534a8b176bcdc95b0">upstream source</a> is MIT-licensed. Read the <a class="underline" href={sitePath("/atlas-license.txt")}>full license and copyright notice</a>.</p>
 +      <p>The Atlas team handles teaching, certification, and feedback submissions.</p>
 +    </div>
@@ -5198,3 +5198,12 @@ index b9d9382..792e693 100644
        const png = readFileSync(join(dist, imageUrl.pathname.slice(1)));
        expect(png.subarray(0, 8).toString('hex')).toBe('89504e470d0a1a0a');
        expect(png.readUInt32BE(16)).toBe(1200);
+diff --git a/src/textbook-loader/transformer.ts b/src/textbook-loader/transformer.ts
+index c7136f2..506c0c3 100644
+--- a/src/textbook-loader/transformer.ts
++++ b/src/textbook-loader/transformer.ts
+@@ -548,3 +548,3 @@ export class Transformer {
+       if (content.trim() === '' && baseAttrs.link !== null) {
+-        baseAttrs.link = false
++        baseAttrs.link = null
+       }

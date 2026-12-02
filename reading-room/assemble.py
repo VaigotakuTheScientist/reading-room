@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble the Reading Room from the two readers' static build outputs."""
+"""Assemble Reading Room from the two readers' static build outputs."""
 
 import argparse
 import re
@@ -7,25 +7,34 @@ import shutil
 from pathlib import Path
 
 
-def link_to_room(page, css_class, label):
+def link_to_room(page, home):
     markup = page.read_text(encoding="utf-8")
-    pattern = rf'<a class="{css_class}" href="[^"]+">[^<]+</a>'
-    link = f'<a class="{css_class}" href="../">{label}</a>'
-    markup, changed = re.subn(pattern, link, markup, count=1)
-    if changed != 1:
-        raise ValueError(f"Could not find the homepage wordmark in {page}")
+    label = "Читальный зал" if page.name.endswith(".ru.html") else "Reading Room"
+    markup = re.sub(
+        r'<a class="wordmark" href="[^"]+">[^<]+</a>',
+        f'<a class="wordmark" href="{home}">{label}</a>',
+        markup,
+        count=1,
+    )
+    markup = re.sub(
+        r'(<a [^>]*\bdata-room-home href=")[^"]+(")',
+        rf'\g<1>{home}\2',
+        markup,
+    )
     page.write_text(markup, encoding="utf-8")
 
 
 def assemble(retention, atlas, output):
-    # Preserve the novel's published URLs as well as its new entry point.
+    # Publish both the original reading URLs and the nested novel reader.
     output.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(retention, output)
+    nested = output / "retention-line"
+    shutil.copytree(retention, nested)
+    for folder, home in ((output, "./"), (nested, "../")):
+        for page in folder.glob("*.html"):
+            link_to_room(page, home)
     shutil.copyfile(Path(__file__).with_name("index.html"), output / "index.html")
-    shutil.copytree(retention, output / "retention-line")
     shutil.copytree(atlas, output / "atlas")
-    link_to_room(output / "retention-line" / "index.html", "wordmark", "Reading Room")
-    link_to_room(output / "retention-line" / "index.ru.html", "wordmark", "Читальный зал")
     (output / ".nojekyll").touch()
 
 
