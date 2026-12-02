@@ -8,11 +8,15 @@ import shutil
 from pathlib import Path
 
 
-def progress_script(page, output, work):
-    src = Path(os.path.relpath(output / "reading-progress.js", page.parent)).as_posix()
+def reader_head(page, output, work):
+    room_root = Path(os.path.relpath(output, page.parent))
+    scripts = ["reading-progress.js"]
+    if work in {"novel", "atlas"}:
+        scripts.append("reading-navigation.js")
+    includes = "".join(f'<script src="{(room_root / name).as_posix()}" defer></script>' for name in scripts)
     return (
         f'<meta name="reading-room-work" content="{work}">'
-        f'<script src="{src}" defer></script>\n</head>'
+        f'{includes}\n</head>'
     )
 
 
@@ -36,7 +40,7 @@ def link_to_room(page, output, home):
             work = "story"
         elif page.name.startswith("nate-soares-interview."):
             work = "interview"
-        markup = markup.replace("</head>", progress_script(page, output, work), 1)
+        markup = markup.replace("</head>", reader_head(page, output, work), 1)
     page.write_text(markup, encoding="utf-8")
 
 
@@ -49,13 +53,13 @@ def assemble(retention, atlas, output):
     for folder, home in ((output, "./"), (nested, "../")):
         for page in folder.glob("*.html"):
             link_to_room(page, output, home)
-    shutil.copyfile(Path(__file__).with_name("index.html"), output / "index.html")
-    shutil.copyfile(Path(__file__).with_name("reading-progress.js"), output / "reading-progress.js")
+    for name in ("index.html", "reading-progress.js", "reading-navigation.js"):
+        shutil.copyfile(Path(__file__).with_name(name), output / name)
     shutil.copytree(atlas, output / "atlas")
     for page in (output / "atlas" / "chapters").glob("*/*/*/index.html"):
         markup = page.read_text(encoding="utf-8")
         if "data-chapter-article" in markup:
-            page.write_text(markup.replace("</head>", progress_script(page, output, "atlas"), 1), encoding="utf-8")
+            page.write_text(markup.replace("</head>", reader_head(page, output, "atlas"), 1), encoding="utf-8")
     (output / ".nojekyll").touch()
 
 
