@@ -3901,10 +3901,10 @@ index 30a697a..fef8f36 100644
 +return Astro.redirect(sitePath(`/chapters/${version}/${chapter.slug}/${chapter.sections[0].slug}`), 301);
  ---
 diff --git a/src/pages/index.astro b/src/pages/index.astro
-index 27485f7..a57e81a 100644
+index 27485f7..25a844b 100644
 --- a/src/pages/index.astro
 +++ b/src/pages/index.astro
-@@ -1,254 +1,40 @@
+@@ -1,254 +1,6 @@
  ---
 -import Default from "@/layouts/Default.astro";
 -import Header from "@/components/Header.astro"
@@ -3951,15 +3951,11 @@ index 27485f7..a57e81a 100644
 -function getChapterTitle(chapterNum: number) {
 -  return chapterLookup.get(chapterNum)?.title ?? `Chapter ${chapterNum}`;
 -}
--
-+import BaseHead from '@/components/BaseHead.astro';
-+import DocSearchProvider from '@/components/DocSearchProvider.astro';
-+import ReaderHeader from '@/components/ReaderHeader.astro';
 +import { getFirstChapterUrl } from '@/lib/textbooks';
 +import { sitePath } from '@/lib/site-path';
+-
 +
-+const startUrl = sitePath(await getFirstChapterUrl());
-+const description = 'A free textbook on AI capabilities, risks, alignment, and governance.';
++return Astro.redirect(sitePath(`${await getFirstChapterUrl()}/`), 301);
  ---
 -<Default title="The Open Textbook for AI Safety" description="A comprehensive, free resource covering AI capabilities, risks, alignment, and governance. Written by researchers from the French Center for AI Safety." noHeader>
 -    <!-- Navbar -->
@@ -4167,36 +4163,6 @@ index 27485f7..a57e81a 100644
 -        </div>
 -    </section>
 -</Default>
-+<html lang="en">
-+  <head>
-+    <meta charset="utf-8" />
-+    <meta name="viewport" content="width=device-width, initial-scale=1" />
-+    <BaseHead title="The Open Textbook for AI Safety" description={description} />
-+  </head>
-+  <body data-atlas-reader>
-+    <DocSearchProvider />
-+    <ReaderHeader />
-+
-+    <main id="reader-content" class="reader-text-frame reader-home" tabindex="-1">
-+      <h1 class="reader-title">The open textbook for AI safety</h1>
-+      <p class="reader-home-intro">{description}</p>
-+
-+      <nav class="reader-home-links" aria-label="Get started">
-+        <a class="reader-home-start" href={startUrl}>Read the textbook</a>
-+        <a href={sitePath('/teach/')}>Teach a course</a>
-+        <a href={sitePath('/get-certified/')}>Get certified</a>
-+      </nav>
-+
-+      <footer class="reader-home-credit">
-+        <p>Written by Markov Grey, Charbel-Raphaël Segerie, and colleagues at the <a href="https://cesia.org">French Center for AI Safety</a>.</p>
-+        <nav aria-label="About the Atlas">
-+          <a href={sitePath('/bibliography/')}>Bibliography</a>
-+          <a href={sitePath('/reading-edition/')}>Credits and license</a>
-+        </nav>
-+      </footer>
-+    </main>
-+  </body>
-+</html>
 diff --git a/src/pages/read/[...version].astro b/src/pages/read/[...version].astro
 index 7706843..7d78cf3 100644
 --- a/src/pages/read/[...version].astro
@@ -4476,7 +4442,7 @@ index 7706843..7d78cf3 100644
 +</html>
 diff --git a/src/pages/reading-edition.astro b/src/pages/reading-edition.astro
 new file mode 100644
-index 0000000..3e8a311
+index 0000000..b5b7ee5
 --- /dev/null
 +++ b/src/pages/reading-edition.astro
 @@ -0,0 +1,15 @@
@@ -4491,7 +4457,7 @@ index 0000000..3e8a311
 +      <p>This independent edition adapts the <a class="underline" href="https://ai-safety-atlas.com/">AI Safety Atlas</a> by Markov Grey, Charbel-Raphaël Segerie, and colleagues at the French Center for AI Safety (CeSIA).</p>
 +      <p>The adaptation adds appearance settings, typography, and a dark palette inspired by <a class="underline" href="../../retention-line/">The Retention Line</a>.</p>
 +      <p>Textbook content is available under <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> unless otherwise credited. Figures retain their original source credits. The <a class="underline" href="https://github.com/markov-root/atlas/tree/cb63f6a4c86f1309a53545f534a8b176bcdc95b0">upstream source</a> is MIT-licensed. Read the <a class="underline" href={sitePath("/atlas-license.txt")}>full license and copyright notice</a>.</p>
-+      <p>The Atlas team handles teaching, certification, and feedback submissions.</p>
++      <p>The Atlas team provides <a class="underline" href={sitePath('/teach/')}>teaching resources</a> and <a class="underline" href={sitePath('/get-certified/')}>certification</a>. See the <a class="underline" href={sitePath('/bibliography/')}>bibliography</a> for textbook references.</p>
 +    </div>
 +  </main>
 +</Default>
@@ -4537,10 +4503,10 @@ index 68736a3..b017a2a 100644
    @apply text-xs font-medium tabular-nums text-gray-900 bg-gray-50 rounded-md;
 diff --git a/src/styles/reading-edition.css b/src/styles/reading-edition.css
 new file mode 100644
-index 0000000..d6da6ed
+index 0000000..4476845
 --- /dev/null
 +++ b/src/styles/reading-edition.css
-@@ -0,0 +1,624 @@
+@@ -0,0 +1,576 @@
 +:root {
 +  color-scheme: light;
 +  --reader-paper: #f8f5ee;
@@ -4876,54 +4842,6 @@ index 0000000..d6da6ed
 +}
 +[data-atlas-reader]:has(.reader-player:not(.hidden)) .jump-to-current {
 +  bottom: calc(7rem + env(safe-area-inset-bottom, 0px));
-+}
-+
-+.reader-home {
-+  padding-top: clamp(3.25rem, 9vw, 6.5rem);
-+}
-+.reader-home .reader-title {
-+  max-width: 34rem;
-+  font-size: clamp(2.5rem, 6vw, 3.75rem);
-+}
-+.reader-home-intro {
-+  max-width: 34rem;
-+  margin-top: 1.15rem;
-+  color: var(--reader-muted);
-+  font: var(--reading-size)/1.65 Georgia, 'Times New Roman', serif;
-+}
-+.reader-home-links {
-+  display: flex;
-+  flex-wrap: wrap;
-+  gap: .8rem 1.35rem;
-+  margin-top: 2rem;
-+  font: .9375rem/1.5 system-ui, sans-serif;
-+}
-+.reader-home-links a {
-+  text-decoration: underline;
-+  text-decoration-color: var(--reader-line);
-+  text-underline-offset: .25em;
-+}
-+.reader-home-links a:hover,
-+.reader-home-links .reader-home-start {
-+  color: var(--reader-accent);
-+  text-decoration-color: currentColor;
-+}
-+.reader-home-credit {
-+  border-top: 1px solid var(--reader-line);
-+  margin-top: 2.5rem;
-+  padding-top: 1.25rem;
-+  color: var(--reader-muted);
-+  font: .875rem/1.65 system-ui, sans-serif;
-+}
-+.reader-home-credit a {
-+  text-decoration: underline;
-+  text-underline-offset: .2em;
-+}
-+.reader-home-credit nav {
-+  display: flex;
-+  flex-wrap: wrap;
-+  gap: .4rem 1.1rem;
-+  margin-top: .5rem;
 +}
 +
 +.reader-contents-heading {
