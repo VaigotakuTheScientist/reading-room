@@ -51,7 +51,7 @@
       }
     }, 250);
   }, {passive:true});
-  if (!location.hash) {
+  if (!location.hash && new URLSearchParams(location.search).get('resume') !== '1') {
     try {
       const saved = document.getElementById(localStorage.getItem(key));
       if (saved && article.contains(saved)) requestAnimationFrame(() => saved.scrollIntoView({block:'start'}));

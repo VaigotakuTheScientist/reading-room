@@ -2,12 +2,21 @@
 """Assemble Reading Room from the two readers' static build outputs."""
 
 import argparse
+import os
 import re
 import shutil
 from pathlib import Path
 
 
-def link_to_room(page, home):
+def progress_script(page, output, work):
+    src = Path(os.path.relpath(output / "reading-progress.js", page.parent)).as_posix()
+    return (
+        f'<meta name="reading-room-work" content="{work}">'
+        f'<script src="{src}" defer></script>\n</head>'
+    )
+
+
+def link_to_room(page, output, home):
     markup = page.read_text(encoding="utf-8")
     label = "Читальный зал" if page.name.endswith(".ru.html") else "Reading Room"
     markup = re.sub(
@@ -21,6 +30,13 @@ def link_to_room(page, home):
         rf'\g<1>{home}\2',
         markup,
     )
+    if "<article " in markup:
+        work = "novel"
+        if page.name.startswith("questionable-sequence."):
+            work = "story"
+        elif page.name.startswith("nate-soares-interview."):
+            work = "interview"
+        markup = markup.replace("</head>", progress_script(page, output, work), 1)
     page.write_text(markup, encoding="utf-8")
 
 
@@ -32,9 +48,14 @@ def assemble(retention, atlas, output):
     shutil.copytree(retention, nested)
     for folder, home in ((output, "./"), (nested, "../")):
         for page in folder.glob("*.html"):
-            link_to_room(page, home)
+            link_to_room(page, output, home)
     shutil.copyfile(Path(__file__).with_name("index.html"), output / "index.html")
+    shutil.copyfile(Path(__file__).with_name("reading-progress.js"), output / "reading-progress.js")
     shutil.copytree(atlas, output / "atlas")
+    for page in (output / "atlas" / "chapters").glob("*/*/*/index.html"):
+        markup = page.read_text(encoding="utf-8")
+        if "data-chapter-article" in markup:
+            page.write_text(markup.replace("</head>", progress_script(page, output, "atlas"), 1), encoding="utf-8")
     (output / ".nojekyll").touch()
 
 
