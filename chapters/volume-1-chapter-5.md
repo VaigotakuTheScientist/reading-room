@@ -207,3 +207,251 @@ Kael nodded.
 They were taken to a separate section.
 
 No ecclesiastical symbols, no armed guards. Just two chairs and a recording crystal that preserved sound without a visual image of the room.
+
+Eira sat opposite him.
+
+“Do you consider your decision right?”
+
+Kael had expected a question about the sequence of his actions.
+
+This one was worse.
+
+He thought.
+
+“I consider it the best justified of the options available at the time.”
+
+“Those are not the same thing.”
+
+“Which is why I did not say ‘right’.”
+
+Eira looked him in the eye for a while.
+
+“Good.”
+
+“Why?”
+
+“Too many people in the Triunity begin calling what is necessary righteous. Usually, necessity becomes suspiciously convenient immediately afterwards.”
+
+Kael shifted slightly in his seat.
+
+That was the second answer he had not expected from her.
+
+“You do not consider necessity a moral justification?”
+
+“I consider necessity and guilt capable of existing simultaneously. You killed a man.”
+
+“Yes.”
+
+“Possibly preventing a considerably greater threat.”
+
+“Possibly.”
+
+“One does not cancel the other.”
+
+Kael nodded.
+
+“I agree with that.”
+
+“Does that make you feel any better?”
+
+“No.”
+
+“Good.”
+
+“Once again, you are calling an unpleasant state good.”
+
+“Because if a well-constructed argument had made you feel better after killing a man, I would start asking other questions.”
+
+She questioned him for almost an hour.
+
+Not once did she ask whether Kael regretted it.
+
+Instead, she returned several times to the mechanism itself: when the map had changed, how quickly the line had appeared, what had happened to the spatial readings, what ways of stopping Noren had been discussed, why Kael had ruled out Coupling, and why he had preferred an ordinary knife to a mana technique.
+
+Several questions were repeated in a different form.
+
+Kael understood why.
+
+“You are checking whether I constructed the causal sequence after the outcome.”
+
+“Yes.”
+
+“Correct.”
+
+“You are remarkably calm about your own interrogation.”
+
+“If the method is sound, I find it difficult to object to the method.”
+
+“And the outcome?”
+
+“That depends on the outcome.”
+
+Eira leant back slightly.
+
+“You are an exceedingly Elgarian person.”
+
+“That is the second time somebody has said that to me today.”
+
+“The day is still young.”
+
+Towards the end of the conversation, she closed her notes.
+
+“Your conclusion remains probabilistic for now. But the cessation of the process following your intervention is sufficiently evident that the legal determination cannot be made independently of the nature of Retention.”
+
+“An unexpectedly reassuring sentence.”
+
+“Do not get used to it. Nobody has handed you a declaration of innocence.”
+
+“I did not ask for one.”
+
+At the exit, Kael looked at her weapon again.
+
+From closer up this time.
+
+The shaft was longer than was convenient for an ordinary room, but the woman handled it as though the space around her automatically took this problem into account. The central point allowed a straight thrust, almost as with a spear. The side blade was narrower than a halberd’s and did not broaden into a massive axe head. Its shape more closely resembled a greatly elongated blade growing from the shaft at an acute angle.
+
+Eira noticed his gaze.
+
+“You have been trying to decide what that is for about five minutes.”
+
+“I decided almost immediately. But I dislike the result.”
+
+“A halberd?”
+
+“Structurally close.”
+
+“Then you were wrong.”
+
+Kael looked up.
+
+“Then correct me.”
+
+She took the weapon from the wall.
+
+Even the movement was telling: instead of the usual adjustment of her grip to accommodate a heavy weapon head, Eira easily slid the shaft along her palm and set its lower end on the floor.
+
+“In the Triunity, we call it a valteria.”
+
+Kael repeated the word to himself.
+
+“A separate class?”
+
+“Yes. The halberd arose as an answer to heavy armour. The axe cuts, the hook pulls a rider from the saddle, and the point works like a spear. The valteria was designed for magical combat. It does not try to be three weapons at once.”
+
+Eira turned the shaft.
+
+“Look at the blade.”
+
+Kael looked.
+
+“Too narrow for a heavy chopping blow.”
+
+“Because it is not supposed to stop moving after the cut. You do not chop with a valteria as you would with an axe. You carry it through the trajectory.”
+
+She slowly demonstrated the movement.
+
+A straight thrust became a short turn of the wrists, after which the side blade passed along a line almost without stopping. The shaft then returned to position for the next thrust.
+
+“So, a spear-based weapon with the possibility of a continuous transition into a cut.”
+
+“Closer.”
+
+“And the opposite projection is not a hook.”
+
+“A counterweight and a point of engagement. You can catch a weapon with it, but its main purpose is to change the axis of rotation.”
+
+Kael looked at the shape again.
+
+“The centre of mass is still too far forward.”
+
+“For someone who always experiences the same gravity.”
+
+He fell silent.
+
+Eira smiled.
+
+“Now you understand.”
+
+“You change the weight of the weapon head during movement.”
+
+“Not just the weight. The direction in which the weapon prefers to fall.”
+
+She ran a finger along the shaft.
+
+“At the moment of the thrust, the head hardly pulls downwards. Before the transition into the cut, I allow it to become heavier and assign a new vector. Thus a movement which would require an ordinary fighter to stop and accelerate again becomes, for me, a continuation of the first.”
+
+Kael pictured the trajectory.
+
+“Then the opponent sees the beginning of a spear attack, blocks the line of the thrust, and a moment later that same movement becomes a cut under a different direction of gravity.”
+
+“Exactly.”
+
+“An illusion conceals the moment of change.”
+
+Eira narrowed her eyes slightly.
+
+“Have you really never seen me fight?”
+
+“No.”
+
+“Then where did the illusions come from?”
+
+“The title She Who Casts Down the Sky explains gravity. Your weapon explains the need to change trajectory. Air is the most obvious way to compensate for the movement of your body with such a technique. Illusion remains the most practical way of concealing the moment of transition.”
+
+“‘Most practical’?”
+
+“Of the seventeen possibilities I had time to consider.”
+
+“Seventeen.”
+
+“Some were improbable.”
+
+Eira laughed quietly.
+
+“A valteria is usually used more simply. My technique has indeed adapted it to archē.”
+
+“Does the weapon have a name of its own?”
+
+“It does.”
+
+Kael waited.
+
+She did not continue.
+
+“Is that also a personal question?”
+
+“No. I am merely interested in how many seconds you can go without asking.”
+
+Kael did not answer immediately. Eira had evidently decided to use the pause to count.
+
+Eira smiled even more broadly.
+
+“Four.”
+
+“Five.”
+
+“No. I was counting.”
+
+“Then your counting methodology requires independent review.”
+
+She returned the weapon to the wall.
+
+“You will hear its name when I have to use it for its intended purpose.”
+
+“Unnecessary dramatisation.”
+
+“Sometimes it is useful.”
+
+“Scientifically questionable.”
+
+“Practically effective.”
+
+Kael unexpectedly realised that he was enjoying the conversation.
+
+This was somewhat inconvenient.
+
+Afterwards, the individual testimonies began to be recorded.
+
+Each member of the team recounted only what they had seen and heard themselves. Phrases such as ‘Taven noticed’ or ‘Ilsa said’ were immediately interrupted: the commission separated the witness’s own perceptions from information received from others.
+
+When Kael came out, Eira explained the reason.
