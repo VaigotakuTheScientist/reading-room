@@ -455,3 +455,211 @@ Afterwards, the individual testimonies began to be recorded.
 Each member of the team recounted only what they had seen and heard themselves. Phrases such as ‘Taven noticed’ or ‘Ilsa said’ were immediately interrupted: the commission separated the witness’s own perceptions from information received from others.
 
 When Kael came out, Eira explained the reason.
+
+“In the Triunity, we use a similar procedure when investigating mass visions, revelations, and possessions. If people discuss what they experienced before giving testimony, within a few hours it becomes impossible to tell where their own memories end and somebody else’s begin.”
+
+“Contamination of memories.”
+
+“We call it ‘concordant testimony’.”
+
+“The term suggests that the problem is not merely an error of memory.”
+
+“Sometimes a group is capable of creating a version of an event more stable than any individual testimony.”
+
+Kael tried to find an objection and discovered, to his annoyance, that it did not survive the first examination.
+
+“That is an unexpectedly reasonable religious procedure.”
+
+“Are you surprised?”
+
+“Somewhat.”
+
+“Because it is religious?”
+
+“Because it is reasonable and religious at the same time.”
+
+Eira stopped.
+
+So did Kael.
+
+“Was that an attempt at a joke?”
+
+“A cultural observation.”
+
+“You will need to learn to distinguish between those concepts.”
+
+The testimonies had been collected by noon.
+
+The comparison began afterwards.
+
+Not directly.
+
+The commission first converted everything into abstract parameters, removing the names, words, and spatial details that might cause the witnesses to reconstruct a shared picture.
+
+On one transparent plate, they marked the vector Kael remembered.
+
+On the second, the metric change in space.
+
+On the third, the sequence of events.
+
+On the fourth, the technical form of the branch that had been appearing.
+
+On the fifth, Noren’s condition immediately before his death.
+
+Kael was present as an analyst, but was not told whose each layer was.
+
+Eira stood beside him.
+
+The archivist superimposed the first two plates.
+
+Almost nothing.
+
+The third.
+
+A rough structure emerged.
+
+The fourth.
+
+Kael felt his attention narrow instantaneously.
+
+“Stop.”
+
+The archivist’s hand froze above the fifth.
+
+“What exactly?”
+
+Kael stepped closer without touching the material.
+
+“Where does that bend come from?”
+
+“The source has been anonymised.”
+
+“I do not need the person. Is it a visual observation or a technical reconstruction?”
+
+“Technical.”
+
+“And the sequence?”
+
+“A direct observation by the field curator.”
+
+Kael looked at the vector.
+
+Then at the bend.
+
+Then at the time markings.
+
+It was all wrong.
+
+Precisely because it fitted together too well.
+
+“Do not add the last one.”
+
+Eira immediately turned to him.
+
+“Why?”
+
+“Because the existing data do not contradict one another.”
+
+The archivist frowned.
+
+“That is considered an advantage.”
+
+“In an ordinary investigation.”
+
+Kael pointed at the first plate.
+
+“Here we have direction without precise form.”
+
+At the second.
+
+“Here, a change in distance without an understanding of its technical cause.”
+
+At the third.
+
+“Here, the order of events.”
+
+At the fourth.
+
+“And here, the function of the branch, which the others lack.”
+
+He looked at the fifth plate in the archivist’s hand.
+
+“What is on the last one?”
+
+“Noren’s sequence of speech, breathing, eye movements, and the approximate moment a particular memory emerged.”
+
+Kael felt cold.
+
+“Separate them.”
+
+Nobody moved immediately.
+
+“Now.”
+
+Eira removed the uppermost plate first.
+
+The archivists quickly separated the rest.
+
+Only then did Kael breathe out.
+
+Through the transparent partition, Mirael saw his reaction.
+
+So did Ollan.
+
+“Explain,” said the representative of the Collegium.
+
+Kael looked at the five separate plates.
+
+Five sources.
+
+Five ways of observing the same process.
+
+He suddenly understood that it was the very conception of memory as the contents of a single person that was wrong.
+
+“We misunderstood why the previous team was separated.”
+
+Mirael tensed.
+
+“Go on.”
+
+“We assumed each specialist was a danger individually because they remembered the Node. That may have been secondary.”
+
+He indicated the plates.
+
+“One person forgets the distance. Another retains the form. A third remembers the sequence. A fourth knows the function. A fifth reconstructs the condition of a living witness. Individually, each is incomplete.”
+
+Kael looked at his own team.
+
+“Together, we can fill in even those gaps that none of us noticed individually.”
+
+Ollan stopped moving.
+
+Ilsa went pale.
+
+Taven merely lowered his gaze.
+
+Eira spoke.
+
+“Noren did not have time to restore the Eighth completely.”
+
+Kael nodded.
+
+“But we observed different parts of how he was doing it.”
+
+Mirael looked at the separated plates.
+
+“And if we put our memories together…”
+
+“We may obtain more complete testimony than any one of us possessed.”
+
+The silence grew heavy.
+
+Kael went on, more slowly now.
+
+“That is precisely why the old team never worked together again after the operation. Perhaps each of them knew too little individually. What was dangerous was their capacity to restore what was missing together.”
+
+For the first time in a long while, Ilsa spoke directly towards him.
+
+“So they put us together in such a way that we are perfectly suited to Retention.”
+
+The statement was unpleasantly precise.
