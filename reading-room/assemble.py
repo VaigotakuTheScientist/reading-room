@@ -53,7 +53,7 @@ def assemble(retention, atlas, output):
     for folder, home in ((output, "./"), (nested, "../")):
         for page in folder.glob("*.html"):
             link_to_room(page, output, home)
-    for name in ("index.html", "reading-progress.js", "reading-navigation.js"):
+    for name in ("index.html", "reading-progress.js", "reading-navigation.js", "hungerspelen.html"):
         shutil.copyfile(Path(__file__).with_name(name), output / name)
     shutil.copytree(atlas, output / "atlas")
     for page in (output / "atlas" / "chapters").glob("*/*/*/index.html"):
