@@ -897,3 +897,277 @@ After the battle, an expression remained among the soldiers:
 The Triunity later bestowed upon Eira the honorary title She Who Casts Down the Sky.
 
 When Ollan heard the story, he was silent for a while.
+
+“All right. I admit it. That sounds more impressive than ‘third-category specialist’.”
+
+“I am glad I passed your assessment,” Eira said.
+
+“Not mine. Kael has yet to compile a comparison table.”
+
+“Don’t encourage him,” Mirael interjected.
+
+The main problem returned after lunch.
+
+Taven requested permission to examine the anonymised spatial readings from the testimonies without superimposing the substantive data. He was given only numbers and directions.
+
+Twenty minutes later, he asked Kael, Mirael, and Eira to come into a separate room.
+
+A single transparent plate lay on the table.
+
+No maps.
+
+Only three lines.
+
+Taven pointed at the central one.
+
+“We have been assuming all along that the direction Noren restored continued along the surface.”
+
+Kael looked at the diagram.
+
+“Because the branch was perceived as a road branch.”
+
+“In horizontal projection.”
+
+“And in fact?”
+
+Taven took the plate and slowly turned it.
+
+The line went downwards.
+
+Kael felt the recognition before he could formulate it.
+
+“How deep?”
+
+“If the metric reaction was recorded correctly, considerably deeper than any technical structure of the old network.”
+
+Mirael frowned.
+
+“Then it is not an adjacent object.”
+
+“Not in the usual sense,” Taven replied.
+
+Kael remembered the old station, the tower, the road, and the dependencies spreading out from them and converging beneath the Seventh. Downwards led the continuation he had once tried to trace with Coupling, nearly losing control. But Taven’s metric record did not prove that the object at depth belonged to the human network. It confirmed only the direction of the connection.
+
+“Perhaps we have been wrong about the word ‘Eighth’ all along,” Kael said. “Beneath the Seventh there may be not a node of the Meridian, but something to which people once connected their infrastructure.”
+
+Eira looked at him.
+
+“Then why did they call it that?”
+
+“Because people describe the unknown using the nearest familiar category. They had a first, a second, a third node. They discovered another connected point and gave it the next number, even if it was not their technology.”
+
+Mirael slowly sat down.
+
+“You are suggesting the infrastructure was built over something older.”
+
+Kael mentally checked the difference between ‘over’ and ‘around’.
+
+“Or around it.”
+
+Until now, they had been looking for the reason Retention used the network. A different question now arose: why had the network itself appeared here in the first place? If the structure at depth predated human construction, the Meridian might not have been its source, but a convenient way of repeating and describing an already existing relationship. Kael had no evidence that this was the case. But only now did the old precaution—not to look for the Eighth—cease to resemble a warning about a particular adjacent room.
+
+Eira looked at the descending line.
+
+“Then the age of the anomaly has nothing to do with the age of the station.”
+
+“Most likely.”
+
+“How much older?”
+
+“We have no data.”
+
+“A supposition?”
+
+Kael was silent for a moment.
+
+“Today I am trying to create fewer objects merely by thinking about them.”
+
+Eira smiled almost imperceptibly.
+
+“Reasonable progress.”
+
+Towards evening, a postal clerk arrived at the inn.
+
+Mirael initially refused to accept any external documents, but the man produced an old storage card. The delivery instructions had been drawn up almost two decades earlier and were in no way dependent on the current investigation.
+
+The envelope looked accordingly.
+
+Thick paper.
+
+An old wax seal.
+
+No recipient’s name.
+
+Only a phrase:
+
+“To the field team that calls the Seventh node the Seventh again.”
+
+The room became very quiet.
+
+Kael looked at the postal clerk.
+
+“When was it left?”
+
+The man checked the card.
+
+“Nineteen years ago.”
+
+“The sender?”
+
+“Loer Venn.”
+
+Nobody made a joke.
+
+The envelope was placed on a separate surface and examined with every available instrument. No active mana. No archē influence.
+
+Paper.
+
+Ink.
+
+And a decision made nineteen years earlier by a man who had somehow been expecting precisely this moment.
+
+“One at a time,” Mirael said. “We do not read simultaneously.”
+
+Kael shook his head.
+
+“The first reader should not be a member of our team at all. If the text can restore a shared context, one of us will add it directly to the existing system of testimony.”
+
+Eira answered first.
+
+“Then I will read it.”
+
+Kael held the letter by the edge, in no hurry to hand it over.
+
+“You already know enough as well.”
+
+“But I did not enter the Node, did not see Noren’s restoration, and am not part of your shared reconstruction. That is fewer connections than any of you have.”
+
+Kael disliked the fact that she was right again.
+
+“I agree.”
+
+Eira opened the envelope.
+
+Unfolded the sheet.
+
+Read it silently.
+
+Her expression hardly changed.
+
+Then she folded the letter again.
+
+“No coordinates. No new names either. No diagrams. The text can be read aloud once without directly reproducing the structure.”
+
+Mirael nodded.
+
+Eira unfolded the sheet again.
+
+“‘If you are reading this together, separate first.’”
+
+Ollan slowly breathed out.
+
+Kael looked at the old paper.
+
+Loer Venn had known.
+
+He had not merely been afraid.
+
+Had not been following a meaningless superstition.
+
+He had understood collective testimony nineteen years ago.
+
+Eira continued.
+
+“‘The Seventh was never the cause.’”
+
+Kael felt his entire model beginning to reorganise itself.
+
+The next line:
+
+“‘We called the next object the Eighth only once. That proved sufficient.’”
+
+Nobody was moving now.
+
+The last:
+
+“‘Do not look for where the old network leads. Ask why it was built there in the first place.’”
+
+Eira lowered the letter.
+
+Kael looked at her, but saw entirely different things.
+
+The ruined circuit of the station.
+
+The road that did not exist.
+
+The shadow of the tower.
+
+Node 7.
+
+All the human constructions that until now they had taken to be the objects of Retention.
+
+Perhaps none of them had ever been the principal object.
+
+Perhaps they had simply been structures onto which something beneath them had managed to latch.
+
+The first human language sufficiently complex to give an ancient phenomenon form.
+
+Kael slowly went over to the window.
+
+Estel in the evening looked ordinary.
+
+Mana lamps were lighting up in the streets.
+
+The modern highway led west.
+
+Beyond the hills stood the old station.
+
+Beneath the forest lay Node 7.
+
+And deeper still was something to which people had once given a number simply because they had no other word for it.
+
+A classification began to assemble almost automatically in his mind.
+
+Kael stopped it.
+
+Not because there were too few data.
+
+Because he now knew all too well: sometimes a name, too, becomes a relationship.
+
+Eira stopped beside him.
+
+“Not inventing a term?”
+
+Kael had already prepared a long version of his answer, but prudently decided against it.
+
+“Trying very hard not to.”
+
+“Difficult?”
+
+“Almost physically.”
+
+“Useful practice.”
+
+He looked again at the dark forest beyond Estel.
+
+Over five days, they had begun with a malfunctioning circuit.
+
+Then found a road that did not exist.
+
+Then an object that had been destroyed not physically, but administratively.
+
+Then a man whose memory had been making the past part of the present again.
+
+Now it turned out that five professionals assembled specifically to investigate as accurately as possible might themselves become a mechanism for restoring that which the world had once tried to cease regarding as real.
+
+And all of this, perhaps, had been happening only on the surface.
+
+Venn’s letter had changed the principal question.
+
+Kael no longer wanted to know why the old network remembered itself.
+
+Now he needed to understand why people had built it there in the first place.
+
+The problem was that somewhere deep inside, he already knew the next question.
+
+And this time, he did not allow himself to say it aloud.
