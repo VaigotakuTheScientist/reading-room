@@ -1,6 +1,6 @@
 # Translation glossary
 
-Baseline checked against the published Russian and English files for Volume I, Chapters 1–4 on 2026-10-01. **Spoilers through Chapter 4.** Read [TRANSLATION.md](TRANSLATION.md) before use.
+Baseline checked against the published Russian and English files for Volume I, Chapters 1–4 on 2026-10-01. **Spoilers through Chapter 5.** Read [TRANSLATION.md](TRANSLATION.md) before use.
 
 All entries below are **established in the published translation**, not separately author-approved. “First” means the first chapter containing the listed term or name in this edition; formal power names appear in Chapter 3 even where their effects were shown earlier. Notes describe information available by Chapter 4, not definitive knowledge of the entire setting.
 
@@ -14,6 +14,7 @@ All entries below are **established in the published translation**, not separate
 | Дорога, которой нет | The Road That Isn’t There | I.2 |
 | Узел, который не считается | The Node That Isn’t Counted | I.3 |
 | Человек, которого сеть не списала | The Man the Network Never Wrote Off | I.4 |
+| Люди, которым нельзя помнить вместе | People Who Must Not Remember Together | I.5 |
 
 ## People
 
@@ -115,6 +116,29 @@ Published I.4 wording:
 
 Retain the counting/recognition ambiguity. Match the actual source wording and inscription capitalisation when repeating it; do not paraphrase it into a definitive instruction about physical travel alone.
 
+## Chapter 5: new terminology
+
+These are provisional English choices introduced in I.5, pending any author corrections. Stage names and perception Thresholds are distinct categories.
+
+| Russian | English | First | Context |
+| --- | --- | --- | --- |
+| Эфернит | Efernite | I.5 | Ascension stage after Awakening. |
+| Эманант | Emanant | I.5 | Processes mana into personal Aura; Knight in the old military tradition. |
+| Наследие | Legacy | I.5 | Ascension stage at which Aura acquires an Attribute. |
+| Наследник | inheritor of Legacy | I.5 | Practitioner at the Legacy stage; descriptive rendering. |
+| Эйдос | Eidos (plural Eidoi) | I.5 | Fifth ascension stage; works with an appropriated principle of archē, not unrestricted laws. |
+| Аура | Aura | I.5 | Mana processed by the soul; distinct from archē. |
+| Атрибут | Attribute | I.5 | Nature acquired by Aura at the Legacy stage. |
+| Отклик | Response | I.5 | First Threshold of mana perception. |
+| Интенция | Intention | I.5 | Third Threshold; perception of direction before a technique is complete. |
+| ядерная Изнанка | core Underside | I.5 | Provisional rendering; exact cosmological meaning not established. |
+| вальтерия | valteria | I.5 | Distinct polearm class from the Triunity; transliteration, not a halberd. |
+| Низвергающая Небо | She Who Casts Down the Sky | I.5 | Eira Aerind's honorary title. |
+| золотой ветер | golden wind | I.5 | Soldiers' description; not the inherent colour of archē. |
+| согласованное свидетельство | concordant testimony | I.5 | Triunity's term; distinguish from ordinary memory contamination. |
+| коллективное свидетельство | collective testimony | I.5 | Distributed testimony that can restore missing structure. |
+| Меридиан | Meridian | I.5 | Human network; do not treat its relationship to the deeper structure as proven. |
+
 ## Open questions and decision log
 
 No alternative English spellings are currently selected. Established choices above remain in force until reviewed.
@@ -125,5 +149,7 @@ No alternative English spellings are currently selected. Established choices abo
 | 2026-10-01 | Retention and Testimony remain working concepts within the story; preserve uncertainty even while keeping their English labels consistent. | I.1, I.4 |
 | 2026-10-01 | Preserve the source's two commission descriptions; do not silently assert a more specific institutional relationship than the text supplies. | I.4 |
 | 2026-10-01 | Preserve Aerind's uses without deciding from its spelling alone whether it denotes a surname, order, or another structure. | I.2–I.4 |
+
+| 2026-12-11 | Added I.5 terminology and title; the new English terminology is provisional. No established terms intentionally changed. | I.5 |
 
 For future entries, record: Russian form; selected English form; category/context; first chapter; established or provisional status; and the reason for uncertainty. For revisions, record old → new, why, and every chapter updated. Review the actual prose rather than applying blind replacements.
