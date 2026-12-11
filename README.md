@@ -1,6 +1,6 @@
 # Reading Room
 
-[Reading Room](https://vaigotakuthescientist.github.io/reading-room/) is the home for The Retention Line, the AI Safety Atlas reading edition, the standalone story, and the interview transcript.
+[Reading Room](https://vaigotakuthescientist.github.io/reading-room/) is the home for The Retention Line, the AI Safety Atlas reading edition, the Retention Line fanfic *A Sequence of Questionable Significance*, and the interview transcript.
 
 ## The Retention Line
 
