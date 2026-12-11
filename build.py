@@ -140,9 +140,9 @@ for lang, u in UI.items():
     for v in book['volumes']:
         links = ''.join(f'<li><a href="{url(c["slug"], lang)}"><span class="toc-number">{esc(str(c["number"]).zfill(2))}</span><span>{esc(localized(c, "title", lang))}</span><span aria-hidden="true">→</span></a></li>' for c in v['chapters'])
         sections.append(f'<section class="volume"><p class="eyebrow">{u["volume"]} {esc(v["number"])}</p><h2>{esc(localized(v, "title", lang))}</h2><ol class="chapter-list">{links}</ol></section>')
-    fanfic_label = 'Фанфик' if lang == 'ru' else 'Fanfic'
-    fanfic_title = 'Последовательность Сомнительной Значимости' if lang == 'ru' else 'A Sequence of Questionable Significance'
-    sections.append(f'<section class="volume"><h2>{esc(fanfic_label)}</h2><ul class="chapter-list"><li><a href="{url("questionable-sequence", lang)}"><span class="toc-number" aria-hidden="true">◇</span><span>{esc(fanfic_title)}</span><span aria-hidden="true">→</span></a></li></ul></section>')
+    related_story_label = 'Рассказы, вдохновлённые «Линией Ретенции»' if lang == 'ru' else 'Stories inspired by The Retention Line'
+    related_story_title = 'Последовательность Сомнительной Значимости' if lang == 'ru' else 'A Sequence of Questionable Significance'
+    sections.append(f'<section class="volume"><h2>{esc(related_story_label)}</h2><ul class="chapter-list"><li><a href="{url("questionable-sequence", lang)}"><span class="toc-number" aria-hidden="true">◇</span><span>{esc(related_story_title)}</span><span aria-hidden="true">→</span></a></li></ul></section>')
     transcript_title = 'Nate Soares — интервью об ИИ' if lang == 'ru' else 'Nate Soares — AI safety interview'
     transcript_label = 'Интервью и транскрипты' if lang == 'ru' else 'Interviews & transcripts'
     t = dict(
