@@ -4,13 +4,13 @@
 
 ## The Retention Line
 
-A quiet, mobile-friendly webnovel reader. Includes Volume I, *The Present That Never Was*, and Chapters 1–4 in the original Russian and English translation.
+A quiet, mobile-friendly webnovel reader. Includes Volume I, *The Present That Never Was*, and Chapters 1–5 in the original Russian and English translation.
 
 Features: comfortable serif typography, paper and night themes, adjustable text size and reading width, volume/chapter contents and previous/next chapter navigation. English/Russian links switch between the original Russian text and the English translation of that source. Display preferences stay on the reader's device. No analytics, external fonts or runtime dependencies. The complete chapter remains readable without JavaScript.
 
 ## Translation continuity
 
-Before adding or translating chapters, read [TRANSLATION.md](TRANSLATION.md) and [GLOSSARY.md](GLOSSARY.md). They document the published names, technical terms, style, and review workflow. [AGENTS.md](AGENTS.md) directs future editing agents to consult and maintain them. These maintainer documents contain spoilers through Chapter 4 and are not part of the reader interface.
+Before adding or translating chapters, read [TRANSLATION.md](TRANSLATION.md) and [GLOSSARY.md](GLOSSARY.md). They document the published names, technical terms, style, and review workflow. [AGENTS.md](AGENTS.md) directs future editing agents to consult and maintain them. These maintainer documents contain spoilers through Chapter 5 and are not part of the reader interface.
 
 ## Add a chapter
 
