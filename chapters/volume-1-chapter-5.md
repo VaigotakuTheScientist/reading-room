@@ -663,3 +663,237 @@ For the first time in a long while, Ilsa spoke directly towards him.
 “So they put us together in such a way that we are perfectly suited to Retention.”
 
 The statement was unpleasantly precise.
+
+Kael looked at each of them.
+
+Taven corrected spatial errors.
+
+Ollan understood technical connectivity.
+
+Ilsa noticed the bodily condition and behaviour of people.
+
+Mirael kept track of the sequence of the operation.
+
+Kael himself constructed the causal structure between all of these.
+
+The Institute had assembled them precisely because different professional perspectives reduced the probability of a shared error.
+
+Now that same virtue worked against them.
+
+“We thought professional competence protected us from error,” Kael said.
+
+Nobody interrupted.
+
+“For Retention, it may be a way for an error not to die.”
+
+Eira looked at him attentively.
+
+“You call the past an error?”
+
+“No. The error lies in the discrepancy between the current state and the one the system continues to regard as admissible. If five observers can restore the old structure more accurately than one, they become an instrument of its preservation, regardless of their own intentions.”
+
+“Very Elgarian.”
+
+“Is that a compliment?”
+
+“I have not decided yet.”
+
+The Central Collegium discussed the new discovery for almost two hours.
+
+Dispersing the team completely now would mean losing the only team with direct experience of working with the phenomenon. Leaving everything as it was would allow five witnesses to continually correct one another’s memories.
+
+Nobody liked the compromise, which in Elgarion was traditionally considered a good sign in a government decision.
+
+Tessen’s team continued to exist.
+
+But only functionally.
+
+Each member kept a separate journal.
+
+Reading another member’s notes was prohibited.
+
+Observations could be discussed only through Mirael and, if necessary, through an independent analyst.
+
+Shared maps were prohibited.
+
+They could not remind one another of forgotten details.
+
+Any phrase such as ‘don’t you remember…’ automatically ended the discussion.
+
+Ollan finished reading the decree and looked at Kael.
+
+“They have literally forbidden me to connect disconnected pieces of information.”
+
+“Yes.”
+
+“A person whose Ability is called Shunt.”
+
+“Ironic.”
+
+“I prefer ‘mockery’.”
+
+Ilsa did not smile.
+
+She was still barely speaking to Kael after Noren’s death, and the new protocol had merely made her silence officially permissible.
+
+Taven took the decision more calmly.
+
+“It happens in cartography. Sometimes two maps cannot be superimposed until it has been established that they describe the same reality.”
+
+Ollan looked at him.
+
+“You could have chosen a less appropriate way of putting that.”
+
+“I could.”
+
+“Why didn’t you?”
+
+“I didn’t want to.”
+
+Mirael looked tired now, not physically but professionally. She had been charged with leading a team that was forbidden to become a fully functioning team.
+
+Kael thought her Anchor had never before been given such a mockingly symbolic task.
+
+Later, the commission proceeded to examine the container holding Noren’s body. It had to establish whether an active connection with the old network remained after death. Ordinary mana instruments yielded little of use.
+
+Kael watched from behind the safety line.
+
+Eira came closer.
+
+For most mages, the perception of another’s power began with Response—the first Threshold, at which a person learnt to sense the presence and movement of mana at all. Next came Clarity, which allowed them to see its structure, and only much later came Intention, the ability to perceive the direction of energy before the technique was complete.
+
+Kael had passed all three Thresholds long before his Awakening.
+
+And that was precisely why Eira’s presence felt particularly strange.
+
+A powerful Emanant usually exerted pressure with their Aura—mana processed by the soul, which now belonged to the person on a considerably deeper level than an ordinary spell. Legacy added its own Attribute to that Aura, and in the presence of a master of Shadow, Flame, or Cold, the surroundings would sometimes literally begin to take on a shade of their nature.
+
+There was no such pressure around Eira.
+
+Rather, there was the impression that ordinary mana had ceased to be the principal language of her existence.
+
+She raised her palm.
+
+The air around her fingers trembled almost imperceptibly.
+
+A few specks of dust changed course and began to rotate against the natural current. The metal latch of the container bent downwards as though it had suddenly become heavier. For a fraction of a second, Eira appeared slightly to the left of herself—the brief false image lasted less than a moment and vanished.
+
+A thin golden current passed around her hand.
+
+Not the colour of archē itself.
+
+The surrounding mana reacted to the differences in pressure and gravity she had created, flaring along their boundaries.
+
+So that was why soldiers called it the golden wind.
+
+Eira’s eyes changed too.
+
+The yellow became a deep dark orange, almost amber.
+
+A few seconds later, it all disappeared.
+
+“I sense no active posthumous connectivity,” she said. “But that does not prove the absence of passive testimony. The body remains isolated nonetheless.”
+
+Kael looked a little longer than professional interest required.
+
+Eira turned.
+
+“What?”
+
+“I am trying to determine which part of the technique belongs to your original Ability and which was constructed through archē.”
+
+“You won’t manage.”
+
+“Why?”
+
+“Because you do not know my original Ability.”
+
+“That can be remedied.”
+
+“Not if I don’t tell you.”
+
+“An unproductive approach to scientific exchange.”
+
+“The Triunity has a concept of personal privacy.”
+
+“So does Elgarion. It just does not usually extend to potentially dangerous properties of the soul.”
+
+“I appreciate our diplomats more and more.”
+
+Kael smiled almost imperceptibly.
+
+He looked at the valteria again.
+
+“The air is not just for moving your body.”
+
+“Analysing already?”
+
+“Observing, for now. Gravity changes the preferred direction of the weapon’s fall. Airflow removes resistance during the transition between trajectories and simultaneously changes your body’s position. Illusion conceals the precise moment of the switch.”
+
+Eira rested her palm on the shaft.
+
+“Almost.”
+
+“What did I miss?”
+
+“Air allows me to create a false impulse.”
+
+“So the opponent senses movement before the actual attack?”
+
+“If they are sufficiently sensitive. Most high-level fighters no longer rely solely on their eyes. An Emanant can sense another’s Aura; an experienced inheritor of Legacy can read the character of its movement. An ordinary visual illusion therefore quickly loses its usefulness against them.”
+
+She slowly turned the valteria.
+
+“I give the air real movement in a false direction. The opponent does not merely see an error. They receive an accurate physical signal about an event I have no intention of completing.”
+
+Kael understood at once.
+
+“So your illusion is reinforced by real causal noise.”
+
+“A good formulation.”
+
+“I shall take that as official approval.”
+
+“I would advise against it.”
+
+“Too late.”
+
+She shook her head.
+
+“That is exactly why a valteria is more convenient than a halberd. A weapon that is too heavy requires an honest trajectory. You have to prepare it in advance with your body. A valteria can change its function within a single movement. The thrust is not yet complete, and the weapon has already begun to cut.”
+
+“And the opponent has to distinguish not only between real and false movement, but between what the movement itself will become a moment later.”
+
+Eira looked at him a little more attentively.
+
+“Yes.”
+
+“An unpleasant style.”
+
+“For the opponent, I hope.”
+
+“Now the title makes more sense.”
+
+Several years earlier, on the western front, a Malferian assault group had broken through the allied defences and begun closing an encirclement around a Triunity corps. Eira had held the open plain almost alone for long enough for most of the people to get out.
+
+Later, soldiers told of the sky above the field falling in golden bands.
+
+Technically, no sky had fallen.
+
+The vectors of gravity had changed.
+
+Battle formations lost their understanding of where a stable down lay.
+
+Corridors of air broke up running starts and altered the trajectories of projectiles.
+
+In the brief intervals between real movements, false Eiras appeared, each accompanied by a real movement of air.
+
+And the valteria passed through those errors of perception as the one thing that always knew where it was actually going.
+
+After the battle, an expression remained among the soldiers:
+
+“When the golden wind came, the front ceased to know where down was.”
+
+The Triunity later bestowed upon Eira the honorary title She Who Casts Down the Sky.
+
+When Ollan heard the story, he was silent for a while.
