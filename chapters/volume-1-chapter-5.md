@@ -24,7 +24,7 @@ He went over to the washbasin.
 
 For the first time in several days, there was enough light in the mirror above the basin for Kael to pay attention to his own face as something other than an object that needed washing, shaving, or removing from the path of a measuring instrument.
 
-His dark hair stuck out in several directions after sleep and looked almost black in this light, although in the sun it showed a cool chestnut tint. Lack of sleep made his lean, sharply contoured face look older than twenty-three. His grey-green eyes were bloodshot after yesterday’s overload of Coupling, and faint dark rings still surrounded the irises—a trace of having strained his Ability for too long.
+His dark hair stuck out in several directions after sleep and looked almost black in this light, although in the sun it showed a cool chestnut tint. Lack of sleep made his lean face with its sharp cheekbones look older than twenty-three. His grey-green eyes were bloodshot after yesterday’s overload of Coupling, and faint dark rings still surrounded the irises—a trace of having strained his Ability for too long.
 
 A thin dark line remained beneath a fingernail on his right hand.
 
@@ -202,7 +202,7 @@ Kael nodded.
 
 “That answers most of the question.”
 
-“Excellent. Then let us move on to your killing.”
+“Excellent. Then let us move on to the killing you committed.”
 
 They were taken to a separate section.
 
@@ -990,7 +990,7 @@ Towards evening, a postal clerk arrived at the inn.
 
 Mirael initially refused to accept any external documents, but the man produced an old storage card. The delivery instructions had been drawn up almost two decades earlier and were in no way dependent on the current investigation.
 
-The envelope looked accordingly.
+The envelope looked its age.
 
 Thick paper.
 
@@ -1118,7 +1118,7 @@ Estel in the evening looked ordinary.
 
 Mana lamps were lighting up in the streets.
 
-The modern highway led west.
+The modern road led west.
 
 Beyond the hills stood the old station.
 
@@ -1150,7 +1150,7 @@ Kael had already prepared a long version of his answer, but prudently decided ag
 
 He looked again at the dark forest beyond Estel.
 
-Over five days, they had begun with a malfunctioning circuit.
+Over the course of five days, they had started with a malfunctioning circuit.
 
 Then found a road that did not exist.
 
