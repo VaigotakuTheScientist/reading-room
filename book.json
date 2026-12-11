@@ -36,6 +36,14 @@
           "slug": "volume-1-chapter-4",
           "file": "chapters/volume-1-chapter-4.md",
           "file_ru": "chapters/volume-1-chapter-4.ru.md"
+        },
+        {
+          "number": 5,
+          "title": "People Who Must Not Remember Together",
+          "title_ru": "Люди, которым нельзя помнить вместе",
+          "slug": "volume-1-chapter-5",
+          "file": "chapters/volume-1-chapter-5.md",
+          "file_ru": "chapters/volume-1-chapter-5.ru.md"
         }
       ],
       "title_ru": "Настоящее, которого не было"
