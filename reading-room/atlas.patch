@@ -629,15 +629,16 @@ diff --git a/src/components/nodes/Figure.astro b/src/components/nodes/Figure.ast
 index c76bbee..2a12873 100644
 --- a/src/components/nodes/Figure.astro
 +++ b/src/components/nodes/Figure.astro
-@@ -2,6 +2,7 @@
+@@ -2,6 +2,8 @@
  import type { Node } from '@/textbook-loader/transformer';
  import type { InstanceCount } from '@/textbook-loader';
  import { Image } from 'astro:assets';
++import { sitePath } from '@/lib/site-path';
 +import { publishedFigure } from '@/lib/published-media';
  import NodeRenderer from '@/components/NodeRenderer.astro';
  
  interface Props {
-@@ -23,12 +24,16 @@ if (images[globKey]) {
+@@ -23,12 +25,16 @@ if (images[globKey]) {
  }
  
  const figureNumber = `Figure ${chapterNumber}.${instanceCount.inChapter}`;
@@ -649,7 +650,7 @@ index c76bbee..2a12873 100644
    {imageModule && <Image src={imageModule} alt="" />}
 -  {!imageModule && isDev && (
 +  {!imageModule && published && (
-+    <img src={published.url} alt="" width={published.width} height={published.height} loading="lazy" decoding="async" />
++    <img src={sitePath(published.url)} alt="" width={published.width} height={published.height} loading="lazy" decoding="async" />
 +  )}
 +  {!imageModule && !published && isDev && (
      <div class="pl-4 py-2 text-xs italic text-gray-500">
@@ -852,1577 +853,1577 @@ index 0000000..de2862d
 +  },
 +  "figures": {
 +    "056812ed6755684a20be73dd71babaad8b7a417aeb4030d02174cff6b2069330": {
-+      "url": "https://ai-safety-atlas.com/_astro/056812ed6755684a20be73dd71babaad8b7a417aeb4030d02174cff6b2069330.DPIFIf9n_Z1k77E7.webp",
++      "url": "/figures/1-69.webp",
 +      "width": 1200,
 +      "height": 1114
 +    },
 +    "8bd0b31c60acac846ee0ff9788527d066a92f0f52df72910c8309af756a1e9cb": {
-+      "url": "https://ai-safety-atlas.com/_astro/8bd0b31c60acac846ee0ff9788527d066a92f0f52df72910c8309af756a1e9cb.Mkb_KwyO_10AlTX.webp",
++      "url": "/figures/1-67.webp",
 +      "width": 1026,
 +      "height": 1600
 +    },
 +    "bdb134a95993fb4816fbb2e070440888792c5400c6146ba14308ce1b04b25327": {
-+      "url": "https://ai-safety-atlas.com/_astro/bdb134a95993fb4816fbb2e070440888792c5400c6146ba14308ce1b04b25327.rtTkIm2P_Z4EhJy.webp",
++      "url": "/figures/1-49.webp",
 +      "width": 2048,
 +      "height": 1252
 +    },
 +    "a3f2cc4543e98eccdfae46d3b4d6d37dcd1ae74150ef2d9f996d9fb8a9f23b22": {
-+      "url": "https://ai-safety-atlas.com/_astro/a3f2cc4543e98eccdfae46d3b4d6d37dcd1ae74150ef2d9f996d9fb8a9f23b22.C7PGqa6m_1iKt6I.webp",
++      "url": "/figures/1-50.webp",
 +      "width": 2025,
 +      "height": 948
 +    },
 +    "eb988e1bd46f91bd8a3352483694e332564153ad2ca3ff6d618f7c60ba6f7b92": {
-+      "url": "https://ai-safety-atlas.com/_astro/eb988e1bd46f91bd8a3352483694e332564153ad2ca3ff6d618f7c60ba6f7b92.Bz_2uoRR_Z2rUai8.webp",
++      "url": "/figures/1-51.webp",
 +      "width": 920,
 +      "height": 536
 +    },
 +    "dcc6ba3945fe1ec4e062f6a686d913ea6e7ab4f1bb26838f47bf35c190c648e5": {
-+      "url": "https://ai-safety-atlas.com/_astro/dcc6ba3945fe1ec4e062f6a686d913ea6e7ab4f1bb26838f47bf35c190c648e5.D1B_mtUY_YW8zW.webp",
++      "url": "/figures/1-52.webp",
 +      "width": 723,
 +      "height": 378
 +    },
 +    "c50e93e29d48ea44d7b4c1168a76e45ec55a4d5777f5fbdd2374ab45a19b9db4": {
-+      "url": "https://ai-safety-atlas.com/_astro/c50e93e29d48ea44d7b4c1168a76e45ec55a4d5777f5fbdd2374ab45a19b9db4.BRIBDf5H_1UzYmU.webp",
++      "url": "/figures/1-53.webp",
 +      "width": 801,
 +      "height": 432
 +    },
 +    "fafb3fa17ebfdb40c333e59acb398411662a9e81c2e67e9bcf707975fe0f69fb": {
-+      "url": "https://ai-safety-atlas.com/_astro/fafb3fa17ebfdb40c333e59acb398411662a9e81c2e67e9bcf707975fe0f69fb.CgpxvwKI_e4WKe.webp",
++      "url": "/figures/1-54.webp",
 +      "width": 716,
 +      "height": 319
 +    },
 +    "4379d79917d0fad0adf1f7afd9c561ce5440c4e95b5373929e365f94e04a7b64": {
-+      "url": "https://ai-safety-atlas.com/_astro/4379d79917d0fad0adf1f7afd9c561ce5440c4e95b5373929e365f94e04a7b64.fMk2I0Ny_10wiQB.webp",
++      "url": "/figures/1-55.webp",
 +      "width": 1623,
 +      "height": 770
 +    },
 +    "f06a1e183fe969589fa929fb1d9dff951a83b6e6a6df2caf3aceb704e885d37d": {
-+      "url": "https://ai-safety-atlas.com/_astro/f06a1e183fe969589fa929fb1d9dff951a83b6e6a6df2caf3aceb704e885d37d._td_T3Sm_Ziy6Jq.webp",
++      "url": "/figures/1-56.webp",
 +      "width": 2048,
 +      "height": 666
 +    },
 +    "caa98a2ded9650e9f63377f25ab123f847060f358bca6814166ad4ca387c587a": {
-+      "url": "https://ai-safety-atlas.com/_astro/caa98a2ded9650e9f63377f25ab123f847060f358bca6814166ad4ca387c587a.CeDOP_zi_1yAh1x.webp",
++      "url": "/figures/1-57.webp",
 +      "width": 957,
 +      "height": 471
 +    },
 +    "fedf8fa8bc073d10df89d911a0e41ba559e0c33fad24a14aabb18db80cdf10e5": {
-+      "url": "https://ai-safety-atlas.com/_astro/fedf8fa8bc073d10df89d911a0e41ba559e0c33fad24a14aabb18db80cdf10e5.BsCjVJpR_246vhG.webp",
++      "url": "/figures/1-58.webp",
 +      "width": 1619,
 +      "height": 744
 +    },
 +    "b14c4e692da0b2b03657cff6d8eae07677920f65fd7f8ac8faeb0a6a46aa8923": {
-+      "url": "https://ai-safety-atlas.com/_astro/b14c4e692da0b2b03657cff6d8eae07677920f65fd7f8ac8faeb0a6a46aa8923.BY3OFUkL_Zu2K9B.webp",
++      "url": "/figures/1-59.webp",
 +      "width": 2048,
 +      "height": 925
 +    },
 +    "487591961ef339d5cf030b1222adb956d309714c87b08469b99bb08fc9428db7": {
-+      "url": "https://ai-safety-atlas.com/_astro/487591961ef339d5cf030b1222adb956d309714c87b08469b99bb08fc9428db7.BsohuGYB_ZXOfNq.webp",
++      "url": "/figures/1-60.webp",
 +      "width": 940,
 +      "height": 552
 +    },
 +    "10b45a2130b1b013ff68caa43e3dda39f356bdcca7355ce8bfa17e2bb74b99ad": {
-+      "url": "https://ai-safety-atlas.com/_astro/10b45a2130b1b013ff68caa43e3dda39f356bdcca7355ce8bfa17e2bb74b99ad.BqNUWOtj_6chaO.webp",
++      "url": "/figures/1-61.webp",
 +      "width": 1920,
 +      "height": 1079
 +    },
 +    "3f30d7db05a8e79f20b53d53af7dbfe5c896561dd1fa4fa4c4e6c27f5d381681": {
-+      "url": "https://ai-safety-atlas.com/_astro/3f30d7db05a8e79f20b53d53af7dbfe5c896561dd1fa4fa4c4e6c27f5d381681.MoeuD0NJ_Z1gHhYL.webp",
++      "url": "/figures/1-62.webp",
 +      "width": 546,
 +      "height": 492
 +    },
 +    "b2af26221f6c05833114d658fe1e13891c672cd4ef41c08e01056fbfac5af9df": {
-+      "url": "https://ai-safety-atlas.com/_astro/b2af26221f6c05833114d658fe1e13891c672cd4ef41c08e01056fbfac5af9df.qGcKJg5p_Z2jSdQ7.webp",
++      "url": "/figures/1-63.webp",
 +      "width": 639,
 +      "height": 495
 +    },
 +    "4ae8127baf5db2d537a8befec2870bf4fa43d9badb2716492e2848da72a0de7a": {
-+      "url": "https://ai-safety-atlas.com/_astro/4ae8127baf5db2d537a8befec2870bf4fa43d9badb2716492e2848da72a0de7a.DK1GZYzr_Z2jE5bo.webp",
++      "url": "/figures/1-64.webp",
 +      "width": 669,
 +      "height": 495
 +    },
 +    "7c95ee50a329383fea2b3f2672634e71301f3fa440c6973c37cfa5c184979b0b": {
-+      "url": "https://ai-safety-atlas.com/_astro/7c95ee50a329383fea2b3f2672634e71301f3fa440c6973c37cfa5c184979b0b.BOrLtK2p_spAhi.webp",
++      "url": "/figures/1-65.webp",
 +      "width": 532,
 +      "height": 495
 +    },
 +    "915e3b17c43b29960b854422f5b0258ce491d17fbc45bce76b5eaec7c1e3781c": {
-+      "url": "https://ai-safety-atlas.com/_astro/915e3b17c43b29960b854422f5b0258ce491d17fbc45bce76b5eaec7c1e3781c.BIK3XKPQ_141vmN.webp",
++      "url": "/figures/1-66.webp",
 +      "width": 532,
 +      "height": 494
 +    },
 +    "19f7e74f57d1d23e357f6fe6194d5f4bb64ccb768b00d82efe4a2cb9d628016a": {
-+      "url": "https://ai-safety-atlas.com/_astro/19f7e74f57d1d23e357f6fe6194d5f4bb64ccb768b00d82efe4a2cb9d628016a.Dh1IrDR6_1M7B4d.webp",
++      "url": "/figures/1-2.webp",
 +      "width": 1600,
 +      "height": 1035
 +    },
 +    "d5c878f746cb352f5d4d8fcd6ec7c4c3fed92d9654ae42135b38922a36768e32": {
-+      "url": "https://ai-safety-atlas.com/_astro/d5c878f746cb352f5d4d8fcd6ec7c4c3fed92d9654ae42135b38922a36768e32.B6aTBUvE_11FxcT.webp",
++      "url": "/figures/1-3.webp",
 +      "width": 1920,
 +      "height": 1914
 +    },
 +    "16749672b7c9c70fda742a9cc720680ab3d146ef44f6ab18ccb1e5201046ec1d": {
-+      "url": "https://ai-safety-atlas.com/_astro/16749672b7c9c70fda742a9cc720680ab3d146ef44f6ab18ccb1e5201046ec1d.CZbOrR92_1wEti5.webp",
++      "url": "/figures/1-6.webp",
 +      "width": 1600,
 +      "height": 987
 +    },
 +    "7f041e7585531e0510dfccd9484114c688ef7f7468994c4790bc3b6fcdf5b009": {
-+      "url": "https://ai-safety-atlas.com/_astro/7f041e7585531e0510dfccd9484114c688ef7f7468994c4790bc3b6fcdf5b009.CaU0CqZs_t8h9F.webp",
++      "url": "/figures/1-7.webp",
 +      "width": 1469,
 +      "height": 547
 +    },
 +    "19a4e4968acd707f823a3f671a2a0ea683b32b1367a09c78560b03604a30cbe2": {
-+      "url": "https://ai-safety-atlas.com/_astro/19a4e4968acd707f823a3f671a2a0ea683b32b1367a09c78560b03604a30cbe2.BrjVHjpk_Z1f7ja1.webp",
++      "url": "/figures/1-8.webp",
 +      "width": 650,
 +      "height": 739
 +    },
 +    "7b876d786dc241f8c78c6bb7fa111ca29d0f42f6dc93662127bc50b391ec1de1": {
-+      "url": "https://ai-safety-atlas.com/_astro/7b876d786dc241f8c78c6bb7fa111ca29d0f42f6dc93662127bc50b391ec1de1.BO3qrNGo_ZHL8HQ.webp",
++      "url": "/figures/1-9.webp",
 +      "width": 368,
 +      "height": 448
 +    },
 +    "05faf3da4e72e1b813b3e922f0a38776e5d89ea6ac86587e3d99cfb8705cdf4f": {
-+      "url": "https://ai-safety-atlas.com/_astro/05faf3da4e72e1b813b3e922f0a38776e5d89ea6ac86587e3d99cfb8705cdf4f.DI-js9ia_Zn2JHg.webp",
++      "url": "/figures/1-10.webp",
 +      "width": 546,
 +      "height": 575
 +    },
 +    "9693733754e88d2984f79ddd1e8031e18897e2d406b4b2a60bef6590fc7d39c0": {
-+      "url": "https://ai-safety-atlas.com/_astro/9693733754e88d2984f79ddd1e8031e18897e2d406b4b2a60bef6590fc7d39c0.Dw3btErf_8WeWa.webp",
++      "url": "/figures/1-11.webp",
 +      "width": 1069,
 +      "height": 729
 +    },
 +    "d68e0611829e33569c8a344a92446eb86c133e05a828c06e3a977e1b7abd0f06": {
-+      "url": "https://ai-safety-atlas.com/_astro/d68e0611829e33569c8a344a92446eb86c133e05a828c06e3a977e1b7abd0f06.6joHNbB9_1vBHq2.webp",
++      "url": "/figures/1-12.webp",
 +      "width": 830,
 +      "height": 470
 +    },
 +    "84ea667e02f3c43ac9361d83a70bfab4802c02b38b654b820d3159faf2f13893": {
-+      "url": "https://ai-safety-atlas.com/_astro/84ea667e02f3c43ac9361d83a70bfab4802c02b38b654b820d3159faf2f13893.DNz0hbZJ_ZkbJXI.webp",
++      "url": "/figures/1-13.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "b1cf0757b9ba033266dc12377f8fc3ae1ac883a023d8f978b4848630e77098f1": {
-+      "url": "https://ai-safety-atlas.com/_astro/b1cf0757b9ba033266dc12377f8fc3ae1ac883a023d8f978b4848630e77098f1.DMpdJ6YK_1w4NFP.webp",
++      "url": "/figures/1-14.webp",
 +      "width": 1600,
 +      "height": 840
 +    },
 +    "b24e34c49e9526b15269b528469a19f5b7711cdaeb243ff2122803f7ac98cf66": {
-+      "url": "https://ai-safety-atlas.com/_astro/b24e34c49e9526b15269b528469a19f5b7711cdaeb243ff2122803f7ac98cf66.fVYqCe7S_OOhl.webp",
++      "url": "/figures/1-15.webp",
 +      "width": 585,
 +      "height": 162
 +    },
 +    "a66b0d14036ba3a3e03a32b57c9ad584686a330cc94f8c78ae030516ab8d40e9": {
-+      "url": "https://ai-safety-atlas.com/_astro/a66b0d14036ba3a3e03a32b57c9ad584686a330cc94f8c78ae030516ab8d40e9.C-r3MyYu_Z2uMveA.webp",
++      "url": "/figures/1-16.webp",
 +      "width": 1428,
 +      "height": 1256
 +    },
 +    "f3503b013ebe9dc0111f6a5a45cf3820e5d8b5c7cef95b21f4304b13f6035b80": {
-+      "url": "https://ai-safety-atlas.com/_astro/f3503b013ebe9dc0111f6a5a45cf3820e5d8b5c7cef95b21f4304b13f6035b80.WuFIFSei_29e2Cr.webp",
++      "url": "/figures/1-17.webp",
 +      "width": 1600,
 +      "height": 312
 +    },
 +    "8fda241351f997811a5b597c5b4de5b9c318eff2a80cda864d34154113bb077b": {
-+      "url": "https://ai-safety-atlas.com/_astro/8fda241351f997811a5b597c5b4de5b9c318eff2a80cda864d34154113bb077b.CHCjUn3s_2jJNl3.webp",
++      "url": "/figures/1-19.webp",
 +      "width": 768,
 +      "height": 418
 +    },
 +    "88aa222a0bb54520d67919c6a03c2ce9d38207b98c18bc995282824bdcb5d81b": {
-+      "url": "https://ai-safety-atlas.com/_astro/88aa222a0bb54520d67919c6a03c2ce9d38207b98c18bc995282824bdcb5d81b.BDHpJFc7_1nmnnX.webp",
++      "url": "/figures/1-20.webp",
 +      "width": 400,
 +      "height": 220
 +    },
 +    "76a1121100a0da0db15910dc49f1248bbf5ca0be5c4663cf41fc2fea2713102c": {
-+      "url": "https://ai-safety-atlas.com/_astro/76a1121100a0da0db15910dc49f1248bbf5ca0be5c4663cf41fc2fea2713102c.KhunXeht_TrQJ5.webp",
++      "url": "/figures/1-21.webp",
 +      "width": 400,
 +      "height": 290
 +    },
 +    "4fb946e50c05e284df3fffa70f15b15603eaa31766152af852dfadebd8615338": {
-+      "url": "https://ai-safety-atlas.com/_astro/4fb946e50c05e284df3fffa70f15b15603eaa31766152af852dfadebd8615338.B2-hOjD9_1Pz7dl.webp",
++      "url": "/figures/1-22.webp",
 +      "width": 1024,
 +      "height": 683
 +    },
 +    "7bfc8b48cf2d2353bf9b3fb9a1411a8056faf0bf61952af27a309a5a615c5f36": {
-+      "url": "https://ai-safety-atlas.com/_astro/7bfc8b48cf2d2353bf9b3fb9a1411a8056faf0bf61952af27a309a5a615c5f36.vnCjNU5i_Z2qqyYh.webp",
++      "url": "/figures/1-23.webp",
 +      "width": 900,
 +      "height": 506
 +    },
 +    "66a728932a644697778afb28c6dc669e4d0bd1c51776d90142adabf46ef38bba": {
-+      "url": "https://ai-safety-atlas.com/_astro/66a728932a644697778afb28c6dc669e4d0bd1c51776d90142adabf46ef38bba.2GnmHiUQ_TG0T7.webp",
++      "url": "/figures/1-27.webp",
 +      "width": 695,
 +      "height": 235
 +    },
 +    "53320312894d4883f9230ea4e0981f1b19a1a421423339064e694b4f0e789cf8": {
-+      "url": "https://ai-safety-atlas.com/_astro/53320312894d4883f9230ea4e0981f1b19a1a421423339064e694b4f0e789cf8.CgZoGjAE_2oA8nh.webp",
++      "url": "/figures/1-28.webp",
 +      "width": 793,
 +      "height": 450
 +    },
 +    "5c0d766f87d07f1ca4c092c232c36ef7bf44cae0e7163db5afd396af3b1cfba2": {
-+      "url": "https://ai-safety-atlas.com/_astro/5c0d766f87d07f1ca4c092c232c36ef7bf44cae0e7163db5afd396af3b1cfba2.DQqby8m7_Z2jS6oJ.webp",
++      "url": "/figures/1-29.webp",
 +      "width": 996,
 +      "height": 724
 +    },
 +    "c499f177e3e5298ac13f89cc67ad776839137c9040b907111c8ebe086796cab3": {
-+      "url": "https://ai-safety-atlas.com/_astro/c499f177e3e5298ac13f89cc67ad776839137c9040b907111c8ebe086796cab3.Bx_T-Qb9_Z2abMl5.webp",
++      "url": "/figures/1-30.webp",
 +      "width": 571,
 +      "height": 454
 +    },
 +    "39ee9c34f9952779378c4e0ed9e93ba3f4624c38a9f4560b75271731fec90dd0": {
-+      "url": "https://ai-safety-atlas.com/_astro/39ee9c34f9952779378c4e0ed9e93ba3f4624c38a9f4560b75271731fec90dd0.DPhWDE50_Z1ihANy.webp",
++      "url": "/figures/1-31.webp",
 +      "width": 705,
 +      "height": 608
 +    },
 +    "b4e8d3417e84897b27d0391116c2f85fdecdae127584f856baeca55db1b92eee": {
-+      "url": "https://ai-safety-atlas.com/_astro/b4e8d3417e84897b27d0391116c2f85fdecdae127584f856baeca55db1b92eee.XRLJq1E0_1SDSJd.webp",
++      "url": "/figures/1-32.webp",
 +      "width": 1300,
 +      "height": 776
 +    },
 +    "0f8422ab8a2909ff56ab9c4c632057b244fe58d48345403028a1e5d19737cdcd": {
-+      "url": "https://ai-safety-atlas.com/_astro/0f8422ab8a2909ff56ab9c4c632057b244fe58d48345403028a1e5d19737cdcd.BLs2H4Fg_Z1sSerf.webp",
++      "url": "/figures/1-38.webp",
 +      "width": 816,
 +      "height": 516
 +    },
 +    "b48ae074e82c96a47f51a9cbe6dd2d0199c727837ba18341d369d79eccef24fa": {
-+      "url": "https://ai-safety-atlas.com/_astro/b48ae074e82c96a47f51a9cbe6dd2d0199c727837ba18341d369d79eccef24fa.B-RFHaCP_Z1HXrrS.webp",
++      "url": "/figures/1-39.webp",
 +      "width": 991,
 +      "height": 300
 +    },
 +    "231c7a581ea731995334cb3339e85c967aa5394d6ea5ff1786fe4df89d04e909": {
-+      "url": "https://ai-safety-atlas.com/_astro/231c7a581ea731995334cb3339e85c967aa5394d6ea5ff1786fe4df89d04e909.CNIS6hw5_Z1TRlPn.webp",
++      "url": "/figures/1-40.webp",
 +      "width": 2048,
 +      "height": 967
 +    },
 +    "3b091554edfe81db7481de240e550f2c1cfe373d2098fdc31d4211d1fe612f63": {
-+      "url": "https://ai-safety-atlas.com/_astro/3b091554edfe81db7481de240e550f2c1cfe373d2098fdc31d4211d1fe612f63.Cyi_MtMs_Z2gNXf6.webp",
++      "url": "/figures/1-41.webp",
 +      "width": 2048,
 +      "height": 950
 +    },
 +    "11874bae4c857e0e98050a63ad2e6f20ad73367b9b4e23cb9d1235844768d90f": {
-+      "url": "https://ai-safety-atlas.com/_astro/11874bae4c857e0e98050a63ad2e6f20ad73367b9b4e23cb9d1235844768d90f.Ch2xmTf-_ikoSP.webp",
++      "url": "/figures/1-42.webp",
 +      "width": 2048,
 +      "height": 1252
 +    },
 +    "28a3d19053881ee63c033f8a70d3eb84a29eba480ef43aa11bc852a457b4c358": {
-+      "url": "https://ai-safety-atlas.com/_astro/28a3d19053881ee63c033f8a70d3eb84a29eba480ef43aa11bc852a457b4c358.D-0iqcbI_ZQIUoh.webp",
++      "url": "/figures/1-24.webp",
 +      "width": 853,
 +      "height": 469
 +    },
 +    "b41cb85d12488307845253e5e4d5d59bdafeeb1c52d37a410048c378776e9ae9": {
-+      "url": "https://ai-safety-atlas.com/_astro/b41cb85d12488307845253e5e4d5d59bdafeeb1c52d37a410048c378776e9ae9.Cb0BgURp_1XNQd9.webp",
++      "url": "/figures/1-25.webp",
 +      "width": 1362,
 +      "height": 599
 +    },
 +    "6dfb1f26069f7f1ebacb8c33b581f34cdd24fff1bc45084f4a50606a45980466": {
-+      "url": "https://ai-safety-atlas.com/_astro/6dfb1f26069f7f1ebacb8c33b581f34cdd24fff1bc45084f4a50606a45980466.CeeF7yQB_1Lq0Lw.webp",
++      "url": "/figures/1-26.webp",
 +      "width": 956,
 +      "height": 383
 +    },
 +    "954ddc42c48965ad869ad27a57cacdeb273883e1f00e0fa554e550babe8bd84f": {
-+      "url": "https://ai-safety-atlas.com/_astro/954ddc42c48965ad869ad27a57cacdeb273883e1f00e0fa554e550babe8bd84f.B781Q3hr_ZFCV6i.webp",
++      "url": "/figures/1-1.webp",
 +      "width": 1041,
 +      "height": 523
 +    },
 +    "eadd470c5ecbd5bcadcdb62844f5f7ba84b91e8708aca70f8ae5d018e2e368ee": {
-+      "url": "https://ai-safety-atlas.com/_astro/eadd470c5ecbd5bcadcdb62844f5f7ba84b91e8708aca70f8ae5d018e2e368ee.CABzpIwt_Z1k8LSM.webp",
++      "url": "/figures/1-33.webp",
 +      "width": 943,
 +      "height": 399
 +    },
 +    "8e2e605a0c66f707ea6ce2a5974db7826aa4a37bd8766c2b80668636d60460da": {
-+      "url": "https://ai-safety-atlas.com/_astro/8e2e605a0c66f707ea6ce2a5974db7826aa4a37bd8766c2b80668636d60460da.Bhx54fu0_25OOF4.webp",
++      "url": "/figures/1-34.webp",
 +      "width": 481,
 +      "height": 285
 +    },
 +    "59b06d94e55937d526c17327f255eddadf445e39b248930e0ce6adb8162d0f2c": {
-+      "url": "https://ai-safety-atlas.com/_astro/59b06d94e55937d526c17327f255eddadf445e39b248930e0ce6adb8162d0f2c.8ArHDsTp_ZcVvmc.webp",
++      "url": "/figures/1-35.webp",
 +      "width": 961,
 +      "height": 462
 +    },
 +    "bf0a21178ac5eed6de6d35f41948b121b7dde10b52ce978f5b9f72955814c759": {
-+      "url": "https://ai-safety-atlas.com/_astro/bf0a21178ac5eed6de6d35f41948b121b7dde10b52ce978f5b9f72955814c759.DSIRe1Hz_ZE2jXc.webp",
++      "url": "/figures/1-36.webp",
 +      "width": 953,
 +      "height": 462
 +    },
 +    "f5ef5f01a4c869d9a77a0c71f25718abf017d9b5218e4074ff78505777a758ed": {
-+      "url": "https://ai-safety-atlas.com/_astro/f5ef5f01a4c869d9a77a0c71f25718abf017d9b5218e4074ff78505777a758ed.C8R01McJ_1vMyH6.webp",
++      "url": "/figures/1-37.webp",
 +      "width": 2048,
 +      "height": 1434
 +    },
 +    "5e8e786a85827363185d1e61199e2c3ed9a4228a8dbc22e9babd0f75e3f906d9": {
-+      "url": "https://ai-safety-atlas.com/_astro/5e8e786a85827363185d1e61199e2c3ed9a4228a8dbc22e9babd0f75e3f906d9.CcC8r3BO_vyAD2.webp",
++      "url": "/figures/1-43.webp",
 +      "width": 546,
 +      "height": 486
 +    },
 +    "3da51be238576515dd436be2648b2310d7f9009ca06d2559e4cf295022d72c0b": {
-+      "url": "https://ai-safety-atlas.com/_astro/3da51be238576515dd436be2648b2310d7f9009ca06d2559e4cf295022d72c0b.gC5ou2HO_1NMd1O.webp",
++      "url": "/figures/1-44.webp",
 +      "width": 546,
 +      "height": 495
 +    },
 +    "ee71a18f9884a576d9b6f3154f8ca87b4c01b4cb7febb9a6b3ac26065fb43df7": {
-+      "url": "https://ai-safety-atlas.com/_astro/ee71a18f9884a576d9b6f3154f8ca87b4c01b4cb7febb9a6b3ac26065fb43df7.DTO_clHP_Zq0gt7.webp",
++      "url": "/figures/1-45.webp",
 +      "width": 618,
 +      "height": 462
 +    },
 +    "160363c15d78395259e788de7895260cec8212758d34aa5c7e29534ad0e212de": {
-+      "url": "https://ai-safety-atlas.com/_astro/160363c15d78395259e788de7895260cec8212758d34aa5c7e29534ad0e212de.gP0AyxS0_ZK387H.webp",
++      "url": "/figures/1-46.webp",
 +      "width": 996,
 +      "height": 898
 +    },
 +    "4442bc8f6709bc08af48febda174ed0c730ebcc646ba8bc092cd804c466451d7": {
-+      "url": "https://ai-safety-atlas.com/_astro/4442bc8f6709bc08af48febda174ed0c730ebcc646ba8bc092cd804c466451d7.JUdyifLn_Z1eXr6H.webp",
++      "url": "/figures/1-47.webp",
 +      "width": 721,
 +      "height": 534
 +    },
 +    "92eff6f7065971d349392249ceac8658ced670bb10201103c4a829a9652598d2": {
-+      "url": "https://ai-safety-atlas.com/_astro/92eff6f7065971d349392249ceac8658ced670bb10201103c4a829a9652598d2.BRCSJQ2C_eNYtb.webp",
++      "url": "/figures/1-48.webp",
 +      "width": 987,
 +      "height": 504
 +    },
 +    "2784833c401935f9b32b3e0ace04bab7648fb53ba6fc9ec0c514c3533bec579f": {
-+      "url": "https://ai-safety-atlas.com/_astro/2784833c401935f9b32b3e0ace04bab7648fb53ba6fc9ec0c514c3533bec579f.BK7LXcI4_ZJBSWM.webp",
++      "url": "/figures/5-2.webp",
 +      "width": 576,
 +      "height": 338
 +    },
 +    "d7833437e060dc7b1cbb020cedd5219501ff01de40abdaa699952f3eade804d9": {
-+      "url": "https://ai-safety-atlas.com/_astro/d7833437e060dc7b1cbb020cedd5219501ff01de40abdaa699952f3eade804d9.UlpuVOHc_1Hdk6v.webp",
++      "url": "/figures/5-3.webp",
 +      "width": 931,
 +      "height": 801
 +    },
 +    "9bbd596f14e769f0f3b13f8dbb81812e83e7d07952777c0a1337c27112e0cb11": {
-+      "url": "https://ai-safety-atlas.com/_astro/9bbd596f14e769f0f3b13f8dbb81812e83e7d07952777c0a1337c27112e0cb11.QmIt5PJV_27mBn.webp",
++      "url": "/figures/5-4.webp",
 +      "width": 700,
 +      "height": 286
 +    },
 +    "d496dfdb3a62f3a5865a8b347cd55766c0b6763579c989688f12038093da0c06": {
-+      "url": "https://ai-safety-atlas.com/_astro/d496dfdb3a62f3a5865a8b347cd55766c0b6763579c989688f12038093da0c06.BhQ-bz6B_ZC3wg1.webp",
++      "url": "/figures/5-5.webp",
 +      "width": 1280,
 +      "height": 407
 +    },
 +    "61fd5ef10731487e0b94f416b0b73f0b0257c4cc833467db837386a0641e7576": {
-+      "url": "https://ai-safety-atlas.com/_astro/61fd5ef10731487e0b94f416b0b73f0b0257c4cc833467db837386a0641e7576.CsA9koSj_2txvdi.webp",
++      "url": "/figures/5-6.webp",
 +      "width": 693,
 +      "height": 161
 +    },
 +    "b91eebe50ad1fde86c8effdfbb40f87739b802dea3423c3cfc4bca227c67abfb": {
-+      "url": "https://ai-safety-atlas.com/_astro/b91eebe50ad1fde86c8effdfbb40f87739b802dea3423c3cfc4bca227c67abfb.DV2lIzIw_Z1iAWVf.webp",
++      "url": "/figures/5-7.webp",
 +      "width": 841,
 +      "height": 379
 +    },
 +    "de8fed02d64027eefcf8ef4a9efd59b8c4727448c190472139bc9e4f036fe371": {
-+      "url": "https://ai-safety-atlas.com/_astro/de8fed02d64027eefcf8ef4a9efd59b8c4727448c190472139bc9e4f036fe371.39iinkdG_Z18TqL2.webp",
++      "url": "/figures/5-8.webp",
 +      "width": 877,
 +      "height": 406
 +    },
 +    "11d67a45ba91652a3be5c80bb4a9b4e4e98e6d7520fe37123230f9c1739c05b4": {
-+      "url": "https://ai-safety-atlas.com/_astro/11d67a45ba91652a3be5c80bb4a9b4e4e98e6d7520fe37123230f9c1739c05b4.BC_AhCdv_Z1zHxJA.webp",
++      "url": "/figures/5-9.webp",
 +      "width": 766,
 +      "height": 674
 +    },
 +    "b2487216ef86578ca399811541ab461b182b5679f8f3f36a61dab7dcfd15b1fc": {
-+      "url": "https://ai-safety-atlas.com/_astro/b2487216ef86578ca399811541ab461b182b5679f8f3f36a61dab7dcfd15b1fc.BRUW7a6B_ZWAFqH.webp",
++      "url": "/figures/5-10.webp",
 +      "width": 2048,
 +      "height": 1476
 +    },
 +    "4e7b72d4f37bf1e2bd2c2f343b15e227b550fa089eda21cc83003e38676b3bb5": {
-+      "url": "https://ai-safety-atlas.com/_astro/4e7b72d4f37bf1e2bd2c2f343b15e227b550fa089eda21cc83003e38676b3bb5.b_ClVnIw_ZMrrUp.webp",
++      "url": "/figures/5-11.webp",
 +      "width": 600,
 +      "height": 211
 +    },
 +    "12a867e4a65cfe00c2bbed18ca046466d4233ffb543c3e7b51e0c9a18448e6ba": {
-+      "url": "https://ai-safety-atlas.com/_astro/12a867e4a65cfe00c2bbed18ca046466d4233ffb543c3e7b51e0c9a18448e6ba.C85TBooG_Z1SxBR.webp",
++      "url": "/figures/5-50.webp",
 +      "width": 492,
 +      "height": 498
 +    },
 +    "c005216827d7306a780ea546998c27eb37ea002828db3fc58620cb4b666c6100": {
-+      "url": "https://ai-safety-atlas.com/_astro/c005216827d7306a780ea546998c27eb37ea002828db3fc58620cb4b666c6100.B3wyeRtm_ZnpoUm.webp",
++      "url": "/figures/5-51.webp",
 +      "width": 889,
 +      "height": 667
 +    },
 +    "9dfa6f6a465b6c3a43fbfad6ff0ed27bbf2cc65aa937a144e4624e7b1433eca7": {
-+      "url": "https://ai-safety-atlas.com/_astro/9dfa6f6a465b6c3a43fbfad6ff0ed27bbf2cc65aa937a144e4624e7b1433eca7.CGIcC23w_ZG4HzP.webp",
++      "url": "/figures/5-52.webp",
 +      "width": 967,
 +      "height": 558
 +    },
 +    "0f3da53426de6de0ca389d82c3a60089502aefa543e2681591e54c32f540dc6e": {
-+      "url": "https://ai-safety-atlas.com/_astro/0f3da53426de6de0ca389d82c3a60089502aefa543e2681591e54c32f540dc6e.CmgIy55u_KWQaN.webp",
++      "url": "/figures/3-13.webp",
 +      "width": 969,
 +      "height": 471
 +    },
 +    "c2ce7b5d0114c6c384a1c7ab53dec158e2ce916ca76438973a0bf4f3fbca83cc": {
-+      "url": "https://ai-safety-atlas.com/_astro/c2ce7b5d0114c6c384a1c7ab53dec158e2ce916ca76438973a0bf4f3fbca83cc.Cmhj2ePP_1uQ7AA.webp",
++      "url": "/figures/2-14.webp",
 +      "width": 881,
 +      "height": 397
 +    },
 +    "4a7de4396413a742fb3581941dfb31b480421261d787cf24d18392ba02699cd5": {
-+      "url": "https://ai-safety-atlas.com/_astro/4a7de4396413a742fb3581941dfb31b480421261d787cf24d18392ba02699cd5.BBJo9OmO_Z2un6dT.webp",
++      "url": "/figures/5-30.webp",
 +      "width": 886,
 +      "height": 385
 +    },
 +    "c6aa0b057cc399c023c7afc2bd4a7804bbb44819675a011b6f8ac4a2dcf07c5d": {
-+      "url": "https://ai-safety-atlas.com/_astro/c6aa0b057cc399c023c7afc2bd4a7804bbb44819675a011b6f8ac4a2dcf07c5d.B1J3wGdI_1PwYVn.webp",
++      "url": "/figures/5-31.webp",
 +      "width": 1494,
 +      "height": 724
 +    },
 +    "6338df73173987c5461d0fa4d272182b7c51cb8ade53ad4e93afd96062d59435": {
-+      "url": "https://ai-safety-atlas.com/_astro/6338df73173987c5461d0fa4d272182b7c51cb8ade53ad4e93afd96062d59435.DFR7-Qae_ZHqjd7.webp",
++      "url": "/figures/5-32.webp",
 +      "width": 1002,
 +      "height": 610
 +    },
 +    "4bd95bde119709e0d3583fa156065aa9f1b36645096d1a8ac6bf0ffed422984c": {
-+      "url": "https://ai-safety-atlas.com/_astro/4bd95bde119709e0d3583fa156065aa9f1b36645096d1a8ac6bf0ffed422984c.B9wruvp2_2s7Fnx.webp",
++      "url": "/figures/5-33.webp",
 +      "width": 1680,
 +      "height": 1044
 +    },
 +    "65e603bb4936be47ee582ed9dc1154994db617ef571a74a5f538ffb4b93636bc": {
-+      "url": "https://ai-safety-atlas.com/_astro/65e603bb4936be47ee582ed9dc1154994db617ef571a74a5f538ffb4b93636bc.B3b5mNbr_nD7Ep.webp",
++      "url": "/figures/5-34.webp",
 +      "width": 826,
 +      "height": 334
 +    },
 +    "5fd5754ecc460708b1c251f71f3ecd05129ad9a74bceb19d9c0e06546e945332": {
-+      "url": "https://ai-safety-atlas.com/_astro/5fd5754ecc460708b1c251f71f3ecd05129ad9a74bceb19d9c0e06546e945332.XzqU_GV6_1Hn92g.webp",
++      "url": "/figures/5-35.webp",
 +      "width": 1346,
 +      "height": 1785
 +    },
 +    "3cd017c7c680e90624d61882b6c4270fe2eb700ab7ff36200336ee7b2cdcf9f9": {
-+      "url": "https://ai-safety-atlas.com/_astro/3cd017c7c680e90624d61882b6c4270fe2eb700ab7ff36200336ee7b2cdcf9f9.BZCl3x7k_ZLweR6.webp",
++      "url": "/figures/5-36.webp",
 +      "width": 1300,
 +      "height": 722
 +    },
 +    "bf98fb8e89febcb4fc2905a56259bc8672804c157f2abcc797fc17e91300b1fa": {
-+      "url": "https://ai-safety-atlas.com/_astro/bf98fb8e89febcb4fc2905a56259bc8672804c157f2abcc797fc17e91300b1fa.B5cJHUvL_Z2mFRiR.webp",
++      "url": "/figures/5-37.webp",
 +      "width": 720,
 +      "height": 430
 +    },
 +    "4ce365a974beb997238a72e3080b3ab675e1064ffa31e33c1600ae71f2bc0ad5": {
-+      "url": "https://ai-safety-atlas.com/_astro/4ce365a974beb997238a72e3080b3ab675e1064ffa31e33c1600ae71f2bc0ad5.B4Ie4W3Y_xxLQ0.webp",
++      "url": "/figures/2-8.webp",
 +      "width": 1157,
 +      "height": 821
 +    },
 +    "a61c35553e0cfb4431a18f6c5403a717f451e38a4533f7dd2cc05cb2931afe10": {
-+      "url": "https://ai-safety-atlas.com/_astro/a61c35553e0cfb4431a18f6c5403a717f451e38a4533f7dd2cc05cb2931afe10.CCpdRh38_1uE2RI.webp",
++      "url": "/figures/2-9.webp",
 +      "width": 971,
 +      "height": 756
 +    },
 +    "47d4764b871daaa4588fd6cc000ee034eeea219d459ee4e1917ca88d3d2a0e3a": {
-+      "url": "https://ai-safety-atlas.com/_astro/47d4764b871daaa4588fd6cc000ee034eeea219d459ee4e1917ca88d3d2a0e3a.ymaVhD1S_ZiLH3q.webp",
++      "url": "/figures/5-40.webp",
 +      "width": 1523,
 +      "height": 832
 +    },
 +    "ec3790585b694570bfbd1e1c56f9277f9f3d1808470ba119857b540ab22b9799": {
-+      "url": "https://ai-safety-atlas.com/_astro/ec3790585b694570bfbd1e1c56f9277f9f3d1808470ba119857b540ab22b9799.BOmX9YIM_Z27wuDx.webp",
++      "url": "/figures/5-41.webp",
 +      "width": 526,
 +      "height": 504
 +    },
 +    "359c08cd56eb364a1f3cffe1955ac5fc5981f35224411fdc276ebddf136feba5": {
-+      "url": "https://ai-safety-atlas.com/_astro/359c08cd56eb364a1f3cffe1955ac5fc5981f35224411fdc276ebddf136feba5.Q8Q3WMbi_ZFUUuG.webp",
++      "url": "/figures/5-42.webp",
 +      "width": 524,
 +      "height": 509
 +    },
 +    "6bf2e75fa357ed3ad3c6bdfa21f3202e532d91ae22012fd8f7633f6814b15b60": {
-+      "url": "https://ai-safety-atlas.com/_astro/6bf2e75fa357ed3ad3c6bdfa21f3202e532d91ae22012fd8f7633f6814b15b60.C30wQbXm_Z1Yrjmc.webp",
++      "url": "/figures/5-43.webp",
 +      "width": 687,
 +      "height": 243
 +    },
 +    "afafcda8a2a55d5b0901e61c596fc9f9e80da25c77f6be37f4002df18577f246": {
-+      "url": "https://ai-safety-atlas.com/_astro/afafcda8a2a55d5b0901e61c596fc9f9e80da25c77f6be37f4002df18577f246.C0k2di-t_Z1nSJFJ.webp",
++      "url": "/figures/5-44.webp",
 +      "width": 864,
 +      "height": 576
 +    },
 +    "610cb0b7beefec5d4727dc2ed5540532e91258ef284a0416cae9983d5da982b9": {
-+      "url": "https://ai-safety-atlas.com/_astro/610cb0b7beefec5d4727dc2ed5540532e91258ef284a0416cae9983d5da982b9.BX9UlBS0_29dyBy.webp",
++      "url": "/figures/5-45.webp",
 +      "width": 721,
 +      "height": 415
 +    },
 +    "44f68c22df3bedb4e5a644c1742b08d1dbe4e1de2bc780b923a80e4e0ab892c9": {
-+      "url": "https://ai-safety-atlas.com/_astro/44f68c22df3bedb4e5a644c1742b08d1dbe4e1de2bc780b923a80e4e0ab892c9.DuLrMQSM_2spbSl.webp",
++      "url": "/figures/5-46.webp",
 +      "width": 1089,
 +      "height": 563
 +    },
 +    "f0af81eede422cc61417d4dbabcf3588401aaf9f0b0849177ae44b7957db0fb5": {
-+      "url": "https://ai-safety-atlas.com/_astro/f0af81eede422cc61417d4dbabcf3588401aaf9f0b0849177ae44b7957db0fb5.B3B0EhXD_Ft8mS.webp",
++      "url": "/figures/5-47.webp",
 +      "width": 864,
 +      "height": 576
 +    },
 +    "5ad90be36fba349aaa34ed0c3e12c0aec3735c5b85a5df126ec64265bd8ba96c": {
-+      "url": "https://ai-safety-atlas.com/_astro/5ad90be36fba349aaa34ed0c3e12c0aec3735c5b85a5df126ec64265bd8ba96c.BsMcJtG__ZTBlzp.webp",
++      "url": "/figures/5-48.webp",
 +      "width": 2048,
 +      "height": 1573
 +    },
 +    "fe91405c96e5a28f3617d4702b58eddfd504af3646e2e86822e4d01dd64f273c": {
-+      "url": "https://ai-safety-atlas.com/_astro/fe91405c96e5a28f3617d4702b58eddfd504af3646e2e86822e4d01dd64f273c.d14e_hp2_1aBtdH.webp",
++      "url": "/figures/5-49.webp",
 +      "width": 989,
 +      "height": 415
 +    },
 +    "31e9b562d69ca9f5f529668ff2ec717ee9267b035d070408611490ad39d2a4a1": {
-+      "url": "https://ai-safety-atlas.com/_astro/31e9b562d69ca9f5f529668ff2ec717ee9267b035d070408611490ad39d2a4a1.CSlu8TVQ_Z1Jsw9h.webp",
++      "url": "/figures/5-12.webp",
 +      "width": 992,
 +      "height": 534
 +    },
 +    "d168c4f884464d4f58224b85a399449d27a58967755a6c7e5f42fd6a1bea8474": {
-+      "url": "https://ai-safety-atlas.com/_astro/d168c4f884464d4f58224b85a399449d27a58967755a6c7e5f42fd6a1bea8474.CobMOgR9_MmrTW.webp",
++      "url": "/figures/5-13.webp",
 +      "width": 516,
 +      "height": 357
 +    },
 +    "79e5c04ecb88bd4615f182aac7f2524b74a8fb63b094d046aeee83df57620dd6": {
-+      "url": "https://ai-safety-atlas.com/_astro/79e5c04ecb88bd4615f182aac7f2524b74a8fb63b094d046aeee83df57620dd6.DpchxCz__rk23Y.webp",
++      "url": "/figures/5-54.webp",
 +      "width": 977,
 +      "height": 536
 +    },
 +    "4d63aafd4d7a0015b3a8f22ccb703fdf67f20c3b6511cd4512252b07bfef68f3": {
-+      "url": "https://ai-safety-atlas.com/_astro/4d63aafd4d7a0015b3a8f22ccb703fdf67f20c3b6511cd4512252b07bfef68f3.DFkvqpPg_DalB7.webp",
++      "url": "/figures/5-55.webp",
 +      "width": 735,
 +      "height": 504
 +    },
 +    "ce994f48b1b5746821e471c24f79ff9450a913324ec5f685c044831570c9d1d7": {
-+      "url": "https://ai-safety-atlas.com/_astro/ce994f48b1b5746821e471c24f79ff9450a913324ec5f685c044831570c9d1d7.D_ImaMuL_Z1uV9jH.webp",
++      "url": "/figures/5-56.webp",
 +      "width": 792,
 +      "height": 517
 +    },
 +    "0cc11a3a24d9f08c22a96164104dd4851f7bf47810ef28ac214b41747af265c8": {
-+      "url": "https://ai-safety-atlas.com/_astro/0cc11a3a24d9f08c22a96164104dd4851f7bf47810ef28ac214b41747af265c8.DC9VmlMm_Z1accwV.webp",
++      "url": "/figures/5-57.webp",
 +      "width": 1869,
 +      "height": 680
 +    },
 +    "f5298768882af0b32df017ff5665589d1165511c63c04018dbd6df8b024b0f43": {
-+      "url": "https://ai-safety-atlas.com/_astro/f5298768882af0b32df017ff5665589d1165511c63c04018dbd6df8b024b0f43.C-oJMA4Z_Zu23zG.webp",
++      "url": "/figures/5-58.webp",
 +      "width": 1999,
 +      "height": 730
 +    },
 +    "530cb560ec8419f38f406784d2ea4c49a5e1ab4e19d7ff72e23b320cdb77a315": {
-+      "url": "https://ai-safety-atlas.com/_astro/530cb560ec8419f38f406784d2ea4c49a5e1ab4e19d7ff72e23b320cdb77a315.DBlqVj9z_BLkGV.webp",
++      "url": "/figures/5-59.webp",
 +      "width": 883,
 +      "height": 573
 +    },
 +    "c04b62373b6f68d32170644e1e68807a1e196dc204497c6520f5aaf8389271f2": {
-+      "url": "https://ai-safety-atlas.com/_astro/c04b62373b6f68d32170644e1e68807a1e196dc204497c6520f5aaf8389271f2.BSj-tk_F_Z1TgKn.webp",
++      "url": "/figures/5-24.webp",
 +      "width": 694,
 +      "height": 427
 +    },
 +    "c6ab82f92f8f2ee60f5df38503c011ea410b433c226ff045d64dc8c2231cbc10": {
-+      "url": "https://ai-safety-atlas.com/_astro/c6ab82f92f8f2ee60f5df38503c011ea410b433c226ff045d64dc8c2231cbc10.BdWlHnwn_ZB2vCR.webp",
++      "url": "/figures/5-25.webp",
 +      "width": 827,
 +      "height": 555
 +    },
 +    "6295439ad3c551393eee6685b19d44896ec65f21b82811b7e6db8833fc340676": {
-+      "url": "https://ai-safety-atlas.com/_astro/6295439ad3c551393eee6685b19d44896ec65f21b82811b7e6db8833fc340676.uEfNTnfq_2aTkQa.webp",
++      "url": "/figures/5-26.webp",
 +      "width": 564,
 +      "height": 589
 +    },
 +    "7a45d004510e91e6a206857a2b638abb38ed54af58978aff9cdcbfc5098b62a2": {
-+      "url": "https://ai-safety-atlas.com/_astro/7a45d004510e91e6a206857a2b638abb38ed54af58978aff9cdcbfc5098b62a2.BzoyVrlK_Zykw97.webp",
++      "url": "/figures/5-27.webp",
 +      "width": 799,
 +      "height": 451
 +    },
 +    "33c6e0e23ee3e23afaf8bbf64b73119f5ab7d703ff9e9f00f59dbd085b143af7": {
-+      "url": "https://ai-safety-atlas.com/_astro/33c6e0e23ee3e23afaf8bbf64b73119f5ab7d703ff9e9f00f59dbd085b143af7.2L3k398B_1ofyQK.webp",
++      "url": "/figures/5-28.webp",
 +      "width": 703,
 +      "height": 551
 +    },
 +    "ddce117223fd972ed1c9e15715bda683da34de8c419bd3bf436bf3ee7e7d262e": {
-+      "url": "https://ai-safety-atlas.com/_astro/ddce117223fd972ed1c9e15715bda683da34de8c419bd3bf436bf3ee7e7d262e.CGm9aycB_ZfyB85.webp",
++      "url": "/figures/5-14.webp",
 +      "width": 891,
 +      "height": 330
 +    },
 +    "9e1cfa0841c5eebce57a2bc0cef66dc662c69d473d5e0202d041c91eb55e8029": {
-+      "url": "https://ai-safety-atlas.com/_astro/9e1cfa0841c5eebce57a2bc0cef66dc662c69d473d5e0202d041c91eb55e8029.BPqbuc6b_ZryPaw.webp",
++      "url": "/figures/5-15.webp",
 +      "width": 1495,
 +      "height": 560
 +    },
 +    "9a424289ca847dd76ac1fed4a358b2f19d20ea0fd7e73165f209bd41bdd961ea": {
-+      "url": "https://ai-safety-atlas.com/_astro/9a424289ca847dd76ac1fed4a358b2f19d20ea0fd7e73165f209bd41bdd961ea.C18YV_5u_Z2689c0.webp",
++      "url": "/figures/5-16.webp",
 +      "width": 1661,
 +      "height": 520
 +    },
 +    "84268327bc3540bcf588df03b7bdf17c679757fe0718be781cefc81e30bf5238": {
-+      "url": "https://ai-safety-atlas.com/_astro/84268327bc3540bcf588df03b7bdf17c679757fe0718be781cefc81e30bf5238.CkOl0fVE_Xsh5F.webp",
++      "url": "/figures/5-17.webp",
 +      "width": 685,
 +      "height": 309
 +    },
 +    "4105060ce19dfeba83e901ccb67ed82f8c0357d27245345a0908c30f8eb963fe": {
-+      "url": "https://ai-safety-atlas.com/_astro/4105060ce19dfeba83e901ccb67ed82f8c0357d27245345a0908c30f8eb963fe.DfrXRVUo_ZW0B0C.webp",
++      "url": "/figures/5-18.webp",
 +      "width": 896,
 +      "height": 992
 +    },
 +    "39705564df5a0d42a18c2980e9db86854a13d4bd8c52702b46c1c55a75ab2c9b": {
-+      "url": "https://ai-safety-atlas.com/_astro/39705564df5a0d42a18c2980e9db86854a13d4bd8c52702b46c1c55a75ab2c9b.BX28p9FI_Z1D8Hoz.webp",
++      "url": "/figures/5-19.webp",
 +      "width": 2048,
 +      "height": 1091
 +    },
 +    "d26d388a33b502e8af19b054445c8612342d04c2809c34a26b2fc9cfde867841": {
-+      "url": "https://ai-safety-atlas.com/_astro/d26d388a33b502e8af19b054445c8612342d04c2809c34a26b2fc9cfde867841.CCFlfkiW_Z2dCP43.webp",
++      "url": "/figures/5-20.webp",
 +      "width": 695,
 +      "height": 339
 +    },
 +    "3e6d628130ed8c6a6e6174178a3aded221dd9be667e33f9195bbf16c2160b4b2": {
-+      "url": "https://ai-safety-atlas.com/_astro/3e6d628130ed8c6a6e6174178a3aded221dd9be667e33f9195bbf16c2160b4b2.Ci36mTkm_Z1wQ6bn.webp",
++      "url": "/figures/5-21.webp",
 +      "width": 2048,
 +      "height": 856
 +    },
 +    "578b7977a8406190bf283effd8a0470e638b16de7fd4b9e1a2fbfd4326a1b08e": {
-+      "url": "https://ai-safety-atlas.com/_astro/578b7977a8406190bf283effd8a0470e638b16de7fd4b9e1a2fbfd4326a1b08e.C_Scf9JN_Z1RbOl4.webp",
++      "url": "/figures/5-22.webp",
 +      "width": 2048,
 +      "height": 1093
 +    },
 +    "91c5969ed600d1d891a1f82d68e72f980b9bad12982daba2ae4b73b95deea3cc": {
-+      "url": "https://ai-safety-atlas.com/_astro/91c5969ed600d1d891a1f82d68e72f980b9bad12982daba2ae4b73b95deea3cc.Dz4EWEpC_1G6GG9.webp",
++      "url": "/figures/5-23.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "f6cd8f84576ce1476582460d217a4ec9a24e77291638fb64f8aef85ac4e9dbab": {
-+      "url": "https://ai-safety-atlas.com/_astro/f6cd8f84576ce1476582460d217a4ec9a24e77291638fb64f8aef85ac4e9dbab.BDyefyrn_1JK7xh.webp",
++      "url": "/figures/5-1.webp",
 +      "width": 992,
 +      "height": 726
 +    },
 +    "e52abfcc18517bab762067b901e27cc1c4fa322984b29e28a850bbda6dbdc0a3": {
-+      "url": "https://ai-safety-atlas.com/_astro/e52abfcc18517bab762067b901e27cc1c4fa322984b29e28a850bbda6dbdc0a3.DMG0EV-7_ZLQLUl.webp",
++      "url": "/figures/5-60.webp",
 +      "width": 1061,
 +      "height": 735
 +    },
 +    "67a2cad055e521979aa00c6743a303245c14418b34dcce3e5693e1e8d8ce7bcb": {
-+      "url": "https://ai-safety-atlas.com/_astro/67a2cad055e521979aa00c6743a303245c14418b34dcce3e5693e1e8d8ce7bcb.DZYK1wiH_1IpLPM.webp",
++      "url": "/figures/5-61.webp",
 +      "width": 1467,
 +      "height": 456
 +    },
 +    "3b0b56c7ffe15a58048d1491f5740d54ba7aba3d72d0804768a947c5e4d0f433": {
-+      "url": "https://ai-safety-atlas.com/_astro/3b0b56c7ffe15a58048d1491f5740d54ba7aba3d72d0804768a947c5e4d0f433.CaaGhFUA_Ffqbk.webp",
++      "url": "/figures/5-62.webp",
 +      "width": 835,
 +      "height": 610
 +    },
 +    "2885fd4c7389d235cf647a1169453018110754d1f520334b57ddfa78ac340213": {
-+      "url": "https://ai-safety-atlas.com/_astro/2885fd4c7389d235cf647a1169453018110754d1f520334b57ddfa78ac340213.Ca_g4LFt_ZyYxhA.webp",
++      "url": "/figures/5-63.webp",
 +      "width": 1710,
 +      "height": 1126
 +    },
 +    "dc2642ed07c247291b05bdbcd828eb5fb1d65ff834b3809f6e87751af27a0a09": {
-+      "url": "https://ai-safety-atlas.com/_astro/dc2642ed07c247291b05bdbcd828eb5fb1d65ff834b3809f6e87751af27a0a09.DfUMDT98_25jO1n.webp",
++      "url": "/figures/7-30.webp",
 +      "width": 1439,
 +      "height": 917
 +    },
 +    "51de17a16bb9b58b5c7a4329045075ad74576c854a1c4b75b784d23616b78124": {
-+      "url": "https://ai-safety-atlas.com/_astro/51de17a16bb9b58b5c7a4329045075ad74576c854a1c4b75b784d23616b78124.V54kKfRo_1s3sJy.webp",
++      "url": "/figures/7-31.webp",
 +      "width": 2048,
 +      "height": 1406
 +    },
 +    "58b123c583b5622de956c1917e5af7909855b4731f32c48cc13de91563d1f694": {
-+      "url": "https://ai-safety-atlas.com/_astro/58b123c583b5622de956c1917e5af7909855b4731f32c48cc13de91563d1f694.C78TwtqR_Z1tKTKl.webp",
++      "url": "/figures/7-32.webp",
 +      "width": 2048,
 +      "height": 575
 +    },
 +    "4b497a559a16ef5f645d9b0baad84c6841a458d6856048ac8f2fe7898777fd2a": {
-+      "url": "https://ai-safety-atlas.com/_astro/4b497a559a16ef5f645d9b0baad84c6841a458d6856048ac8f2fe7898777fd2a.4DZ675jh_Z28rVev.webp",
++      "url": "/figures/7-33.webp",
 +      "width": 985,
 +      "height": 403
 +    },
 +    "150ca040ad8ba52001d617d2dcc3adb3a8566fe18a2bf787b7aadced23e64d8a": {
-+      "url": "https://ai-safety-atlas.com/_astro/150ca040ad8ba52001d617d2dcc3adb3a8566fe18a2bf787b7aadced23e64d8a.C4cmGmVO_mVegQ.webp",
++      "url": "/figures/7-34.webp",
 +      "width": 709,
 +      "height": 388
 +    },
 +    "97bd767d160048d1a416607362cefdf47190d39fe21e779df3a8b6ffc7bb3106": {
-+      "url": "https://ai-safety-atlas.com/_astro/97bd767d160048d1a416607362cefdf47190d39fe21e779df3a8b6ffc7bb3106.Bi35VmJi_Z1HisbQ.webp",
++      "url": "/figures/7-35.webp",
 +      "width": 1062,
 +      "height": 310
 +    },
 +    "38ba751dc8d99c7b414159f933839ca88deec17a350ce8f27eb85039fb565070": {
-+      "url": "https://ai-safety-atlas.com/_astro/38ba751dc8d99c7b414159f933839ca88deec17a350ce8f27eb85039fb565070.C_VaqxKO_1Qa5NL.webp",
++      "url": "/figures/7-14.webp",
 +      "width": 1661,
 +      "height": 518
 +    },
 +    "28938c67dc280f06870f37b9fb4faef19db2b3cbee6d39778cf767eec34dd6a3": {
-+      "url": "https://ai-safety-atlas.com/_astro/28938c67dc280f06870f37b9fb4faef19db2b3cbee6d39778cf767eec34dd6a3.C4hO-Zu7_1XA2kQ.webp",
++      "url": "/figures/7-15.webp",
 +      "width": 1660,
 +      "height": 361
 +    },
 +    "86b3bb9fb6dc67f03e999a6fe1cb85ab66afde74c44577bc4ef4673941c007ab": {
-+      "url": "https://ai-safety-atlas.com/_astro/86b3bb9fb6dc67f03e999a6fe1cb85ab66afde74c44577bc4ef4673941c007ab.BID1TlHm_Z3t2l.webp",
++      "url": "/figures/7-16.webp",
 +      "width": 1401,
 +      "height": 446
 +    },
 +    "ee87769f81f138a0d00a9b106075741e2b102520a8b9d23738bb1f9d182a61db": {
-+      "url": "https://ai-safety-atlas.com/_astro/ee87769f81f138a0d00a9b106075741e2b102520a8b9d23738bb1f9d182a61db.6fj9EOwP_2eKY9p.webp",
++      "url": "/figures/7-17.webp",
 +      "width": 1148,
 +      "height": 601
 +    },
 +    "c8b3ac5a39db124260e61ad0240d430660431b19504d2d672b28084321a869ce": {
-+      "url": "https://ai-safety-atlas.com/_astro/c8b3ac5a39db124260e61ad0240d430660431b19504d2d672b28084321a869ce.DZVqjPAg_Z11RSRB.webp",
++      "url": "/figures/7-9.webp",
 +      "width": 833,
 +      "height": 319
 +    },
 +    "21fec42cd3cb35fb4a0ebece52292124ba876334104df42043f2a0c35e4890ab": {
-+      "url": "https://ai-safety-atlas.com/_astro/21fec42cd3cb35fb4a0ebece52292124ba876334104df42043f2a0c35e4890ab.D9pKyQzI_lYbmL.webp",
++      "url": "/figures/7-10.webp",
 +      "width": 1682,
 +      "height": 644
 +    },
 +    "8d9730e38e42b5eaaa51c2a4b1db2e9e3eeb9d4671f104232b5f993caba1ac9f": {
-+      "url": "https://ai-safety-atlas.com/_astro/8d9730e38e42b5eaaa51c2a4b1db2e9e3eeb9d4671f104232b5f993caba1ac9f.ItoOm2bE_1CHQPt.webp",
++      "url": "/figures/7-11.webp",
 +      "width": 1661,
 +      "height": 472
 +    },
 +    "5ddf370fb3281ecdb3c23eab78937904752ed2395276af344325170ab52fe62f": {
-+      "url": "https://ai-safety-atlas.com/_astro/5ddf370fb3281ecdb3c23eab78937904752ed2395276af344325170ab52fe62f.DK7Btz7A_ZNfSdv.webp",
++      "url": "/figures/7-12.webp",
 +      "width": 964,
 +      "height": 668
 +    },
 +    "a585a3e0420c3f9e3c67af8c73ed3105f567ce9263ec5a22e2c7380924cde268": {
-+      "url": "https://ai-safety-atlas.com/_astro/a585a3e0420c3f9e3c67af8c73ed3105f567ce9263ec5a22e2c7380924cde268.BcVAEeKC_Z2tf3sW.webp",
++      "url": "/figures/7-13.webp",
 +      "width": 994,
 +      "height": 649
 +    },
 +    "3e803b92d79b9e222a41c161bcaaf5fdcd211d0d35d43f3564d4743f73c75daa": {
-+      "url": "https://ai-safety-atlas.com/_astro/3e803b92d79b9e222a41c161bcaaf5fdcd211d0d35d43f3564d4743f73c75daa.BSsq3_pJ_Z2rmOB6.webp",
++      "url": "/figures/7-36.webp",
 +      "width": 2048,
 +      "height": 1151
 +    },
 +    "c7bf585277795ca2e61102ca7cbc423afb38e3e4b00fbd32deadb139e822ff6b": {
-+      "url": "https://ai-safety-atlas.com/_astro/c7bf585277795ca2e61102ca7cbc423afb38e3e4b00fbd32deadb139e822ff6b.zoimVxGT_Z22z3kD.webp",
++      "url": "/figures/7-37.webp",
 +      "width": 2048,
 +      "height": 449
 +    },
 +    "3b88cc0b6bec51461ec923766978aab94c60b27d913370914e4aa8f9aaf72050": {
-+      "url": "https://ai-safety-atlas.com/_astro/3b88cc0b6bec51461ec923766978aab94c60b27d913370914e4aa8f9aaf72050.CXzWXidC_1l5W81.webp",
++      "url": "/figures/7-1.webp",
 +      "width": 688,
 +      "height": 232
 +    },
 +    "f75da8b92c395db15e94716625f052b85e8a3e7c44149f9afe8ff386e821aa66": {
-+      "url": "https://ai-safety-atlas.com/_astro/f75da8b92c395db15e94716625f052b85e8a3e7c44149f9afe8ff386e821aa66.CCG3G6Fh_Zbdoiz.webp",
++      "url": "/figures/7-2.webp",
 +      "width": 624,
 +      "height": 576
 +    },
 +    "e489169793d24bf1b563265a5af4f1ccf00e91d628101d14f90833a02facd258": {
-+      "url": "https://ai-safety-atlas.com/_astro/e489169793d24bf1b563265a5af4f1ccf00e91d628101d14f90833a02facd258.BxBoeYFO_D71JP.webp",
++      "url": "/figures/7-3.webp",
 +      "width": 560,
 +      "height": 143
 +    },
 +    "d1ea87dc552ae880fe447e370c5d4179f512a3b217629d54dd798689481596e6": {
-+      "url": "https://ai-safety-atlas.com/_astro/d1ea87dc552ae880fe447e370c5d4179f512a3b217629d54dd798689481596e6.CrxkJIs7_2n4SYb.webp",
++      "url": "/figures/7-4.webp",
 +      "width": 558,
 +      "height": 482
 +    },
 +    "7189436a4644b9729633628a5c5299e3240e78e2fc6569a77f9e490175c5e990": {
-+      "url": "https://ai-safety-atlas.com/_astro/7189436a4644b9729633628a5c5299e3240e78e2fc6569a77f9e490175c5e990.D4xKeFlD_8hrhI.webp",
++      "url": "/figures/7-5.webp",
 +      "width": 735,
 +      "height": 300
 +    },
 +    "dd98205ab010884207ab87953a03cabaee3d4fd5a56d0d01f4ca98dcc4cfc732": {
-+      "url": "https://ai-safety-atlas.com/_astro/dd98205ab010884207ab87953a03cabaee3d4fd5a56d0d01f4ca98dcc4cfc732.C9wlKx3K_Z1qnmdL.webp",
++      "url": "/figures/7-6.webp",
 +      "width": 720,
 +      "height": 717
 +    },
 +    "52d6c9622119807e1e98e9774491bb9552ec66998e79f33f943bd306fef6ca1e": {
-+      "url": "https://ai-safety-atlas.com/_astro/52d6c9622119807e1e98e9774491bb9552ec66998e79f33f943bd306fef6ca1e.CxFOUEwY_Z1TYJDI.webp",
++      "url": "/figures/7-7.webp",
 +      "width": 771,
 +      "height": 303
 +    },
 +    "59f19867c3175845103b5a662df2dc30d6591c421b84c0317ab06adfba49e164": {
-+      "url": "https://ai-safety-atlas.com/_astro/59f19867c3175845103b5a662df2dc30d6591c421b84c0317ab06adfba49e164.C1ipxLfF_1NIwBf.webp",
++      "url": "/figures/7-8.webp",
 +      "width": 1156,
 +      "height": 241
 +    },
 +    "d34dfe918bceb551224bc5149e5652650abc40431ff67db2de1fa5c2d06b7e5c": {
-+      "url": "https://ai-safety-atlas.com/_astro/d34dfe918bceb551224bc5149e5652650abc40431ff67db2de1fa5c2d06b7e5c.Bvm_YdZG_1hYFha.webp",
++      "url": "/figures/2-29.webp",
 +      "width": 494,
 +      "height": 267
 +    },
 +    "6150885a9a77461455bd06a907f27abc804554eba331dc451f749c602146fcd7": {
-+      "url": "https://ai-safety-atlas.com/_astro/6150885a9a77461455bd06a907f27abc804554eba331dc451f749c602146fcd7.B5OGHC9M_26jWu5.webp",
++      "url": "/figures/7-19.webp",
 +      "width": 744,
 +      "height": 541
 +    },
 +    "349c185eca95638824afecbd44c55eca5ae0a31e4c9d449435740aa61ab1f78c": {
-+      "url": "https://ai-safety-atlas.com/_astro/349c185eca95638824afecbd44c55eca5ae0a31e4c9d449435740aa61ab1f78c.BlrWTkOL_ZyECXB.webp",
++      "url": "/figures/7-20.webp",
 +      "width": 828,
 +      "height": 296
 +    },
 +    "f28c7987e56c56265acab985d0c2c0a1799ba6199b48433c161da23c29604c1b": {
-+      "url": "https://ai-safety-atlas.com/_astro/f28c7987e56c56265acab985d0c2c0a1799ba6199b48433c161da23c29604c1b.bIp41rhw_Z2610xa.webp",
++      "url": "/figures/2-30.webp",
 +      "width": 2048,
 +      "height": 1573
 +    },
 +    "7ab901cbce4e06a1727b5f59c07397382d869cb543a7f0632b48ac626e28bf3f": {
-+      "url": "https://ai-safety-atlas.com/_astro/7ab901cbce4e06a1727b5f59c07397382d869cb543a7f0632b48ac626e28bf3f.CTlWpYJC_ZXRTxB.webp",
++      "url": "/figures/7-22.webp",
 +      "width": 1728,
 +      "height": 1258
 +    },
 +    "ee61ba976d8db94eceee73787aab7108e30d5ab5f6725afdc2ae77b5c2430eac": {
-+      "url": "https://ai-safety-atlas.com/_astro/ee61ba976d8db94eceee73787aab7108e30d5ab5f6725afdc2ae77b5c2430eac.Dwvmxr-b_Zgm5R3.webp",
++      "url": "/figures/7-23.webp",
 +      "width": 1119,
 +      "height": 460
 +    },
 +    "639ac1df7c055ca4f5d67775769cb2dd53446e4767023ed5962c775ba6110f86": {
-+      "url": "https://ai-safety-atlas.com/_astro/639ac1df7c055ca4f5d67775769cb2dd53446e4767023ed5962c775ba6110f86.CzpALP83_Z1NV5te.webp",
++      "url": "/figures/7-24.webp",
 +      "width": 1242,
 +      "height": 271
 +    },
 +    "45b7a9571bc30edab725e3bdf54ff90a95a4f80d10c19d6e37984581daefeb98": {
-+      "url": "https://ai-safety-atlas.com/_astro/45b7a9571bc30edab725e3bdf54ff90a95a4f80d10c19d6e37984581daefeb98.Dy_t5JMm_2tFx9h.webp",
++      "url": "/figures/7-25.webp",
 +      "width": 2048,
 +      "height": 873
 +    },
 +    "d2325f9183f6cdbd26c2b715cb0fc684572cc7d3310b2aad6127a8537df571fd": {
-+      "url": "https://ai-safety-atlas.com/_astro/d2325f9183f6cdbd26c2b715cb0fc684572cc7d3310b2aad6127a8537df571fd.CJXWHPhf_Z2aQEfP.webp",
++      "url": "/figures/7-26.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "37261fed277c7552eda5194ba9e3a9da73564a93ceeed990ddbc04f7b3c1e40f": {
-+      "url": "https://ai-safety-atlas.com/_astro/37261fed277c7552eda5194ba9e3a9da73564a93ceeed990ddbc04f7b3c1e40f.CeIu-sGD_Z1Up2lz.webp",
++      "url": "/figures/7-27.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "9897db8945f20de6afa07f3fbeebe9caf8c3100fc7bdbb78b38b277167dcfd4b": {
-+      "url": "https://ai-safety-atlas.com/_astro/9897db8945f20de6afa07f3fbeebe9caf8c3100fc7bdbb78b38b277167dcfd4b.DU6Q9IgN_Z1lRPJp.webp",
++      "url": "/figures/7-28.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "c2b265ffd4c1267a12d6a856015d48d78eedf8be15703e69574b1b75fbf81fd3": {
-+      "url": "https://ai-safety-atlas.com/_astro/c2b265ffd4c1267a12d6a856015d48d78eedf8be15703e69574b1b75fbf81fd3.Co97RnhM_jCKAz.webp",
++      "url": "/figures/7-29.webp",
 +      "width": 2048,
 +      "height": 1152
 +    },
 +    "72afa3c42d6264e0341d419e537951d02e33ef869388ea718afb3e09a68126f8": {
-+      "url": "https://ai-safety-atlas.com/_astro/72afa3c42d6264e0341d419e537951d02e33ef869388ea718afb3e09a68126f8.P5uddiEu_1UNK2H.webp",
++      "url": "/figures/4-35.webp",
 +      "width": 1130,
 +      "height": 959
 +    },
 +    "39747fc8317b45cac082b5ab11d83732b37181be4831365ae58df926492b8b5c": {
-+      "url": "https://ai-safety-atlas.com/_astro/39747fc8317b45cac082b5ab11d83732b37181be4831365ae58df926492b8b5c.CRZtW9L8_ZF4r6x.webp",
++      "url": "/figures/4-36.webp",
 +      "width": 1600,
 +      "height": 851
 +    },
 +    "26073543ce6520dbe2273832a41d67d6bc34447573541d758fe228ed8a987dc2": {
-+      "url": "https://ai-safety-atlas.com/_astro/26073543ce6520dbe2273832a41d67d6bc34447573541d758fe228ed8a987dc2.f1w8VYVk_yWQqH.webp",
++      "url": "/figures/4-37.webp",
 +      "width": 1600,
 +      "height": 984
 +    },
 +    "59c30e2b4f5a02c1ff8c6b38732916a2e89404306f18ba2bb3a5170bbfeac517": {
-+      "url": "https://ai-safety-atlas.com/_astro/59c30e2b4f5a02c1ff8c6b38732916a2e89404306f18ba2bb3a5170bbfeac517.SZXGaKQ__2q8p86.webp",
++      "url": "/figures/4-6.webp",
 +      "width": 678,
 +      "height": 353
 +    },
 +    "771e4429ee1186aa2a6cd6306aaa243e745e4bc1a730568321bc5604e439c4fd": {
-+      "url": "https://ai-safety-atlas.com/_astro/771e4429ee1186aa2a6cd6306aaa243e745e4bc1a730568321bc5604e439c4fd.CdyiTuGi_m1RMP.webp",
++      "url": "/figures/4-7.webp",
 +      "width": 960,
 +      "height": 540
 +    },
 +    "67b9658349af7ed0a1c781fae51d7ce09355c502b7683a326b2ca9971fecb2aa": {
-+      "url": "https://ai-safety-atlas.com/_astro/67b9658349af7ed0a1c781fae51d7ce09355c502b7683a326b2ca9971fecb2aa.DQPN3kon_2uiO1Q.webp",
++      "url": "/figures/4-8.webp",
 +      "width": 800,
 +      "height": 343
 +    },
 +    "9ced15c92d6865d552b524cb192dd5b47fc3f158c6f0e7169e996c27815a5b6f": {
-+      "url": "https://ai-safety-atlas.com/_astro/9ced15c92d6865d552b524cb192dd5b47fc3f158c6f0e7169e996c27815a5b6f.8SpI-dGK_Z9z596.webp",
++      "url": "/figures/4-9.webp",
 +      "width": 1400,
 +      "height": 922
 +    },
 +    "b408a4d78b2df2e71d627ec56264484a6c848e8ead8ec18e80d16b0d32eab4a4": {
-+      "url": "https://ai-safety-atlas.com/_astro/b408a4d78b2df2e71d627ec56264484a6c848e8ead8ec18e80d16b0d32eab4a4.Bh3vge5K_Z1XeR0A.webp",
++      "url": "/figures/4-10.webp",
 +      "width": 616,
 +      "height": 164
 +    },
 +    "59de5f71c7bf44805c8c348247f4120117459981ad5826085548c63f2e2b9b4a": {
-+      "url": "https://ai-safety-atlas.com/_astro/59de5f71c7bf44805c8c348247f4120117459981ad5826085548c63f2e2b9b4a.DT6q2Mtb_25XqR4.webp",
++      "url": "/figures/4-11.webp",
 +      "width": 1096,
 +      "height": 759
 +    },
 +    "2a5463a937e29f9b96b72e2950d50433a52e81d04cb8b8248c397758baa063ae": {
-+      "url": "https://ai-safety-atlas.com/_astro/2a5463a937e29f9b96b72e2950d50433a52e81d04cb8b8248c397758baa063ae.rqgWC4ES_Xejre.webp",
++      "url": "/figures/4-12.webp",
 +      "width": 1600,
 +      "height": 722
 +    },
 +    "8669609832f5ae79a85e0326d33f399480a7e1a5421aa41568ee78ed78ce606c": {
-+      "url": "https://ai-safety-atlas.com/_astro/8669609832f5ae79a85e0326d33f399480a7e1a5421aa41568ee78ed78ce606c.C3ldS3EX_Z247y4n.webp",
++      "url": "/figures/4-13.webp",
 +      "width": 1001,
 +      "height": 606
 +    },
 +    "14ca84afb9a7bc7f7d1cd16dd8c6f4ac382df5db1e4dacb36674d4cc5f600d7d": {
-+      "url": "https://ai-safety-atlas.com/_astro/14ca84afb9a7bc7f7d1cd16dd8c6f4ac382df5db1e4dacb36674d4cc5f600d7d.BvsDwaSg_ym4Bt.webp",
++      "url": "/figures/4-21.webp",
 +      "width": 1159,
 +      "height": 1046
 +    },
 +    "4e4b7a3e733b1823f4ab478b00829c05a996e8652ee2946748e16bdc74bcc5ba": {
-+      "url": "https://ai-safety-atlas.com/_astro/4e4b7a3e733b1823f4ab478b00829c05a996e8652ee2946748e16bdc74bcc5ba.BQrX9agG_ZCdF4.webp",
++      "url": "/figures/4-22.webp",
 +      "width": 1410,
 +      "height": 1475
 +    },
 +    "c8542bfa5451476730de9c61b0f731fe677e54aa41ea71386b0fba7bca68f991": {
-+      "url": "https://ai-safety-atlas.com/_astro/c8542bfa5451476730de9c61b0f731fe677e54aa41ea71386b0fba7bca68f991.qwKL-dp7_Z1ke311.webp",
++      "url": "/figures/4-23.webp",
 +      "width": 1099,
 +      "height": 475
 +    },
 +    "c66e25254d02112c3d349d6099fffc34c7c37767ff5478d534a0194e1c05506f": {
-+      "url": "https://ai-safety-atlas.com/_astro/c66e25254d02112c3d349d6099fffc34c7c37767ff5478d534a0194e1c05506f.0l0lnnZ8_Z18htTM.webp",
++      "url": "/figures/4-24.webp",
 +      "width": 1256,
 +      "height": 505
 +    },
 +    "e2f28a9211119001f07da48ca4580b61af3af1e95969da360d583d6fcc096ddf": {
-+      "url": "https://ai-safety-atlas.com/_astro/e2f28a9211119001f07da48ca4580b61af3af1e95969da360d583d6fcc096ddf.BwVfW-1D_IoQt5.webp",
++      "url": "/figures/4-25.webp",
 +      "width": 1264,
 +      "height": 518
 +    },
 +    "92dec848e552b2e93b1119b364548a5d596f7ed626667fac5fb3010ec1d95a03": {
-+      "url": "https://ai-safety-atlas.com/_astro/92dec848e552b2e93b1119b364548a5d596f7ed626667fac5fb3010ec1d95a03.BDUQoPDP_2qlCPO.webp",
++      "url": "/figures/4-26.webp",
 +      "width": 1122,
 +      "height": 570
 +    },
 +    "0a80dfc97361492309405e7339f1bba2ca8cd717f9c715026e205df1ab49d902": {
-+      "url": "https://ai-safety-atlas.com/_astro/0a80dfc97361492309405e7339f1bba2ca8cd717f9c715026e205df1ab49d902.7t0JZGdV_1rKTz5.webp",
++      "url": "/figures/4-27.webp",
 +      "width": 1334,
 +      "height": 736
 +    },
 +    "87178064357b6fa05baca336dbf447ca26ce4020669bc1bd4fdcd719f8d0884c": {
-+      "url": "https://ai-safety-atlas.com/_astro/87178064357b6fa05baca336dbf447ca26ce4020669bc1bd4fdcd719f8d0884c.DYR3HIb7_Ms0qL.webp",
++      "url": "/figures/4-28.webp",
 +      "width": 734,
 +      "height": 358
 +    },
 +    "800cd39bbdf64f0475cb5261a71da1965245e9d3f32ce95060e98bd8e580e05c": {
-+      "url": "https://ai-safety-atlas.com/_astro/800cd39bbdf64f0475cb5261a71da1965245e9d3f32ce95060e98bd8e580e05c.D8VmqWT5_Z2spvt3.webp",
++      "url": "/figures/4-29.webp",
 +      "width": 733,
 +      "height": 382
 +    },
 +    "7b51caaa67bc2eb0c78ad038e29e6d5446848ccc5c026766e68fa16d0754ed5f": {
-+      "url": "https://ai-safety-atlas.com/_astro/7b51caaa67bc2eb0c78ad038e29e6d5446848ccc5c026766e68fa16d0754ed5f.Dy56Iy_c_Z8lYD8.webp",
++      "url": "/figures/4-30.webp",
 +      "width": 1600,
 +      "height": 838
 +    },
 +    "e1eb5e5d60b54cbf44a2213e9a092f50cca29ff52473b853c418ae40ba5deee4": {
-+      "url": "https://ai-safety-atlas.com/_astro/e1eb5e5d60b54cbf44a2213e9a092f50cca29ff52473b853c418ae40ba5deee4.BVpfdbUG_Z1uKY2A.webp",
++      "url": "/figures/4-31.webp",
 +      "width": 1024,
 +      "height": 467
 +    },
 +    "6e4d1eb7df911252d838f028c13624fe5ba4ff8b12d16ab21427722199f32d96": {
-+      "url": "https://ai-safety-atlas.com/_astro/6e4d1eb7df911252d838f028c13624fe5ba4ff8b12d16ab21427722199f32d96.DfQT5L0m_Z2gCYo2.webp",
++      "url": "/figures/4-32.webp",
 +      "width": 1107,
 +      "height": 730
 +    },
 +    "92eb4398e9eef87560f4a6781b24bd2b83652652c99a0d4d6d67e1a61c346221": {
-+      "url": "https://ai-safety-atlas.com/_astro/92eb4398e9eef87560f4a6781b24bd2b83652652c99a0d4d6d67e1a61c346221.CEbRvXUm_12oan7.webp",
++      "url": "/figures/4-33.webp",
 +      "width": 534,
 +      "height": 654
 +    },
 +    "fbc9a3887ee6973b678b3f6e2aadab438652cffeaf093e9d94e15ba767da783c": {
-+      "url": "https://ai-safety-atlas.com/_astro/fbc9a3887ee6973b678b3f6e2aadab438652cffeaf093e9d94e15ba767da783c.C970wyQn_1t0B0O.webp",
++      "url": "/figures/4-2.webp",
 +      "width": 1291,
 +      "height": 668
 +    },
 +    "09241cde1a69a0228d6b128d699a816580e14c092d772ee287c891fce734f19c": {
-+      "url": "https://ai-safety-atlas.com/_astro/09241cde1a69a0228d6b128d699a816580e14c092d772ee287c891fce734f19c.zMpTCWW__Zwkgdg.webp",
++      "url": "/figures/4-3.webp",
 +      "width": 1157,
 +      "height": 301
 +    },
 +    "55be75301c257c0f0e3b5e16e4855b1e9074b45deb9b28b27d19a8c0748bd3b3": {
-+      "url": "https://ai-safety-atlas.com/_astro/55be75301c257c0f0e3b5e16e4855b1e9074b45deb9b28b27d19a8c0748bd3b3.CXNS-H99_28SSAy.webp",
++      "url": "/figures/2-15.webp",
 +      "width": 639,
 +      "height": 261
 +    },
 +    "2e4cbb2e25a4b64f463ec19c2f1b20aa19b8900a3a976a62c43ecc6357bc71d8": {
-+      "url": "https://ai-safety-atlas.com/_astro/2e4cbb2e25a4b64f463ec19c2f1b20aa19b8900a3a976a62c43ecc6357bc71d8.rzPZwpq3_1CyLge.webp",
++      "url": "/figures/4-5.webp",
 +      "width": 492,
 +      "height": 521
 +    },
 +    "6a1e7a61b1c1ea91af99012f1db50b40c4bfcd7cfd69e42fffc54aac44a41ab9": {
-+      "url": "https://ai-safety-atlas.com/_astro/6a1e7a61b1c1ea91af99012f1db50b40c4bfcd7cfd69e42fffc54aac44a41ab9.B3zlcDOC_1zQI7O.webp",
++      "url": "/figures/4-34.webp",
 +      "width": 1536,
 +      "height": 1024
 +    },
 +    "d091db4aff7c1d59be2021b343eb16e39efeb4d57002ba43ac42ce8507ed7448": {
-+      "url": "https://ai-safety-atlas.com/_astro/d091db4aff7c1d59be2021b343eb16e39efeb4d57002ba43ac42ce8507ed7448.DBsKUdpA_kMDI7.webp",
++      "url": "/figures/4-1.webp",
 +      "width": 537,
 +      "height": 488
 +    },
 +    "94cdd063c2bf5511cb5cd6e7b53258d7ffd19166f032c94cf6c35ce2e5028bd2": {
-+      "url": "https://ai-safety-atlas.com/_astro/94cdd063c2bf5511cb5cd6e7b53258d7ffd19166f032c94cf6c35ce2e5028bd2.C69yP2eM_qplMJ.webp",
++      "url": "/figures/4-14.webp",
 +      "width": 774,
 +      "height": 948
 +    },
 +    "3c88731ba9b0b5c47fdcea150aaa9c2be4878652efcdb023965b2e6bdd553d14": {
-+      "url": "https://ai-safety-atlas.com/_astro/3c88731ba9b0b5c47fdcea150aaa9c2be4878652efcdb023965b2e6bdd553d14.NqIfaJm2_ZiFUK5.webp",
++      "url": "/figures/4-15.webp",
 +      "width": 1210,
 +      "height": 692
 +    },
 +    "485074d74f90d211006b9b902b11bdc32044e9b3366072659c7d784084a19287": {
-+      "url": "https://ai-safety-atlas.com/_astro/485074d74f90d211006b9b902b11bdc32044e9b3366072659c7d784084a19287.C7gLgP-Q_1a9vVN.webp",
++      "url": "/figures/4-16.webp",
 +      "width": 1661,
 +      "height": 1116
 +    },
 +    "9f9fc61d1d8b78f3a4ae71f6bade2a22cb7100ad5fdce17833f8de10b0ac081c": {
-+      "url": "https://ai-safety-atlas.com/_astro/9f9fc61d1d8b78f3a4ae71f6bade2a22cb7100ad5fdce17833f8de10b0ac081c.B4MTfW-1_17tJIt.webp",
++      "url": "/figures/4-17.webp",
 +      "width": 1332,
 +      "height": 1302
 +    },
 +    "68a0e92654edb15b437da74579cc52f1dc252ee61d17b3190d29b13fcaa6898b": {
-+      "url": "https://ai-safety-atlas.com/_astro/68a0e92654edb15b437da74579cc52f1dc252ee61d17b3190d29b13fcaa6898b.qJZ5RBRH_1tGHPM.webp",
++      "url": "/figures/4-18.webp",
 +      "width": 1661,
 +      "height": 814
 +    },
 +    "77d11b1d5db7e18822045be5a3be15975473529c945158af963950256710a823": {
-+      "url": "https://ai-safety-atlas.com/_astro/77d11b1d5db7e18822045be5a3be15975473529c945158af963950256710a823.B-7UKL9r_EtmBL.webp",
++      "url": "/figures/4-19.webp",
 +      "width": 1065,
 +      "height": 378
 +    },
 +    "9dcc897a9514ec632bcf3a98ac275b733a71641e2820c2e87cbf65f887c5771d": {
-+      "url": "https://ai-safety-atlas.com/_astro/9dcc897a9514ec632bcf3a98ac275b733a71641e2820c2e87cbf65f887c5771d.B2xfcKqa_Z1I6bnH.webp",
++      "url": "/figures/4-20.webp",
 +      "width": 1600,
 +      "height": 841
 +    },
 +    "3e96c20d01464606b881d3e47e65b21d53e38b83299ff33846dfa346e4d370c0": {
-+      "url": "https://ai-safety-atlas.com/_astro/3e96c20d01464606b881d3e47e65b21d53e38b83299ff33846dfa346e4d370c0.t3nhbfpB_2wPAwW.webp",
++      "url": "/figures/2-41.webp",
 +      "width": 1600,
 +      "height": 900
 +    },
 +    "2b4312b53cb9a92a1cabeef829ba5e9b773f53da9215f947da19036fd63dcd0a": {
-+      "url": "https://ai-safety-atlas.com/_astro/2b4312b53cb9a92a1cabeef829ba5e9b773f53da9215f947da19036fd63dcd0a.CnS1lwd9_26Uk2B.webp",
++      "url": "/figures/2-42.webp",
 +      "width": 1361,
 +      "height": 764
 +    },
 +    "c66d4d4b75163929dfdc0366e40ef9b60393cbd232739497424d14e6ffe20096": {
-+      "url": "https://ai-safety-atlas.com/_astro/c66d4d4b75163929dfdc0366e40ef9b60393cbd232739497424d14e6ffe20096.lPu5AsAZ_Zzxfix.webp",
++      "url": "/figures/2-40.webp",
 +      "width": 740,
 +      "height": 291
 +    },
 +    "43e0130d025b7bd27695a1fbda26cc624ddf6531f415da24de3d7faae65cd7b4": {
-+      "url": "https://ai-safety-atlas.com/_astro/43e0130d025b7bd27695a1fbda26cc624ddf6531f415da24de3d7faae65cd7b4.BC7M0S5R_Z1G8DTY.webp",
++      "url": "/figures/2-6.webp",
 +      "width": 1223,
 +      "height": 500
 +    },
 +    "0c7b406025055646731056eb964e2a991885ef0e1cabeb2a9ab017108eb76af8": {
-+      "url": "https://ai-safety-atlas.com/_astro/0c7b406025055646731056eb964e2a991885ef0e1cabeb2a9ab017108eb76af8.BSmxepBY_gG3Wg.webp",
++      "url": "/figures/2-7.webp",
 +      "width": 1020,
 +      "height": 634
 +    },
 +    "0fb03a31273ab52475509b47fe56568b7e426db7ab96842f0f1d411fbf1bcdf7": {
-+      "url": "https://ai-safety-atlas.com/_astro/0fb03a31273ab52475509b47fe56568b7e426db7ab96842f0f1d411fbf1bcdf7.CKuSO0wy_1tkkEJ.webp",
++      "url": "/figures/2-10.webp",
 +      "width": 806,
 +      "height": 610
 +    },
 +    "4bb96e74ba5964548ed44984989ec32ca5a8d09fe500ce5f6eabd5beea951234": {
-+      "url": "https://ai-safety-atlas.com/_astro/4bb96e74ba5964548ed44984989ec32ca5a8d09fe500ce5f6eabd5beea951234.Dq_Zd0zr_ZJQTAV.webp",
++      "url": "/figures/2-1.webp",
 +      "width": 952,
 +      "height": 594
 +    },
 +    "70787e07eade39da4972be64fbe01fd78d3693c8b251ff29489b4e4b37ffe906": {
-+      "url": "https://ai-safety-atlas.com/_astro/70787e07eade39da4972be64fbe01fd78d3693c8b251ff29489b4e4b37ffe906.B-WXmDIa_2mhaBg.webp",
++      "url": "/figures/2-25.webp",
 +      "width": 699,
 +      "height": 218
 +    },
 +    "bdfdabec38564c0b5546ec6033bc3f71e0047b32fa9625fa128396fa1fc9cd6a": {
-+      "url": "https://ai-safety-atlas.com/_astro/bdfdabec38564c0b5546ec6033bc3f71e0047b32fa9625fa128396fa1fc9cd6a.CVzIvwcB_1Mv5UA.webp",
++      "url": "/figures/2-26.webp",
 +      "width": 626,
 +      "height": 255
 +    },
 +    "65463e0c29eac8fb8fe157e7904735e8297c2a15d641dda82b760b62dab5bd6b": {
-+      "url": "https://ai-safety-atlas.com/_astro/65463e0c29eac8fb8fe157e7904735e8297c2a15d641dda82b760b62dab5bd6b.DEngYd6W_Z1x9asw.webp",
++      "url": "/figures/2-27.webp",
 +      "width": 837,
 +      "height": 493
 +    },
 +    "9d32c861e5dfe7bf63ba30f3cd3e1305f6e85acbe375e848ba09a96e3d249af4": {
-+      "url": "https://ai-safety-atlas.com/_astro/9d32c861e5dfe7bf63ba30f3cd3e1305f6e85acbe375e848ba09a96e3d249af4.CNiYBrKV_U5OOv.webp",
++      "url": "/figures/2-28.webp",
 +      "width": 478,
 +      "height": 360
 +    },
 +    "8dcc13af3def36765cf13b93a246a9feb17592fb420152781edbbeeb3f6b4714": {
-+      "url": "https://ai-safety-atlas.com/_astro/8dcc13af3def36765cf13b93a246a9feb17592fb420152781edbbeeb3f6b4714.Dv7Hn4M1_PJNCU.webp",
++      "url": "/figures/2-29.webp",
 +      "width": 494,
 +      "height": 267
 +    },
 +    "f000ba119f4f25611b2a64678a9e843c805be1c8d7f786fbeabb339df7ccbb7a": {
-+      "url": "https://ai-safety-atlas.com/_astro/f000ba119f4f25611b2a64678a9e843c805be1c8d7f786fbeabb339df7ccbb7a.twHLvZkw_gbkMV.webp",
++      "url": "/figures/2-31.webp",
 +      "width": 1174,
 +      "height": 543
 +    },
 +    "f0b14a5b04ca57455b7ec2dd22d6d0fdff6409317f3b4fb400bae9f5f23efe5a": {
-+      "url": "https://ai-safety-atlas.com/_astro/f0b14a5b04ca57455b7ec2dd22d6d0fdff6409317f3b4fb400bae9f5f23efe5a.BS9Yn5wP_28phmk.webp",
++      "url": "/figures/2-32.webp",
 +      "width": 612,
 +      "height": 382
 +    },
 +    "0d1c0a7aa822efc882025f8708a81258a70ceea4d9a33328359bf185e3d03a1a": {
-+      "url": "https://ai-safety-atlas.com/_astro/0d1c0a7aa822efc882025f8708a81258a70ceea4d9a33328359bf185e3d03a1a.C8Z0QQn4_ZtoMT9.webp",
++      "url": "/figures/2-11.webp",
 +      "width": 890,
 +      "height": 267
 +    },
 +    "0ddadfc4e26ce0d10401fa0976e91b4448fc140fcd453bdae9e5eef7a1f29810": {
-+      "url": "https://ai-safety-atlas.com/_astro/0ddadfc4e26ce0d10401fa0976e91b4448fc140fcd453bdae9e5eef7a1f29810.B63UIKFU_1Jf7cK.webp",
++      "url": "/figures/2-12.webp",
 +      "width": 949,
 +      "height": 534
 +    },
 +    "8c3fee4bad3c60d62c66f51ef25fe4bfdde44753965f6a0050b785ff2eb6583a": {
-+      "url": "https://ai-safety-atlas.com/_astro/8c3fee4bad3c60d62c66f51ef25fe4bfdde44753965f6a0050b785ff2eb6583a.DtvjlTiP_Z4oXp3.webp",
++      "url": "/figures/2-13.webp",
 +      "width": 1276,
 +      "height": 433
 +    },
 +    "e38585a552b916cacf9c4ea7875e8d143526db2a445a367c134728edb5ba44c4": {
-+      "url": "https://ai-safety-atlas.com/_astro/e38585a552b916cacf9c4ea7875e8d143526db2a445a367c134728edb5ba44c4.C8_2pJdz_2c4UqT.webp",
++      "url": "/figures/2-16.webp",
 +      "width": 713,
 +      "height": 296
 +    },
 +    "5bf182230b94aac0392f964d333375bfd0c7d40f6a488fb96e2099446eaa5d59": {
-+      "url": "https://ai-safety-atlas.com/_astro/5bf182230b94aac0392f964d333375bfd0c7d40f6a488fb96e2099446eaa5d59.CABsgFlJ_2vMtqc.webp",
++      "url": "/figures/2-17.webp",
 +      "width": 1059,
 +      "height": 595
 +    },
 +    "a472ef7133daa4e3ef5c8045afffe22dd03263a3c77d84be0a7c8bd75cc1e37d": {
-+      "url": "https://ai-safety-atlas.com/_astro/a472ef7133daa4e3ef5c8045afffe22dd03263a3c77d84be0a7c8bd75cc1e37d.XlL-GGGW_Z1OQip6.webp",
++      "url": "/figures/2-18.webp",
 +      "width": 893,
 +      "height": 385
 +    },
 +    "3742f85ca0a5b1e65ffc7f5a08d0b4da40cea9dc10a8e83e5bc239cdd9211078": {
-+      "url": "https://ai-safety-atlas.com/_astro/3742f85ca0a5b1e65ffc7f5a08d0b4da40cea9dc10a8e83e5bc239cdd9211078.CusapT5V_1t1vQM.webp",
++      "url": "/figures/2-19.webp",
 +      "width": 891,
 +      "height": 307
 +    },
 +    "2c915f377155aba17c92220f23f81fc492282a113288cf477faa6d2afeacaabe": {
-+      "url": "https://ai-safety-atlas.com/_astro/2c915f377155aba17c92220f23f81fc492282a113288cf477faa6d2afeacaabe.BmgKF92R_ZjImM0.webp",
++      "url": "/figures/2-20.webp",
 +      "width": 885,
 +      "height": 352
 +    },
 +    "0ed92de802afa77bb943cf3bf05196ea4c15edd707f73a656a178be8c35e37af": {
-+      "url": "https://ai-safety-atlas.com/_astro/0ed92de802afa77bb943cf3bf05196ea4c15edd707f73a656a178be8c35e37af.D3HfskSD_St3Ss.webp",
++      "url": "/figures/2-21.webp",
 +      "width": 1089,
 +      "height": 347
 +    },
 +    "bb7cb9716c371633ef9a39122221d17e6b61bb76da1fe6d27375e806479fa17a": {
-+      "url": "https://ai-safety-atlas.com/_astro/bb7cb9716c371633ef9a39122221d17e6b61bb76da1fe6d27375e806479fa17a.GqVJTGed_28dq52.webp",
++      "url": "/figures/2-22.webp",
 +      "width": 636,
 +      "height": 423
 +    },
 +    "b1e2649a3dda7b60320d82e5266904253ae5447f2e5639bbe3db4a36c92d080e": {
-+      "url": "https://ai-safety-atlas.com/_astro/b1e2649a3dda7b60320d82e5266904253ae5447f2e5639bbe3db4a36c92d080e.BE-0420n_2nkdL4.webp",
++      "url": "/figures/2-23.webp",
 +      "width": 806,
 +      "height": 358
 +    },
 +    "bde1abd06e322064788a6067a821a808414d725b2b5de1373599120232a54212": {
-+      "url": "https://ai-safety-atlas.com/_astro/bde1abd06e322064788a6067a821a808414d725b2b5de1373599120232a54212.B8EEiV09_mJFeB.webp",
++      "url": "/figures/2-24.webp",
 +      "width": 611,
 +      "height": 245
 +    },
 +    "5ac9f2129244fd43af5290a0326de8aa5a13cd953c420e0afeaa92fd7c89cd0b": {
-+      "url": "https://ai-safety-atlas.com/_astro/5ac9f2129244fd43af5290a0326de8aa5a13cd953c420e0afeaa92fd7c89cd0b.n8jOhyhP_Xs4xT.webp",
++      "url": "/figures/2-35.webp",
 +      "width": 876,
 +      "height": 288
 +    },
 +    "05f9905323bf4a8500cbeb0081bc131a60bfb49adab7557efea62b2ccfa67a32": {
-+      "url": "https://ai-safety-atlas.com/_astro/05f9905323bf4a8500cbeb0081bc131a60bfb49adab7557efea62b2ccfa67a32.Cw4c2eNz_Z7HwDK.webp",
++      "url": "/figures/2-36.webp",
 +      "width": 1134,
 +      "height": 397
 +    },
 +    "c9c9a8ea58d97c7edca01116ae7db9f2c6562c734db47169f56e0ffeed2ab02e": {
-+      "url": "https://ai-safety-atlas.com/_astro/c9c9a8ea58d97c7edca01116ae7db9f2c6562c734db47169f56e0ffeed2ab02e.C4O0B5lR_7YOKv.webp",
++      "url": "/figures/2-37.webp",
 +      "width": 2000,
 +      "height": 497
 +    },
 +    "d2e594676fa3fcb6030c30c89ecf62a17f567a4fc34362e92184722541b70422": {
-+      "url": "https://ai-safety-atlas.com/_astro/d2e594676fa3fcb6030c30c89ecf62a17f567a4fc34362e92184722541b70422.CCpA2nvi_Z1y4wtH.webp",
++      "url": "/figures/2-38.webp",
 +      "width": 1146,
 +      "height": 271
 +    },
 +    "5209907f81283373d0db2a709d1c33b5045c1730221eca30d47b0ea69415416e": {
-+      "url": "https://ai-safety-atlas.com/_astro/5209907f81283373d0db2a709d1c33b5045c1730221eca30d47b0ea69415416e.BvuHDXFj_Z1ws86I.webp",
++      "url": "/figures/2-39.webp",
 +      "width": 2000,
 +      "height": 495
 +    },
 +    "08f1265cbf5eb8f15479f5fccfde00ecd22cc45e5687a34318359788cc6f6ce4": {
-+      "url": "https://ai-safety-atlas.com/_astro/08f1265cbf5eb8f15479f5fccfde00ecd22cc45e5687a34318359788cc6f6ce4.0SVQLEjV_Z1XlPpA.webp",
++      "url": "/figures/2-2.webp",
 +      "width": 1007,
 +      "height": 368
 +    },
 +    "9cf11dd639554c11e1e514b72e486d912176d2d5df374869cac91f54bcb9b44b": {
-+      "url": "https://ai-safety-atlas.com/_astro/9cf11dd639554c11e1e514b72e486d912176d2d5df374869cac91f54bcb9b44b.C7PV4pfM_Z2rbMBR.webp",
++      "url": "/figures/2-3.webp",
 +      "width": 1600,
 +      "height": 1564
 +    },
 +    "3a903fbd7b264e0e01bf3b41daf401ae8a70d61e6995440f804d39396ecdbdd5": {
-+      "url": "https://ai-safety-atlas.com/_astro/3a903fbd7b264e0e01bf3b41daf401ae8a70d61e6995440f804d39396ecdbdd5.CS2V6KpL_reU9G.webp",
++      "url": "/figures/2-4.webp",
 +      "width": 765,
 +      "height": 753
 +    },
 +    "368cef1ead23f173683f7a99231f987a6d74cc26dd7109199376dcba6f6e0993": {
-+      "url": "https://ai-safety-atlas.com/_astro/368cef1ead23f173683f7a99231f987a6d74cc26dd7109199376dcba6f6e0993.CbjuP-ni_20M5zg.webp",
++      "url": "/figures/2-5.webp",
 +      "width": 1101,
 +      "height": 294
 +    },
 +    "9269ea62884921c6dca7afd3819729fa09a7860b859f09d5750759c8fce27608": {
-+      "url": "https://ai-safety-atlas.com/_astro/9269ea62884921c6dca7afd3819729fa09a7860b859f09d5750759c8fce27608.DhvD0_1S_1oMQpR.webp",
++      "url": "/figures/2-33.webp",
 +      "width": 1000,
 +      "height": 770
 +    },
 +    "df5e7d17f3f8f237dbeb932c14062601c8f4dda115363869f1d214ed79209221": {
-+      "url": "https://ai-safety-atlas.com/_astro/df5e7d17f3f8f237dbeb932c14062601c8f4dda115363869f1d214ed79209221.DA_8KBQy_2g8WJc.webp",
++      "url": "/figures/2-34.webp",
 +      "width": 911,
 +      "height": 684
 +    },
 +    "e12356cb7e8cd25d873d7e098546c98a6c33462188511eddde970d4f1c4f5f3f": {
-+      "url": "https://ai-safety-atlas.com/_astro/e12356cb7e8cd25d873d7e098546c98a6c33462188511eddde970d4f1c4f5f3f.IbtdmEFn_Z1Uqmfl.webp",
++      "url": "/figures/8-14.webp",
 +      "width": 1302,
 +      "height": 1208
 +    },
 +    "0066443f80bb47c80c604f1428ee3823c15307deac7ca5d9643c33f309476dc4": {
-+      "url": "https://ai-safety-atlas.com/_astro/0066443f80bb47c80c604f1428ee3823c15307deac7ca5d9643c33f309476dc4.D2BRgzjy_ZgBWsE.webp",
++      "url": "/figures/8-15.webp",
 +      "width": 888,
 +      "height": 343
 +    },
 +    "7daf73bf1f1b306ad31fed1d6684c042814a6c455b55445d4e87bd52556c37d0": {
-+      "url": "https://ai-safety-atlas.com/_astro/7daf73bf1f1b306ad31fed1d6684c042814a6c455b55445d4e87bd52556c37d0.CeC7TnSH_Z2qBcNp.webp",
++      "url": "/figures/8-16.webp",
 +      "width": 1210,
 +      "height": 564
 +    },
 +    "e307befb431113b0bc1264c256eaf1d76925a6edf77f1b5135922fee5ddface4": {
-+      "url": "https://ai-safety-atlas.com/_astro/e307befb431113b0bc1264c256eaf1d76925a6edf77f1b5135922fee5ddface4.CZP2V4X-_yFELU.webp",
++      "url": "/figures/8-17.webp",
 +      "width": 1178,
 +      "height": 595
 +    },
 +    "10154257c5f5a0a86709d91c62fe9b2a1f7303b84f966bc544f170ae41f65bb9": {
-+      "url": "https://ai-safety-atlas.com/_astro/10154257c5f5a0a86709d91c62fe9b2a1f7303b84f966bc544f170ae41f65bb9.DdeOvZn4_Z1zB8j7.webp",
++      "url": "/figures/8-18.webp",
 +      "width": 1111,
 +      "height": 572
 +    },
 +    "aba7a85b2a736301e26d1a59994ded989bae3bab3100222ce2ab6b3205dab395": {
-+      "url": "https://ai-safety-atlas.com/_astro/aba7a85b2a736301e26d1a59994ded989bae3bab3100222ce2ab6b3205dab395.BTYVjs37_F3IcS.webp",
++      "url": "/figures/8-19.webp",
 +      "width": 880,
 +      "height": 401
 +    },
 +    "abdfebf68664124507515d9f3426791a484856faa7943fcf7e5f9e2fd65f61df": {
-+      "url": "https://ai-safety-atlas.com/_astro/abdfebf68664124507515d9f3426791a484856faa7943fcf7e5f9e2fd65f61df.BT7rVFbg_WdeLp.webp",
++      "url": "/figures/8-20.webp",
 +      "width": 1124,
 +      "height": 614
 +    },
 +    "da1ec4514af5a18d937ac03bc41184735fcb4c88df16e95622dba49201c89af1": {
-+      "url": "https://ai-safety-atlas.com/_astro/da1ec4514af5a18d937ac03bc41184735fcb4c88df16e95622dba49201c89af1.DKKv_VVj_w4I8l.webp",
++      "url": "/figures/8-21.webp",
 +      "width": 886,
 +      "height": 285
 +    },
 +    "a3e7527b0583b4423dcf02fcc73d4cba62720762bf7dad7395ed170d520c3337": {
-+      "url": "https://ai-safety-atlas.com/_astro/a3e7527b0583b4423dcf02fcc73d4cba62720762bf7dad7395ed170d520c3337.CEW5o12R_1bd5Ko.webp",
++      "url": "/figures/8-11.webp",
 +      "width": 213,
 +      "height": 234
 +    },
 +    "702cbfc0d6f96ca9eec743608602464a0d2d2b7b970aeb1eb6756742bd5161f3": {
-+      "url": "https://ai-safety-atlas.com/_astro/702cbfc0d6f96ca9eec743608602464a0d2d2b7b970aeb1eb6756742bd5161f3.73BWwyPY_Z2kaqME.webp",
++      "url": "/figures/8-12.webp",
 +      "width": 1272,
 +      "height": 1170
 +    },
 +    "555f1a94a94a4e00a00ed513163b9434b171c9817be207491b7f84d70a152c94": {
-+      "url": "https://ai-safety-atlas.com/_astro/555f1a94a94a4e00a00ed513163b9434b171c9817be207491b7f84d70a152c94.fEzyJoCw_Xu0em.webp",
++      "url": "/figures/8-13.webp",
 +      "width": 715,
 +      "height": 432
 +    },
 +    "807fc716a7bdd042bd89bae7761ec65255063394ea1d9fef565cc3b8a4437413": {
-+      "url": "https://ai-safety-atlas.com/_astro/807fc716a7bdd042bd89bae7761ec65255063394ea1d9fef565cc3b8a4437413.CfbOOUib_6P8eg.webp",
++      "url": "/figures/8-1.webp",
 +      "width": 888,
 +      "height": 526
 +    },
 +    "b14c8305e2150e82d809e96f4e85397b5d9b454a563c8454a9e59380e6705c68": {
-+      "url": "https://ai-safety-atlas.com/_astro/b14c8305e2150e82d809e96f4e85397b5d9b454a563c8454a9e59380e6705c68.Cfyk4qVS_Z1qlL1w.webp",
++      "url": "/figures/8-2.webp",
 +      "width": 250,
 +      "height": 250
 +    },
 +    "bb864c3db4f3bf47ea42b0b52aaa2a359b088b00379bef3b8ac88bfbe9299bbd": {
-+      "url": "https://ai-safety-atlas.com/_astro/bb864c3db4f3bf47ea42b0b52aaa2a359b088b00379bef3b8ac88bfbe9299bbd.gWvXjc10_Uxn3H.webp",
++      "url": "/figures/8-3.webp",
 +      "width": 250,
 +      "height": 250
 +    },
 +    "46cf079f7dbf79c617dca4fc745448daa79f994aa3edd0aad5612fc54aff43db": {
-+      "url": "https://ai-safety-atlas.com/_astro/46cf079f7dbf79c617dca4fc745448daa79f994aa3edd0aad5612fc54aff43db.BuDugX5x_1A5dOq.webp",
++      "url": "/figures/8-6.webp",
 +      "width": 1071,
 +      "height": 519
 +    },
 +    "540f961d13f56c94effa3e2ed2fc29ca26649cd72eb1597cc8524cfde54eb307": {
-+      "url": "https://ai-safety-atlas.com/_astro/540f961d13f56c94effa3e2ed2fc29ca26649cd72eb1597cc8524cfde54eb307.ChjO67dd_eDKpY.webp",
++      "url": "/figures/8-7.webp",
 +      "width": 1208,
 +      "height": 501
 +    },
 +    "58213f1aa2b7e14c9d52827ff4203be8c3efa87ace6f69701f85517915fda51f": {
-+      "url": "https://ai-safety-atlas.com/_astro/58213f1aa2b7e14c9d52827ff4203be8c3efa87ace6f69701f85517915fda51f.CGRonnbd_ZDSqJ0.webp",
++      "url": "/figures/8-8.webp",
 +      "width": 633,
 +      "height": 721
 +    },
 +    "a9bc37c3d4de0ba3f7569e54e2945180245cd0ced1fa1cf6ffdb3355485d6d53": {
-+      "url": "https://ai-safety-atlas.com/_astro/a9bc37c3d4de0ba3f7569e54e2945180245cd0ced1fa1cf6ffdb3355485d6d53.Cv8qRwig_ZQeoXF.webp",
++      "url": "/figures/8-9.webp",
 +      "width": 881,
 +      "height": 495
 +    },
 +    "d29d4837c5897b778696020a4e5841efe15c773acd1c72f9f26b8195b2e6f8d9": {
-+      "url": "https://ai-safety-atlas.com/_astro/d29d4837c5897b778696020a4e5841efe15c773acd1c72f9f26b8195b2e6f8d9.DCZHhAYv_1su5qh.webp",
++      "url": "/figures/8-10.webp",
 +      "width": 860,
 +      "height": 326
 +    },
 +    "788d6158a6e7aaafe1d7044b447ed314674ac9885f21caad79bdfcc3c1904674": {
-+      "url": "https://ai-safety-atlas.com/_astro/788d6158a6e7aaafe1d7044b447ed314674ac9885f21caad79bdfcc3c1904674.BUPscxcC_Zu2rQ9.webp",
++      "url": "/figures/8-4.webp",
 +      "width": 998,
 +      "height": 670
 +    },
 +    "29a8f2b9a3288ed659de962839d81f5e903183ced631b291bca3c4fd446717ed": {
-+      "url": "https://ai-safety-atlas.com/_astro/29a8f2b9a3288ed659de962839d81f5e903183ced631b291bca3c4fd446717ed.CNAOejhe_gaoRQ.webp",
++      "url": "/figures/8-5.webp",
 +      "width": 894,
 +      "height": 789
 +    },
 +    "337317b78cfc4e4379e22c79ff741d54e8620cba97e6d7d580cc33faf7333497": {
-+      "url": "https://ai-safety-atlas.com/_astro/337317b78cfc4e4379e22c79ff741d54e8620cba97e6d7d580cc33faf7333497.CfIScImN_1VxrOw.webp",
++      "url": "/figures/8-22.webp",
 +      "width": 1084,
 +      "height": 535
 +    },
 +    "e230d2d34c9a1dfd669d68a23f60c001baacc5f5adad7a724955dc8901259db9": {
-+      "url": "https://ai-safety-atlas.com/_astro/e230d2d34c9a1dfd669d68a23f60c001baacc5f5adad7a724955dc8901259db9.DL8lhRV6_2clTvE.webp",
++      "url": "/figures/8-23.webp",
 +      "width": 1364,
 +      "height": 532
 +    },
 +    "45eab69fab42f7c0af19f4938680adc8b572b71bb11dae76e334215651c1331a": {
-+      "url": "https://ai-safety-atlas.com/_astro/45eab69fab42f7c0af19f4938680adc8b572b71bb11dae76e334215651c1331a.BXd8uqbF_Z1Ech5e.webp",
++      "url": "/figures/6-12.webp",
 +      "width": 1295,
 +      "height": 1008
 +    },
 +    "6e4596cd9cd188b465fea8eeb49c38cda7ac0c37b32db67144f84711f8230267": {
-+      "url": "https://ai-safety-atlas.com/_astro/6e4596cd9cd188b465fea8eeb49c38cda7ac0c37b32db67144f84711f8230267.BtH16pgK_1byMEp.webp",
++      "url": "/figures/6-13.webp",
 +      "width": 579,
 +      "height": 625
 +    },
 +    "479cfcbd0c1666d375a732ba6ecd33a2fbaeafc70c893b860f0585715398d172": {
-+      "url": "https://ai-safety-atlas.com/_astro/479cfcbd0c1666d375a732ba6ecd33a2fbaeafc70c893b860f0585715398d172.ByDCYkM6_Zr0lfe.webp",
++      "url": "/figures/6-14.webp",
 +      "width": 680,
 +      "height": 625
 +    },
 +    "c4bc9ea3bfe8ee5e77a76ecf3c7775b55f7f05693a315ace5e8de68f048cabfd": {
-+      "url": "https://ai-safety-atlas.com/_astro/c4bc9ea3bfe8ee5e77a76ecf3c7775b55f7f05693a315ace5e8de68f048cabfd.qLM2hokF_ZooaNd.webp",
++      "url": "/figures/6-15.webp",
 +      "width": 400,
 +      "height": 400
 +    },
 +    "5d26cdab559e2218ac7d0a7e0f02d53973042d3612d27a07b59ec560149c0bc5": {
-+      "url": "https://ai-safety-atlas.com/_astro/5d26cdab559e2218ac7d0a7e0f02d53973042d3612d27a07b59ec560149c0bc5.CBbaz-rx_1AjnFe.webp",
++      "url": "/figures/6-4.webp",
 +      "width": 370,
 +      "height": 370
 +    },
 +    "c34e394f4603f40f8e7d6439162ea41e879e3f5023bc2439b964dfd982d24dcd": {
-+      "url": "https://ai-safety-atlas.com/_astro/c34e394f4603f40f8e7d6439162ea41e879e3f5023bc2439b964dfd982d24dcd.Dh_ZnlNa_Z2fDcKS.webp",
++      "url": "/figures/6-17.webp",
 +      "width": 1266,
 +      "height": 744
 +    },
 +    "7f20942e7c1355e641e9513713741864cba78eb5529b001fe5e3d431c8b63cc4": {
-+      "url": "https://ai-safety-atlas.com/_astro/7f20942e7c1355e641e9513713741864cba78eb5529b001fe5e3d431c8b63cc4.BPRQ0c-w_ZEfvnF.webp",
++      "url": "/figures/6-18.webp",
 +      "width": 320,
 +      "height": 320
 +    },
 +    "7ae140e8ae5b3cc447d6ef065c2dd083e487af6d635a0f15c71f1e244d1f769f": {
-+      "url": "https://ai-safety-atlas.com/_astro/7ae140e8ae5b3cc447d6ef065c2dd083e487af6d635a0f15c71f1e244d1f769f.BXlzJ3lI_LuYmo.webp",
++      "url": "/figures/6-19.webp",
 +      "width": 965,
 +      "height": 613
 +    },
 +    "352373bbe8c2bd66d64940d3f3abb258be5e78904900635e7b0941dc21c8a565": {
-+      "url": "https://ai-safety-atlas.com/_astro/352373bbe8c2bd66d64940d3f3abb258be5e78904900635e7b0941dc21c8a565.4aKs3Qs7_3emBo.webp",
++      "url": "/figures/6-20.webp",
 +      "width": 2048,
 +      "height": 890
 +    },
 +    "0a2aac0ae7253d1c479f6230e79e0b6c24af051913b4f5299908131ea9f82d34": {
-+      "url": "https://ai-safety-atlas.com/_astro/0a2aac0ae7253d1c479f6230e79e0b6c24af051913b4f5299908131ea9f82d34.Dj3gJhu3_x7g3U.webp",
++      "url": "/figures/6-21.webp",
 +      "width": 701,
 +      "height": 347
 +    },
 +    "b70805923ed04be460f4e36ef34cb51029a6aa8bbd401bad3f1e76076102ceb3": {
-+      "url": "https://ai-safety-atlas.com/_astro/b70805923ed04be460f4e36ef34cb51029a6aa8bbd401bad3f1e76076102ceb3.BsXl3uAs_Z1QyIXK.webp",
++      "url": "/figures/6-22.webp",
 +      "width": 764,
 +      "height": 272
 +    },
 +    "c0ffd3386d5d54d203f5be0147d65fcfaf4afa277d020efa407f91b59ff2a210": {
-+      "url": "https://ai-safety-atlas.com/_astro/c0ffd3386d5d54d203f5be0147d65fcfaf4afa277d020efa407f91b59ff2a210.vka-i2Jm_Z1StX8l.webp",
++      "url": "/figures/6-23.webp",
 +      "width": 1570,
 +      "height": 686
 +    },
 +    "db28b5bf00069ec62c40b1791ebdfd1d59039703fcd27faf503f63d178cf4673": {
-+      "url": "https://ai-safety-atlas.com/_astro/db28b5bf00069ec62c40b1791ebdfd1d59039703fcd27faf503f63d178cf4673.Bkzd3ZhR_2iWx9L.webp",
++      "url": "/figures/6-24.webp",
 +      "width": 2026,
 +      "height": 430
 +    },
 +    "9701098e7f3236a5593bd45125d22f9cd786f67e4e965fe547090e4984a34064": {
-+      "url": "https://ai-safety-atlas.com/_astro/9701098e7f3236a5593bd45125d22f9cd786f67e4e965fe547090e4984a34064.CPIXTR4b_1fjSRL.webp",
++      "url": "/figures/6-25.webp",
 +      "width": 1374,
 +      "height": 128
 +    },
 +    "e61055b0e0af8293a8180f49bfe90daba4dc958288abd726df4273d64714e74b": {
-+      "url": "https://ai-safety-atlas.com/_astro/e61055b0e0af8293a8180f49bfe90daba4dc958288abd726df4273d64714e74b.BAvzFyOb_I83r4.webp",
++      "url": "/figures/6-10.webp",
 +      "width": 485,
 +      "height": 159
 +    },
 +    "441c58b15585a06fdf7c2f07743dc6dbb43d3ed108bdb18576e47d2dcbca3ad9": {
-+      "url": "https://ai-safety-atlas.com/_astro/441c58b15585a06fdf7c2f07743dc6dbb43d3ed108bdb18576e47d2dcbca3ad9.Ch-_oMuh_Z2fzY3d.webp",
++      "url": "/figures/6-11.webp",
 +      "width": 632,
 +      "height": 388
 +    },
 +    "ed442206deda4a69762223a6357a43ec87e4971a4d2d9f7d9556b5b0d21a08df": {
-+      "url": "https://ai-safety-atlas.com/_astro/ed442206deda4a69762223a6357a43ec87e4971a4d2d9f7d9556b5b0d21a08df.3VKvKnn1_Z2jtz9w.webp",
++      "url": "/figures/6-2.webp",
 +      "width": 769,
 +      "height": 451
 +    },
 +    "8372cd73478c24e48502d91c72166b8c031212d592f06c15e44f0e271669e062": {
-+      "url": "https://ai-safety-atlas.com/_astro/8372cd73478c24e48502d91c72166b8c031212d592f06c15e44f0e271669e062.BlTgyBee_26inIN.webp",
++      "url": "/figures/6-1.webp",
 +      "width": 453,
 +      "height": 207
 +    },
 +    "bb3ef82ea4b1437e81b2116daece83729242b761fe9dedd6b7d5b92b454bd44c": {
-+      "url": "https://ai-safety-atlas.com/_astro/bb3ef82ea4b1437e81b2116daece83729242b761fe9dedd6b7d5b92b454bd44c.CjKBYFd2_EOJxm.webp",
++      "url": "/figures/6-3.webp",
 +      "width": 886,
 +      "height": 142
 +    },
 +    "3a26fbbd09f72a9f2d99c4b44a5fb2e512e3e6e03507aaddebfdccf12ee850af": {
-+      "url": "https://ai-safety-atlas.com/_astro/3a26fbbd09f72a9f2d99c4b44a5fb2e512e3e6e03507aaddebfdccf12ee850af.Bd26pbos_Z1n06PN.webp",
++      "url": "/figures/6-5.webp",
 +      "width": 753,
 +      "height": 505
 +    },
 +    "55054c588746cfe914db88886a7248c473f396e212f465562c0a3727057dd8bd": {
-+      "url": "https://ai-safety-atlas.com/_astro/55054c588746cfe914db88886a7248c473f396e212f465562c0a3727057dd8bd.bQFICZYz_2j4acM.webp",
++      "url": "/figures/6-6.webp",
 +      "width": 2000,
 +      "height": 2000
 +    },
 +    "6755d7f54ed3e03912b8b59e49e0cdf9e47617d228631a8ba7486ad363d0f517": {
-+      "url": "https://ai-safety-atlas.com/_astro/6755d7f54ed3e03912b8b59e49e0cdf9e47617d228631a8ba7486ad363d0f517.B3iGxwlW_ZHw1F4.webp",
++      "url": "/figures/6-8.webp",
 +      "width": 2000,
 +      "height": 564
 +    },
 +    "0607b594e2565edc6a6fb0c7ed789bafa35968d36b165430edf50a10027c4668": {
-+      "url": "https://ai-safety-atlas.com/_astro/0607b594e2565edc6a6fb0c7ed789bafa35968d36b165430edf50a10027c4668.ClwxY0Xt_1iw0QA.webp",
++      "url": "/figures/6-9.webp",
 +      "width": 1003,
 +      "height": 391
 +    },
 +    "33338ff3864c55674418df7acfc532f5f1ed424468498f977df90a0b3ca5a1a3": {
-+      "url": "https://ai-safety-atlas.com/_astro/33338ff3864c55674418df7acfc532f5f1ed424468498f977df90a0b3ca5a1a3.DIrGLM2q_ZUg0ow.webp",
++      "url": "/figures/3-14.webp",
 +      "width": 1600,
 +      "height": 910
 +    },
 +    "75696cb98607e4ba429f0decf45469e6a23347a0b0b287b940ecbb9c3ebe80ad": {
-+      "url": "https://ai-safety-atlas.com/_astro/75696cb98607e4ba429f0decf45469e6a23347a0b0b287b940ecbb9c3ebe80ad.DlUIbH-t_Z1QyXbc.webp",
++      "url": "/figures/3-15.webp",
 +      "width": 1600,
 +      "height": 408
 +    },
 +    "83101d25d741e1ba77fbf0b66d5429ede88a7e5c694d26726fb8b76bf0d42306": {
-+      "url": "https://ai-safety-atlas.com/_astro/83101d25d741e1ba77fbf0b66d5429ede88a7e5c694d26726fb8b76bf0d42306.ByBni9wk_1u5iPf.webp",
++      "url": "/figures/3-16.webp",
 +      "width": 1600,
 +      "height": 768
 +    },
 +    "0898600c268370cac562c7ceccc1ad0ee42fdd9432c219a3a7b3a5f238503bbc": {
-+      "url": "https://ai-safety-atlas.com/_astro/0898600c268370cac562c7ceccc1ad0ee42fdd9432c219a3a7b3a5f238503bbc.BUrl2aeY_w0YW0.webp",
++      "url": "/figures/3-17.webp",
 +      "width": 2048,
 +      "height": 575
 +    },
 +    "8a8554ab49ff6bc8aba40e97d7cb01bda3285cbc5f839b8fc425c7c57c9c19a6": {
-+      "url": "https://ai-safety-atlas.com/_astro/8a8554ab49ff6bc8aba40e97d7cb01bda3285cbc5f839b8fc425c7c57c9c19a6.egqerHoL_Z1Tw81c.webp",
++      "url": "/figures/3-30.webp",
 +      "width": 1030,
 +      "height": 609
 +    },
 +    "1812566d9802d743ae8254b336f0a76b79aba83ee6f14532f06dfa735288dcc8": {
-+      "url": "https://ai-safety-atlas.com/_astro/1812566d9802d743ae8254b336f0a76b79aba83ee6f14532f06dfa735288dcc8.BMsFQK-C_Z85STs.webp",
++      "url": "/figures/3-31.webp",
 +      "width": 921,
 +      "height": 788
 +    },
 +    "fb33922d023c37129ae0639481e3229d42afd8ee5cc3aaf0ab438a57fdc1b61e": {
-+      "url": "https://ai-safety-atlas.com/_astro/fb33922d023c37129ae0639481e3229d42afd8ee5cc3aaf0ab438a57fdc1b61e.DJ2yOE5R_cm7aT.webp",
++      "url": "/figures/3-18.webp",
 +      "width": 1456,
 +      "height": 416
 +    },
 +    "c21d6a4efd050d8b41622c69b74db2e217a86572b1be58914897952bf80a0ccf": {
-+      "url": "https://ai-safety-atlas.com/_astro/c21d6a4efd050d8b41622c69b74db2e217a86572b1be58914897952bf80a0ccf.CsMQWojZ_28rYW1.webp",
++      "url": "/figures/3-19.webp",
 +      "width": 1600,
 +      "height": 813
 +    },
 +    "29bb836fd93dad6dbf26985029aabda667f8d8fffcb0ded15da493775ecd0afe": {
-+      "url": "https://ai-safety-atlas.com/_astro/29bb836fd93dad6dbf26985029aabda667f8d8fffcb0ded15da493775ecd0afe.LhTDeIlY_1RwelV.webp",
++      "url": "/figures/3-29.webp",
 +      "width": 1136,
 +      "height": 1466
 +    },
 +    "4ae7fdf731d7fa75fcbb8cccc1e0e9a9c0fd53a3e82d2791fdc891622ae0bfc7": {
-+      "url": "https://ai-safety-atlas.com/_astro/4ae7fdf731d7fa75fcbb8cccc1e0e9a9c0fd53a3e82d2791fdc891622ae0bfc7.Cp2ZH9uU_mdIba.webp",
++      "url": "/figures/3-1.webp",
 +      "width": 1600,
 +      "height": 943
 +    },
 +    "ad4a7859a681db8c954baac91b483ad362333e691219108c9c06fd2a80bcc8c1": {
-+      "url": "https://ai-safety-atlas.com/_astro/ad4a7859a681db8c954baac91b483ad362333e691219108c9c06fd2a80bcc8c1.lhupoaMn_1afYft.webp",
++      "url": "/figures/3-2.webp",
 +      "width": 1195,
 +      "height": 528
 +    },
 +    "fc47c45fd518190018e4b449a9002a82b67e38198e1718f87d054a4061021705": {
-+      "url": "https://ai-safety-atlas.com/_astro/fc47c45fd518190018e4b449a9002a82b67e38198e1718f87d054a4061021705.DCGU1d5z_1DyXFi.webp",
++      "url": "/figures/3-3.webp",
 +      "width": 1384,
 +      "height": 499
 +    },
 +    "0e34b2a948820eedc07d85dfaa327dbff67ad4ad8c408399338abce648dbefbe": {
-+      "url": "https://ai-safety-atlas.com/_astro/0e34b2a948820eedc07d85dfaa327dbff67ad4ad8c408399338abce648dbefbe.DvtUn5-r_Z2chzgH.webp",
++      "url": "/figures/3-4.webp",
 +      "width": 1210,
 +      "height": 692
 +    },
 +    "857ee65fec92e3004ddd14a4036fcc9e1730e744cda8e870092293c68b67a8c5": {
-+      "url": "https://ai-safety-atlas.com/_astro/857ee65fec92e3004ddd14a4036fcc9e1730e744cda8e870092293c68b67a8c5.fqH334C0_ZI7Sr7.webp",
++      "url": "/figures/3-5.webp",
 +      "width": 868,
 +      "height": 488
 +    },
 +    "17fb3b012a243535a15317d2b7eaa2253ad9df6b04d9eb672a162fff60101b93": {
-+      "url": "https://ai-safety-atlas.com/_astro/17fb3b012a243535a15317d2b7eaa2253ad9df6b04d9eb672a162fff60101b93.B7KIKR0W_1fB2la.webp",
++      "url": "/figures/3-6.webp",
 +      "width": 1031,
 +      "height": 1280
 +    },
 +    "694474db34eb694029b59c8acd2f0732382b05b53245f76a981cf738bf7b2279": {
-+      "url": "https://ai-safety-atlas.com/_astro/694474db34eb694029b59c8acd2f0732382b05b53245f76a981cf738bf7b2279.4PU9QbCh_Z2bSgfT.webp",
++      "url": "/figures/3-7.webp",
 +      "width": 1185,
 +      "height": 953
 +    },
 +    "9bf851c883a5f7d479ad6d3a21ee5b7213607fa2f4f8fd9db0fc8e8fdbbaf921": {
-+      "url": "https://ai-safety-atlas.com/_astro/9bf851c883a5f7d479ad6d3a21ee5b7213607fa2f4f8fd9db0fc8e8fdbbaf921.BEcaBfyy_17tX7n.webp",
++      "url": "/figures/3-8.webp",
 +      "width": 1600,
 +      "height": 775
 +    },
 +    "563f441375e850ebc3552571bb4bd2d9845b956520bc811a5f134dafa91f9523": {
-+      "url": "https://ai-safety-atlas.com/_astro/563f441375e850ebc3552571bb4bd2d9845b956520bc811a5f134dafa91f9523.nRblu4AR_1sitj5.webp",
++      "url": "/figures/3-9.webp",
 +      "width": 1600,
 +      "height": 712
 +    },
 +    "f185bc3c029a9c16a2f8bac898604f85da1b871b2ef87e296a8f663e7032fa77": {
-+      "url": "https://ai-safety-atlas.com/_astro/f185bc3c029a9c16a2f8bac898604f85da1b871b2ef87e296a8f663e7032fa77.DV67rroX_AWNI5.webp",
++      "url": "/figures/3-10.webp",
 +      "width": 1600,
 +      "height": 733
 +    },
 +    "fba2d624d7ff1a94a0f5d88a4c75c459f496554b41a5e4ed8c9db579c43ea94b": {
-+      "url": "https://ai-safety-atlas.com/_astro/fba2d624d7ff1a94a0f5d88a4c75c459f496554b41a5e4ed8c9db579c43ea94b.BrFdeDrG_ZroNMJ.webp",
++      "url": "/figures/3-11.webp",
 +      "width": 1600,
 +      "height": 1059
 +    },
 +    "8346f053fa037fef909a58f718f08dd04e14e321841792aa68614acb0ae42175": {
-+      "url": "https://ai-safety-atlas.com/_astro/8346f053fa037fef909a58f718f08dd04e14e321841792aa68614acb0ae42175.2h8sTK2j_Z2lAsRw.webp",
++      "url": "/figures/3-12.webp",
 +      "width": 720,
 +      "height": 405
 +    },
 +    "8e736c7c6c245e6e2c7d262c1ea45629b60c86010dbe191d0b636e6e94fcd968": {
-+      "url": "https://ai-safety-atlas.com/_astro/8e736c7c6c245e6e2c7d262c1ea45629b60c86010dbe191d0b636e6e94fcd968.COyzSx0y_11SiqI.webp",
++      "url": "/figures/3-20.webp",
 +      "width": 1600,
 +      "height": 1017
 +    },
 +    "bd58e54729b3008d581106010a9707213001d23a294b25f9613a5e2805340707": {
-+      "url": "https://ai-safety-atlas.com/_astro/bd58e54729b3008d581106010a9707213001d23a294b25f9613a5e2805340707.Dql3v48L_Z10C1Rj.webp",
++      "url": "/figures/3-21.webp",
 +      "width": 1612,
 +      "height": 783
 +    },
 +    "4dca9845b79176d8198e824cf1808a01c44aa0c52cc4ec0a253407e8fb37b3d3": {
-+      "url": "https://ai-safety-atlas.com/_astro/4dca9845b79176d8198e824cf1808a01c44aa0c52cc4ec0a253407e8fb37b3d3.D42vgsEd_r6lz.webp",
++      "url": "/figures/3-22.webp",
 +      "width": 616,
 +      "height": 231
 +    },
 +    "16807db711557850e01d7a14e751ae7c0edc8c37f344dfdda573c83e62e4c2d7": {
-+      "url": "https://ai-safety-atlas.com/_astro/16807db711557850e01d7a14e751ae7c0edc8c37f344dfdda573c83e62e4c2d7.DGtOO4Gq_ZCL37z.webp",
++      "url": "/figures/3-23.webp",
 +      "width": 1024,
 +      "height": 548
 +    },
 +    "00e0797ad5f485681e1d56be377b7c6d144be2690dd4040b292010172db203ca": {
-+      "url": "https://ai-safety-atlas.com/_astro/00e0797ad5f485681e1d56be377b7c6d144be2690dd4040b292010172db203ca.Dzf6E3zD_ZKnrUK.webp",
++      "url": "/figures/3-24.webp",
 +      "width": 999,
 +      "height": 373
 +    },
 +    "1870f14975214d7fcd0737b0cf483bc28f1d2227f4e7e5015b3d5b6de389af20": {
-+      "url": "https://ai-safety-atlas.com/_astro/1870f14975214d7fcd0737b0cf483bc28f1d2227f4e7e5015b3d5b6de389af20.zNE9SGZL_zjFI9.webp",
++      "url": "/figures/3-25.webp",
 +      "width": 1115,
 +      "height": 496
 +    },
 +    "d5235a3724c25fa6d052b99487c4848c1fca1167632aafdf2d0a061e5c4fc716": {
-+      "url": "https://ai-safety-atlas.com/_astro/d5235a3724c25fa6d052b99487c4848c1fca1167632aafdf2d0a061e5c4fc716.Ciy-aSQK_ZNG2eM.webp",
++      "url": "/figures/3-26.webp",
 +      "width": 2048,
 +      "height": 831
 +    },
 +    "9dd72c1f38ea0e0dd937249412f696214366058e4ac79abb97b7f7f1399c7b56": {
-+      "url": "https://ai-safety-atlas.com/_astro/9dd72c1f38ea0e0dd937249412f696214366058e4ac79abb97b7f7f1399c7b56.BHqvYR-t_ZNCwKT.webp",
++      "url": "/figures/3-27.webp",
 +      "width": 1349,
 +      "height": 441
 +    },
 +    "0500e553921df09c6ce8df42262eec365d7f0237c8e092dc19ae5a791dc8286b": {
-+      "url": "https://ai-safety-atlas.com/_astro/0500e553921df09c6ce8df42262eec365d7f0237c8e092dc19ae5a791dc8286b.ib0OnrC7_Z1gfVdQ.webp",
++      "url": "/figures/3-28.webp",
 +      "width": 1038,
 +      "height": 172
 +    }
